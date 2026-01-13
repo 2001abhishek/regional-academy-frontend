@@ -19,7 +19,6 @@ const poppins = Poppins({
 export const metadata: Metadata = {
   title: "Regional Academy - Your Gateway to Top Colleges",
   description: "Career counseling and admission guidance for top colleges in India & Abroad",
-    generator: 'v0.app'
 }
 
 export default function RootLayout({
