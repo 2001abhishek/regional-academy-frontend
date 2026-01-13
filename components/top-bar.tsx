@@ -6,7 +6,7 @@ export function TopBar() {
 
   return (
     <div className="bg-[#5b72ee] text-white text-sm">
-      <div className="w-full px-8 py-2.5 flex items-center justify-between">
+      <div className="w-full px-8 py-1 flex items-center justify-between">
         <div className="flex items-center gap-6">
           <button className="flex items-center gap-1.5 bg-white text-[#252641] px-4 py-1.5 rounded-full text-sm font-medium hover:bg-gray-100 transition-colors">
             Select Goal <ChevronDown className="h-4 w-4" />
