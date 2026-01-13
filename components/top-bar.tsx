@@ -2,7 +2,7 @@ import Link from "next/link"
 import { ChevronDown } from "lucide-react"
 
 export function TopBar() {
-  const goals = ["B.Tech", "MBA", "M.Tech", "MBBS", "B.Com", "B.Sc", "BA", "BBA", "BCA"]
+  const quick_goals = ["B.Tech", "MBA", "M.Tech", "MBBS", "B.Com", "B.Sc", "BA", "BBA", "BCA"]
 
   return (
     <div className="bg-[#5b72ee] text-white text-sm">
@@ -12,12 +12,12 @@ export function TopBar() {
             Select Goal <ChevronDown className="h-4 w-4" />
           </button>
           <div className="hidden md:flex items-center gap-2">
-            {goals.map((goal, index) => (
+            {quick_goals.map((goal, index) => (
               <span key={goal} className="flex items-center gap-2">
                 <Link href="#" className="hover:underline text-sm font-medium">
                   {goal}
                 </Link>
-                {index < goals.length - 1 && <span className="text-white/50">|</span>}
+                {index < quick_goals.length - 1 && <span className="text-white/50">|</span>}
               </span>
             ))}
           </div>
