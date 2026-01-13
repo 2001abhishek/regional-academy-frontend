@@ -8,12 +8,12 @@ export function Footer() {
         background: "linear-gradient(180deg, #272D6B 0%, #000431 100%)",
       }}
     >
-      <div className="container mx-auto px-4 py-16 flex-1">
+      <div className="container mx-auto px-4 py-20 flex-1">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
           {/* About */}
           <div>
-            <h3 className="font-heading font-semibold text-lg mb-6">About Regional Academy</h3>
-            <p className="text-white/60 text-sm leading-relaxed mb-6">
+            <h3 className="font-heading font-semibold text-xl mb-6">About Regional Academy</h3>
+            <p className="text-white/60 text-base leading-relaxed mb-6">
               Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
               dolore magna aliqua.
             </p>
@@ -27,9 +27,9 @@ export function Footer() {
                 <Link
                   key={social.name}
                   href="#"
-                  className="w-9 h-9 rounded-full border border-white/30 flex items-center justify-center hover:bg-white/10 transition-colors"
+                  className="w-10 h-10 rounded-full border border-white/30 flex items-center justify-center hover:bg-white/10 transition-colors"
                 >
-                  <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                  <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
                     <path d={social.path} />
                   </svg>
                 </Link>
@@ -39,8 +39,8 @@ export function Footer() {
 
           {/* Colleges */}
           <div>
-            <h3 className="font-heading font-semibold text-lg mb-6">Colleges</h3>
-            <ul className="space-y-3 text-sm text-white/60">
+            <h3 className="font-heading font-semibold text-xl mb-6">Colleges</h3>
+            <ul className="space-y-4 text-base text-white/60">
               {["M.B.A", "B.Tech", "MCA", "M.Tech", "Hotel Management", "Hospitality"].map((item) => (
                 <li key={item}>
                   <Link href="#" className="hover:text-white transition-colors">
@@ -53,8 +53,8 @@ export function Footer() {
 
           {/* Study Abroad */}
           <div>
-            <h3 className="font-heading font-semibold text-lg mb-6">Study Abroad</h3>
-            <ul className="space-y-3 text-sm text-white/60">
+            <h3 className="font-heading font-semibold text-xl mb-6">Study Abroad</h3>
+            <ul className="space-y-4 text-base text-white/60">
               {["Study Abroad Home", "BTech Abroad", "MBA Abroad", "M.Tech Abroad", "BBA Abroad"].map((item) => (
                 <li key={item}>
                   <Link href="#" className="hover:text-white transition-colors">
@@ -67,8 +67,8 @@ export function Footer() {
 
           {/* Top Exams */}
           <div>
-            <h3 className="font-heading font-semibold text-lg mb-6">Top Exams</h3>
-            <ul className="space-y-3 text-sm text-white/60">
+            <h3 className="font-heading font-semibold text-xl mb-6">Top Exams</h3>
+            <ul className="space-y-4 text-base text-white/60">
               {["JEE Main 2026", "CAT 2025", "NEET 2026", "GATE 2026", "MAH MBA CET", "NIFT 2026"].map((item) => (
                 <li key={item}>
                   <Link href="#" className="hover:text-white transition-colors">
@@ -83,7 +83,7 @@ export function Footer() {
 
       {/* Copyright */}
       <div className="border-t border-white/10 py-8">
-        <p className="text-white/50 text-sm text-center">Copyright © 2026 Regional Academy</p>
+        <p className="text-white/50 text-base text-center">Copyright © 2026 Regional Academy</p>
       </div>
     </footer>
   )
