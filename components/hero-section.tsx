@@ -16,16 +16,16 @@ export function HeroSection() {
       </div>
 
       {/* Content Container */}
-      <div className="relative z-10 container mx-auto px-4 h-full flex flex-col justify-center items-end">
-        <div className="w-full max-w-[800px] flex flex-col items-end text-right mr-0 md:mr-8">
-          <h1 className="font-heading text-5xl md:text-6xl lg:text-[64px] font-bold text-white mb-8 leading-[1.1] text-right drop-shadow-lg">
+      <div className="relative z-10 w-full mx-auto px-8 h-full flex flex-col justify-center items-end">
+        <div className="lg:w-[50%] flex flex-col items-start text-left">
+          <h1 className="font-heading text-5xl md:text-6xl lg:text-[64px] font-bold text-white mb-8 leading-[1.5] text-left flex items-start">
             Your Gateway to Top <br />
             Colleges in India & Abroad
           </h1>
 
           {/* Search Bar */}
-          <div className="w-full mb-10 pl-0 md:pl-12">
-            <div className="relative bg-white rounded-full p-2 shadow-2xl flex items-center">
+          <div className="w-full mb-10 pl-0">
+            <div className="relative max-w-[785px] bg-white rounded-full p-2 shadow-2xl flex items-center">
               <div className="pl-6 pr-3">
                 <Search className="h-6 w-6 text-[#5b72ee]" />
               </div>
@@ -41,7 +41,7 @@ export function HeroSection() {
           </div>
 
           {/* CTA Buttons */}
-          <div className="flex flex-col sm:flex-row gap-6 w-full justify-end pl-0 md:pl-12">
+          <div className="flex flex-col sm:flex-row gap-6 w-full justify-start pl-0">
             <button className="flex-1 flex items-center justify-between px-8 py-5 rounded-full bg-gradient-to-r from-[#5b72ee] to-[#a855f7] text-white font-semibold text-lg hover:shadow-xl transition-all group max-w-[320px]">
               Enquire Now
               <ArrowUpRight className="h-6 w-6 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
