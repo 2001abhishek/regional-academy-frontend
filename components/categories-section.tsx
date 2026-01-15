@@ -2,22 +2,22 @@ import { ArrowUpRight } from "lucide-react"
 
 export function CategoriesSection() {
   const categories = [
-    { name: "Management", colleges: 42, image: "/business-management-students-in-meeting-room.jpg" },
-    { name: "Engineering", colleges: 42, image: "/engineering-college-campus-building.jpg" },
-    { name: "Law", colleges: 42, image: "/law-college-building-with-columns.jpg" },
-    { name: "Medical", colleges: 42, image: "/medical-students-in-white-coats-studying.jpg" },
-    { name: "Agriculture", colleges: 42, image: "/agriculture-college-students-in-field.jpg" },
-    { name: "Mass Communication", colleges: 42, image: "/mass-communication-students-with-camera-equipment.jpg" },
-    { name: "Hospitality", colleges: 42, image: "/hospitality-management-students-in-hotel-lobby.jpg" },
-    { name: "Humanities & Social Sciences", colleges: 42, image: "/humanities-college-library-students-reading.jpg" },
+    { name: "Management", colleges: 42, image: "/management-img.png" },
+    { name: "Engineering", colleges: 42, image: "/engineering-img.png" },
+    { name: "Law", colleges: 42, image: "/law-img.png" },
+    { name: "Medical", colleges: 42, image: "/medical-img.png" },
+    { name: "Agriculture", colleges: 42, image: "/agriculture-img.png" },
+    { name: "Mass Communication", colleges: 42, image: "/mass-communication-img.png" },
+    { name: "Hospitality", colleges: 42, image: "/hospitality-img.png" },
+    { name: "Humanities & Social Sciences", colleges: 42, image: "/humanities-img.png" },
   ]
 
   return (
     <section className="py-16 bg-white">
-      <div className="container mx-auto px-4">
+      <div className="container max-w-screen-xl mx-auto px-4">
         <div className="flex items-center justify-between mb-8">
           <div>
-            <h2 className="font-heading text-3xl font-bold text-[#252641]">Top Categories</h2>
+            <h2 className="font-heading text-[28px] lg:text-[32px] font-bold text-[#252641]">Top Categories</h2>
             <p className="text-[#848d9b] mt-1">Explore our Popular Categories</p>
           </div>
           <button className="border border-[#252641] text-[#252641] px-6 py-2 rounded-full text-sm font-medium hover:bg-[#252641] hover:text-white transition-colors">

@@ -29,7 +29,7 @@ export function Header() {
             <Link
               key={item.label}
               href={item.href}
-              className={`text-base font-medium transition-colors ${item.active ? "text-[#5b72ee]" : "text-[#252641] hover:text-[#5b72ee]"
+              className={`text-[16px] font-poppins transition-colors header-menu ${item.active ? "text-[#5b72ee] font-semibold" : "text-[#252641] hover:text-[#5b72ee]"
                 }`}
             >
               {item.label}

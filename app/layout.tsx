@@ -5,15 +5,17 @@ import { Analytics } from "@vercel/analytics/next"
 import "./globals.css"
 
 const exo = Exo({
-  subsets: ["latin"],
-  variable: "--font-exo",
-  weight: ["400", "500", "600", "700", "800"],
+  subsets: ['latin'],
+  weight: ['100','200','300','400','500','600','700','800','900'],
+  variable: '--font-exo',
+  display: 'swap',
 })
 
 const poppins = Poppins({
-  subsets: ["latin"],
-  variable: "--font-poppins",
-  weight: ["300", "400", "500", "600", "700"],
+  subsets: ['latin'],
+  weight: ['100','200','300','400','500','600','700','800','900'],
+  variable: '--font-poppins',
+  display: 'swap',
 })
 
 export const metadata: Metadata = {

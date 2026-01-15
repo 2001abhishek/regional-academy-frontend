@@ -89,6 +89,7 @@
 
 /* Fixed @theme inline to use direct font family strings instead of var() references */
 @theme inline {
+  --font-poppins: "Poppins", sans-serif;
   --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
   --font-heading: "Exo", ui-sans-serif, system-ui, sans-serif;
   --color-background: var(--background);
@@ -137,8 +138,16 @@
     @apply bg-background text-foreground;
   }
 }
-
+.font-poppins{ font-family: var(--font-poppins) !important;}
+.header-menu.active{ font-weight: 600;}
 /* Use CSS class for heading font instead of var() reference */
 .font-heading {
   font-family: var(--font-exo), "Exo", ui-sans-serif, system-ui, sans-serif;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }

@@ -1,0 +1,87 @@
+"use client"
+
+import { ChevronLeft, ChevronRight, Landmark } from "lucide-react"
+import { useRef } from "react"
+
+const destinations = [
+  { name: "Bangalore", image: "/bangalore.png" },
+  { name: "Delhi", image: "/delhi.jpg" },
+  { name: "Mumbai", image: "/mumbai.jpg" },
+  { name: "Chennai", image: "/chennai.jpg" },
+  { name: "Hyderabad", image: "/hyderabad.jpg" },
+]
+
+export function StudyPlace() {
+  const sliderRef = useRef<HTMLDivElement>(null)
+
+  const scroll = (direction: "left" | "right") => {
+    if (!sliderRef.current) return
+    const width = sliderRef.current.clientWidth
+    sliderRef.current.scrollBy({
+      left: direction === "left" ? -width : width,
+      behavior: "smooth",
+    })
+  }
+
+  return (
+    <section className="py-20 bg-white">
+      <div className="container max-w-screen-xl mx-auto px-4 text-center">
+        {/* Heading */}
+        <h2 className="font-heading text-[28px] lg:text-[32px] font-bold text-[#252641]">
+          Choose Your Favourite Destination!
+        </h2>
+        <p className="text-gray-500 text-lg mb-12">
+          Trending Colleges & Universities
+        </p>
+
+        {/* Slider */}
+        <div className="relative">
+          <div
+            ref={sliderRef}
+            className="flex gap-6 overflow-x-auto scroll-smooth no-scrollbar"
+          >
+            {destinations.map((item, index) => (
+              <div
+                key={index}
+                className="min-w-[320px] h-[200px] rounded-xl overflow-hidden relative group cursor-pointer"
+              >
+                <img
+                  src={item.image}
+                  alt={item.name}
+                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+                />
+
+                {/* Overlay */}
+                <div className="absolute inset-0 bg-[#2b3fa8]/60" />
+
+                {/* Content */}
+                <div className="absolute bottom-4 left-4 flex flex-col items-start gap-3 text-white z-10">
+                  <div className="w-10 h-10 rounded-full bg-[#5b72ee] flex items-center justify-center border-[3px] border-[rgba(255,255,255,0.14)]">
+                    <Landmark className="w-5 h-5" />
+                  </div>
+                  <span className="text-lg font-medium">{item.name}</span>
+                </div>
+              </div>
+            ))}
+          </div>
+
+          {/* Arrows */}
+          <div className="flex justify-center gap-4 mt-10">
+            <button
+              onClick={() => scroll("left")}
+              className="w-12 h-12 cursor-pointer rounded-full bg-[#a8b3f6] text-white flex items-center justify-center hover:bg-[#5b72ee] transition"
+            >
+              <ChevronLeft />
+            </button>
+            <button
+              onClick={() => scroll("right")}
+              className="w-12 h-12 cursor-pointer rounded-full bg-[#5b72ee] text-white flex items-center justify-center hover:scale-105 transition"
+            >
+              <ChevronRight />
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  )
+}
