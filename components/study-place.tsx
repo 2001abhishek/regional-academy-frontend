@@ -9,6 +9,8 @@ const destinations = [
   { name: "Mumbai", image: "/mumbai.jpg" },
   { name: "Chennai", image: "/chennai.jpg" },
   { name: "Hyderabad", image: "/hyderabad.jpg" },
+  { name: "Pune", image: "/pune.jpg" },
+  { name: "Kolkata", image: "/kolkata.jpg" },
 ]
 
 export function StudyPlace() {
@@ -16,9 +18,15 @@ export function StudyPlace() {
 
   const scroll = (direction: "left" | "right") => {
     if (!sliderRef.current) return
-    const width = sliderRef.current.clientWidth
+
+    const card = sliderRef.current.querySelector<HTMLDivElement>("[data-slide]")
+    if (!card) return
+
+    const gap = 24 // gap-6
+    const slideAmount = card.clientWidth + gap
+
     sliderRef.current.scrollBy({
-      left: direction === "left" ? -width : width,
+      left: direction === "left" ? -slideAmount : slideAmount,
       behavior: "smooth",
     })
   }
@@ -26,7 +34,6 @@ export function StudyPlace() {
   return (
     <section className="py-20 bg-white">
       <div className="container max-w-screen-xl mx-auto px-4 text-center">
-        {/* Heading */}
         <h2 className="font-heading text-[28px] lg:text-[32px] font-bold text-[#252641]">
           Choose Your Favourite Destination!
         </h2>
@@ -34,16 +41,27 @@ export function StudyPlace() {
           Trending Colleges & Universities
         </p>
 
-        {/* Slider */}
+        {/* SLIDER */}
         <div className="relative">
           <div
             ref={sliderRef}
-            className="flex gap-6 overflow-x-auto scroll-smooth no-scrollbar"
+            className="
+              flex gap-6 overflow-x-auto scroll-smooth no-scrollbar
+              snap-x snap-mandatory
+            "
           >
             {destinations.map((item, index) => (
               <div
                 key={index}
-                className="min-w-[320px] h-[200px] rounded-xl overflow-hidden relative group cursor-pointer"
+                data-slide
+                className="
+                  snap-start flex-shrink-0
+                  w-full              /* MOBILE: 1 image */
+                  sm:w-1/2
+                  lg:w-1/4             /* DESKTOP: 4 images */
+                  h-[200px]
+                  rounded-xl overflow-hidden relative group cursor-pointer
+                "
               >
                 <img
                   src={item.image}
@@ -65,17 +83,18 @@ export function StudyPlace() {
             ))}
           </div>
 
-          {/* Arrows */}
-          <div className="flex justify-center gap-4 mt-10">
+          {/* ARROWS */}
+          <div className="sm:flex justify-center gap-4 mt-10">
             <button
               onClick={() => scroll("left")}
-              className="w-12 h-12 cursor-pointer rounded-full bg-[#a8b3f6] text-white flex items-center justify-center hover:bg-[#5b72ee] transition"
+              className="w-12 h-12 rounded-full bg-[#a8b3f6] text-white flex items-center justify-center hover:bg-[#5b72ee] transition"
             >
               <ChevronLeft />
             </button>
+
             <button
               onClick={() => scroll("right")}
-              className="w-12 h-12 cursor-pointer rounded-full bg-[#5b72ee] text-white flex items-center justify-center hover:scale-105 transition"
+              className="w-12 h-12 rounded-full bg-[#5b72ee] text-white flex items-center justify-center hover:scale-105 transition"
             >
               <ChevronRight />
             </button>
