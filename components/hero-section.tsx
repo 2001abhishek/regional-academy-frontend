@@ -29,7 +29,7 @@ const [current, setCurrent] = useState(0);
           <div className="absolute inset-0 z-0">
         {heroImages.map((img, index) => (
           <div
-            key={img}
+            key={index}
             className="absolute inset-0 bg-cover bg-center transition-transform duration-1000 ease-in-out"
             style={{
               backgroundImage: `url('${img}')`,
