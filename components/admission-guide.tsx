@@ -57,11 +57,9 @@ export function AdmissionGuide() {
               <h3 className="font-heading text-[20px] font-semibold text-[#252641] mb-3">{step.title}</h3>
               <p className="text-[#848d9b] text-[16px] mb-6 leading-relaxed min-h-[72px]">{step.description}</p>
 
-              <Button role="button"
-                variant={step.buttonVariant}
-                className={`rounded-full px-8 py-5 h-auto cursor-pointer ${step.buttonVariant === "outline"
-                    ? "border-[#5b72ee] text-[#5b72ee] hover:bg-[#5b72ee] hover:text-white"
-                    : "bg-[#5b72ee] text-white hover:bg-[#4a61dd]"
+              <Button role="button" 
+                className={`rounded-full px-8 py-3 h-auto cursor-pointer
+                     "border-[#5b72ee] text-white hover:bg-[#272D6B] hover:text-white"
                   }`}
               >
                 {step.buttonText}

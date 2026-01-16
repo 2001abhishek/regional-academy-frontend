@@ -3,8 +3,9 @@ export function Subscribe() {
   return (
     <section className="py-16">
       <div className="container max-w-screen-xl mx-auto px-4">
-        <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-[#5A6FF0] via-[#3FA9E5] to-[#1CB5E0]">
-          <div className="grid grid-cols-1 lg:grid-cols-2 items-center min-h-[280px] px-8 py-12 lg:px-16">
+        <div className="relative rounded-3xl bg-[linear-gradient(90deg,#5B72EE,#29B9E7,#344188),radial-gradient(circle_at_65%_50%,rgba(255,255,255,0.3),transparent_60%)]
+  bg-blend-soft-light">
+          <div className="grid grid-cols-1 lg:grid-cols-2 items-center min-h-[280px] px-6 lg:pl-16 lg:pr-0 mr-[-50px]">
             
             {/* LEFT CONTENT */}
             <div className="text-white max-w-xl">
@@ -27,7 +28,7 @@ export function Subscribe() {
               <img
                 src="/subscribe-image.svg"
                 alt="Subscribe illustration"
-                className="max-w-[360px] w-full"
+                className="w-full mt-[-45px] h-[420]"
               />
             </div>
 
