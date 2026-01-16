@@ -7,21 +7,97 @@ import {
   DropdownMenuContent,
   DropdownMenuItem,
   DropdownMenuTrigger,
+  DropdownMenuSub,
+  DropdownMenuSubTrigger,
+  DropdownMenuSubContent,
 } from "@/components/ui/dropdown-menu"
 
 export function TopBar() {
   const quickGoals = ["B.Tech", "MBA", "M.Tech", "MBBS", "B.Com", "B.Sc", "BA", "BBA", "BCA"]
 
-  const goalCategories = [
-    "Engineering",
-    "Law",
-    "Agriculture",
-    "Medical",
-    "Design",
-    "Mass Communication & Media",
-    "Management",
-    "Architecture",
-    "Vocational & Skill-Based",
+  const categoriesWithCourses = [
+    {
+      name: "Engineering",
+      courses: [
+        "B.Tech (Bachelor of Technology)",
+        "M.Tech (Master of Technology)",
+        "BE (Bachelor of Engineering)",
+        "ME (Master of Engineering)",
+        "Diploma in Engineering",
+      ],
+    },
+    {
+      name: "Law",
+      courses: [
+        "LLB (Bachelor of Laws)",
+        "LLM (Master of Laws)",
+        "BA LLB (Integrated)",
+        "BBA LLB (Integrated)",
+      ],
+    },
+    {
+      name: "Agriculture",
+      courses: [
+        "B.Sc Agriculture",
+        "M.Sc Agriculture",
+        "B.Tech Agricultural Engineering",
+      ],
+    },
+    {
+      name: "Medical",
+      courses: [
+        "MBBS (Bachelor of Medicine)",
+        "BDS (Bachelor of Dental Surgery)",
+        "BAMS (Ayurvedic Medicine)",
+        "BHMS (Homeopathic Medicine)",
+        "B.Sc Nursing",
+        "Pharm.D (Doctor of Pharmacy)",
+      ],
+    },
+    {
+      name: "Design",
+      courses: [
+        "B.Des (Bachelor of Design)",
+        "M.Des (Master of Design)",
+        "BFA (Bachelor of Fine Arts)",
+        "MFA (Master of Fine Arts)",
+      ],
+    },
+    {
+      name: "Mass Communication & Media",
+      courses: [
+        "BJMC (Bachelor of Journalism)",
+        "MJMC (Master of Journalism)",
+        "BMM (Bachelor of Mass Media)",
+        "BA in Media Studies",
+      ],
+    },
+    {
+      name: "Management",
+      courses: [
+        "MBA (Master of Business Admin)",
+        "BBA (Bachelor of Business Admin)",
+        "PGDM (Post Graduate Diploma)",
+        "Executive MBA",
+      ],
+    },
+    {
+      name: "Architecture",
+      courses: [
+        "B.Arch (Bachelor of Architecture)",
+        "M.Arch (Master of Architecture)",
+        "M.Plan (Master of Planning)",
+      ],
+    },
+    {
+      name: "Vocational & Skill-Based",
+      courses: [
+        "ITI Courses",
+        "Polytechnic Diploma",
+        "B.Voc (Bachelor of Vocation)",
+        "Skill Development Programs",
+      ],
+    },
   ]
 
   return (
@@ -34,11 +110,20 @@ export function TopBar() {
                 Select Goal <ChevronDown className="h-4 w-4" />
               </button>
             </DropdownMenuTrigger>
-            <DropdownMenuContent align="start" className="w-56">
-              {goalCategories.map((category) => (
-                <DropdownMenuItem key={category} className="cursor-pointer">
-                  {category}
-                </DropdownMenuItem>
+            <DropdownMenuContent align="start" className="w-64">
+              {categoriesWithCourses.map((category) => (
+                <DropdownMenuSub key={category.name}>
+                  <DropdownMenuSubTrigger className="cursor-pointer">
+                    {category.name}
+                  </DropdownMenuSubTrigger>
+                  <DropdownMenuSubContent className="w-64">
+                    {category.courses.map((course) => (
+                      <DropdownMenuItem key={course} className="cursor-pointer">
+                        {course}
+                      </DropdownMenuItem>
+                    ))}
+                  </DropdownMenuSubContent>
+                </DropdownMenuSub>
               ))}
             </DropdownMenuContent>
           </DropdownMenu>
