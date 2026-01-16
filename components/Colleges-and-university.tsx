@@ -44,7 +44,7 @@ export function CollegesSection() {
                 />
 
                 {/* Download Button */}
-                <button role="button" className="absolute top-4 left-4 cursor-pointer flex items-center gap-3 bg-[#2bb0f4] text-white text-[16px] font-medium px-5 py-3 rounded-[8px] shadow-md hover:bg-[#1fa4e3] transition">
+                <button role="button" className="absolute top-4 left-4 cursor-pointer flex items-center gap-3 bg-[#2bb0f4] text-white text-[16px] font-medium px-3 py-2 rounded-[8px] shadow-md hover:bg-[#1fa4e3] transition">
                   <Download className="w-5 h-5" />
                   Download Brochure
                 </button>

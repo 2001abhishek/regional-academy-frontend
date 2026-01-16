@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { ChevronDown, Bell, Lightbulb } from "lucide-react"
+import { DropdownMenu } from "@radix-ui/react-dropdown-menu"
 
 export function TopBar() {
   const quick_goals = ["B.Tech", "MBA", "M.Tech", "MBBS", "B.Com", "B.Sc", "BA", "BBA", "BCA"]
