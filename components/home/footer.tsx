@@ -1,5 +1,5 @@
 import Link from "next/link"
-import { StudentsReview } from "@/components/students-review"
+import { StudentsReview } from "@/components/home/students-review"
 
 export function Footer() {
   return (
