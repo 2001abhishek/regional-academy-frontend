@@ -2,18 +2,21 @@ import type React from "react"
 import type { Metadata } from "next"
 import { Exo, Poppins } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
+import { TopBar } from "@/components/layout/top-bar"
+import { Header } from "@/components/layout/header"
+import { Footer } from "@/components/layout/footer"
 import "./globals.css"
 
 const exo = Exo({
   subsets: ['latin'],
-  weight: ['100','200','300','400','500','600','700','800','900'],
+  weight: ['100', '200', '300', '400', '500', '600', '700', '800', '900'],
   variable: '--font-exo',
   display: 'swap',
 })
 
 const poppins = Poppins({
   subsets: ['latin'],
-  weight: ['100','200','300','400','500','600','700','800','900'],
+  weight: ['100', '200', '300', '400', '500', '600', '700', '800', '900'],
   variable: '--font-poppins',
   display: 'swap',
 })
@@ -31,7 +34,12 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`${exo.variable} ${poppins.variable} font-sans antialiased`}>
-        {children}
+        <TopBar />
+        <Header />
+        <main className="min-h-screen">
+          {children}
+        </main>
+        <Footer />
         <Analytics />
       </body>
     </html>
