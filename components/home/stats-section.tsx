@@ -3,7 +3,7 @@ export function StatsSection() {
     { value: "10K+", label: "Successful Admissions" },
     { value: "30+", label: "Cities Covered" },
     { value: "11+", label: "Years of Excellence" },
-    { value: "40K+", label: "Education Counseling" },
+    { value: "500K+", label: "Education Counseling" },
   ]
 
   return (
