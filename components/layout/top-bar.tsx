@@ -102,7 +102,7 @@ export function TopBar() {
 
   return (
     <div className="bg-[#5b72ee] text-white text-sm">
-      <div className="w-full px-8 py-2.5 flex items-center justify-between">
+      <div className="w-full px-8 py-1.5 flex items-center justify-between">
         <div className="flex items-center gap-6">
           <DropdownMenu>
             <DropdownMenuTrigger asChild>
