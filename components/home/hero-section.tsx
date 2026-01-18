@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { ArrowUpRight, Search } from "lucide-react";
+import { EnquiryForm } from "@/components/enquiry-form";
 
 const heroImages = [
   "/hero-img.jpg",
@@ -12,7 +13,7 @@ const heroImages = [
 
 
 export function HeroSection() {
-const [current, setCurrent] = useState(0);
+  const [current, setCurrent] = useState(0);
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -25,8 +26,8 @@ const [current, setCurrent] = useState(0);
 
   return (
     <section className="relative h-[600px] md:h-[700px] overflow-hidden flex items-center">
-    
-          <div className="absolute inset-0 z-0">
+
+      <div className="absolute inset-0 z-0">
         {heroImages.map((img, index) => (
           <div
             key={index}
@@ -46,7 +47,7 @@ const [current, setCurrent] = useState(0);
       <div className="relative z-10 w-full mx-auto px-8 h-full flex flex-col justify-center items-end">
         <div className="lg:w-[50%] flex flex-col items-start text-left">
           <h1 className="font-heading text-[36px] md:text-6xl lg:text-[54px] font-bold text-white mb-8 leading-[1.5] text-left flex items-start">
-            Your Gateway to Top 
+            Your Gateway to Top
             Colleges in India & Abroad
           </h1>
 
@@ -69,10 +70,14 @@ const [current, setCurrent] = useState(0);
 
           {/* CTA Buttons */}
           <div className="flex flex-col max-w-[475px] sm:flex-row gap-3 w-full justify-start pl-0">
-            <button className="flex-1 flex items-center justify-between px-8 py-4 cursor-pointer rounded-full bg-gradient-to-r from-[#5b72ee] to-[#a855f7] text-white font-[500] text-[16px] hover:shadow-xl transition-all group max-w-[320px] border-[3px] border-[rgba(255,255,255,0.44)]">
-              Enquire Now
-              <ArrowUpRight className="h-6 w-6 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
-            </button>
+            <EnquiryForm
+              trigger={
+                <button className="flex-1 flex items-center justify-between px-8 py-4 cursor-pointer rounded-full bg-gradient-to-r from-[#5b72ee] to-[#a855f7] text-white font-[500] text-[16px] hover:shadow-xl transition-all group max-w-[320px] border-[3px] border-[rgba(255,255,255,0.44)]">
+                  Enquire Now
+                  <ArrowUpRight className="h-6 w-6 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
+                </button>
+              }
+            />
             <button className="flex-1 flex items-center justify-between px-8 py-4 cursor-pointer rounded-full bg-gradient-to-r from-[#29b9e7] to-[#5b72ee] text-white font-[500] text-[16px] hover:shadow-xl transition-all group max-w-[320px] border-[3px] border-[rgba(255,255,255,0.44)]">
               <div className="flex items-center gap-3">
                 <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
@@ -93,10 +98,9 @@ const [current, setCurrent] = useState(0);
             key={index}
             onClick={() => setCurrent(index)}
             className={`w-3 h-3 rounded-full transition-all cursor-pointer
-              ${
-                current === index
-                  ? "bg-[#5b72ee] ring-2 ring-white ring-offset-2 ring-offset-transparent shadow-lg"
-                  : "bg-white/50 hover:bg-white shadow-sm"
+              ${current === index
+                ? "bg-[#5b72ee] ring-2 ring-white ring-offset-2 ring-offset-transparent shadow-lg"
+                : "bg-white/50 hover:bg-white shadow-sm"
               }
             `}
             aria-label={`Go to slide ${index + 1}`}
