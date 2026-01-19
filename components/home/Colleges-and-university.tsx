@@ -23,7 +23,7 @@ export function CollegesSection() {
             </p>
           </div>
 
-          <button className="border border-[#252641] text-[#252641] px-6 py-2 rounded-full text-sm font-medium hover:bg-[#252641] hover:text-white transition">
+          <button role="button" type="button" className="cursor-pointer border border-[#252641] hover:border-[#5B72EE] text-[#252641] px-6 py-2 rounded-full text-sm font-medium hover:bg-[#5B72EE] hover:text-white transition">
             All Colleges
           </button>
         </div>

@@ -20,7 +20,7 @@ export function CategoriesSection() {
             <h2 className="font-heading text-[28px] lg:text-[32px] font-bold text-[#252641]">Top Categories</h2>
             <p className="text-[#848d9b] mt-1">Explore our Popular Categories</p>
           </div>
-          <button className="border border-[#252641] text-[#252641] px-6 py-2 rounded-full text-sm font-medium hover:bg-[#252641] hover:text-white transition-colors">
+          <button role="button" type="button" className="cursor-pointer border border-[#252641] hover:border-[#5B72EE] text-[#252641] px-6 py-2 rounded-full text-sm font-medium hover:bg-[#5B72EE] hover:text-white transition-colors">
             All Categories
           </button>
         </div>
