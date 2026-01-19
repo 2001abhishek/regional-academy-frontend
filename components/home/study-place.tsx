@@ -32,9 +32,9 @@ export function StudyPlace() {
   }
 
   return (
-    <section className="py-20 bg-white">
+    <section className="py-16 bg-white">
       <div className="container max-w-screen-xl mx-auto px-4 text-center">
-        <h2 className="font-heading text-[28px] lg:text-[32px] font-bold text-[#252641]">
+        <h2 className="font-heading text-[#252641]">
           Choose Your Favourite Destination!
         </h2>
         <p className="text-gray-500 text-lg mb-12">
@@ -84,17 +84,17 @@ export function StudyPlace() {
           </div>
 
           {/* ARROWS */}
-          <div className="sm:flex justify-center gap-4 mt-10">
-            <button
+          <div className="flex justify-center gap-2 mt-10">
+            <button role="button"
               onClick={() => scroll("left")}
-              className="w-12 h-12 rounded-full bg-[#a8b3f6] text-white flex items-center justify-center hover:bg-[#5b72ee] transition"
+              className="cursor-pointer w-12 h-12 rounded-full bg-[#a8b3f6] text-white flex items-center justify-center hover:bg-[#5b72ee] transition"
             >
               <ChevronLeft />
             </button>
 
-            <button
+            <button role="button"
               onClick={() => scroll("right")}
-              className="w-12 h-12 rounded-full bg-[#5b72ee] text-white flex items-center justify-center hover:scale-105 transition"
+              className="cursor-pointer w-12 h-12 rounded-full bg-[#5b72ee] text-white flex items-center justify-center hover:scale-105 transition"
             >
               <ChevronRight />
             </button>

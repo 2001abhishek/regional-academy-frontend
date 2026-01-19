@@ -15,7 +15,7 @@ export function CollegesSection() {
         {/* Header */}
         <div className="flex items-center justify-between mb-8">
           <div>
-            <h2 className="font-heading text-[28px] lg:text-[32px] font-bold text-[#252641]">
+            <h2 className="font-heading text-[#252641]">
               Colleges & University’s
             </h2>
             <p className="text-[#848d9b] mt-1">
@@ -23,7 +23,7 @@ export function CollegesSection() {
             </p>
           </div>
 
-          <button role="button" type="button" className="cursor-pointer border border-[#252641] hover:border-[#5B72EE] text-[#252641] px-6 py-2 rounded-full text-sm font-medium hover:bg-[#5B72EE] hover:text-white transition">
+          <button role="button" type="button" className="heading-button border-[#252641] hover:border-[#5B72EE] text-[#252641] transition">
             All Colleges
           </button>
         </div>

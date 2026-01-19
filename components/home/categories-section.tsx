@@ -17,22 +17,22 @@ export function CategoriesSection() {
       <div className="container max-w-screen-xl mx-auto px-4">
         <div className="flex items-center justify-between mb-8">
           <div>
-            <h2 className="font-heading text-[28px] lg:text-[32px] font-bold text-[#252641]">Top Categories</h2>
+            <h2 className="font-heading text-[#252641]">Top Categories</h2>
             <p className="text-[#848d9b] mt-1">Explore our Popular Categories</p>
           </div>
-          <button role="button" type="button" className="cursor-pointer border border-[#252641] hover:border-[#5B72EE] text-[#252641] px-6 py-2 rounded-full text-sm font-medium hover:bg-[#5B72EE] hover:text-white transition-colors">
+          <button role="button" type="button" className="heading-button border-[#252641] hover:border-[#5B72EE] text-[#252641] transition-colors">
             All Categories
           </button>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
           {categories.map((category, index) => (
             <div key={index} className="group cursor-pointer">
               <div className="relative overflow-hidden rounded-lg mb-3">
                 <img
                   src={category.image || "/placeholder.svg"}
                   alt={category.name}
-                  className="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300"
+                  className="w-full h-24 md:h-48 object-cover group-hover:scale-105 transition-transform duration-300"
                 />
               </div>
               <div className="flex items-center justify-between">

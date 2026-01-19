@@ -35,10 +35,10 @@ export function AdmissionGuide() {
   ]
 
   return (
-    <section className="py-20 bg-[#f1f1f9]">
+    <section className="py-16 bg-[#f1f1f9]">
       <div className="container mx-auto px-4 max-w-screen-xl">
         <div className="text-center mb-16">
-          <h2 className="font-heading text-[28px] lg:text-[32px] font-bold text-[#252641] mb-3">Admission Guide</h2>
+          <h2 className="font-heading text-[#252641] mb-3">Admission Guide</h2>
           <p className="text-[#848d9b]">Your step-by-step guide to securing admission in top colleges</p>
         </div>
 

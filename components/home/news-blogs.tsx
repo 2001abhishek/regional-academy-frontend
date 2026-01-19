@@ -12,12 +12,12 @@ export function NewsBlogs() {
   }))
 
   return (
-    <section className="py-20 bg-white">
+    <section className="py-16 bg-white">
       <div className="container max-w-screen-xl mx-auto px-4">
         {/* Header */}
         <div className="flex items-center justify-between mb-10">
           <div>
-            <h2 className="font-heading text-[28px] lg:text-[32px] font-bold text-[#252641]">
+            <h2 className="font-heading text-[#252641]">
               Top News / Blogs
             </h2>
             <p className="text-[#848d9b] mt-1">
@@ -25,7 +25,7 @@ export function NewsBlogs() {
             </p>
           </div>
 
-          <button role="button" type="button" className="cursor-pointer border border-[#252641] hover:border-[#5B72EE] text-[#252641] px-6 py-2 rounded-full text-sm font-medium hover:bg-[#5B72EE] hover:text-white transition">
+          <button role="button" type="button" className="heading-button border-[#252641] hover:border-[#5B72EE] text-[#252641] transition">
             All News And Blogs
           </button>
         </div>

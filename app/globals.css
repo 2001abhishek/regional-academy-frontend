@@ -138,6 +138,14 @@
     @apply bg-background text-foreground;
   }
 }
+@layer components {
+  h2.font-heading {
+    @apply text-[24px] md:text-[28px] lg:text-[32px] font-bold;
+  }
+  .heading-button{
+    @apply cursor-pointer border px-3 whitespace-nowrap md:px-6 py-2 rounded-full text-sm font-medium hover:bg-[#5B72EE] hover:text-white
+  }
+}
 .font-poppins{ font-family: var(--font-poppins) !important;}
 .header-menu.active{ font-weight: 600;}
 /* Use CSS class for heading font instead of var() reference */

@@ -23,12 +23,12 @@ export function StudentsReview() {
   }
 
   return (
-    <section className="py-20">
+    <section className="py-16">
       <div className="container max-w-screen-xl mx-auto px-4 relative">
         
         {/* Header */}
         <div className="flex items-center justify-between mb-12">
-          <h2 className="font-heading text-[28px] lg:text-[32px] font-bold text-[#fff]">
+          <h2 className="font-heading text-[#fff]">
             What our students have to say
           </h2>
 

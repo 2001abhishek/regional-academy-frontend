@@ -1,15 +1,15 @@
 
 export function Subscribe() {
   return (
-    <section className="py-16">
+    <section className="py-16 pt-0 md:pt-16">
       <div className="container max-w-screen-xl mx-auto px-4">
         <div className="relative rounded-3xl bg-[linear-gradient(90deg,#5B72EE,#29B9E7,#344188),radial-gradient(circle_at_65%_50%,rgba(255,255,255,0.3),transparent_60%)]
-  bg-blend-soft-light">
-          <div className="grid grid-cols-1 lg:grid-cols-2 items-center min-h-[280px] px-6 lg:pl-16 lg:pr-0 mr-[-50px]">
+  bg-blend-soft-light py-8 md:py-0">
+          <div className="grid grid-cols-1 lg:grid-cols-2 items-center min-h-[280px] px-6 lg:pl-16 lg:pr-0 md:mr-[-50px]">
             
             {/* LEFT CONTENT */}
             <div className="text-white max-w-xl">
-              <h2 className="font-heading text-[28px] lg:text-[32px] font-bold text-[#fff] mb-4">
+              <h2 className="font-heading text-[#fff] mb-4">
                 Subscribe For Regular Alerts
               </h2>
 
@@ -24,11 +24,11 @@ export function Subscribe() {
             </div>
 
             {/* RIGHT IMAGE */}
-            <div className="relative hidden lg:flex justify-end">
+            <div className="relative flex justify-end">
               <img
                 src="/subscribe-image.svg"
                 alt="Subscribe illustration"
-                className="w-full mt-[-45px] h-[420]"
+                className="w-full mt-[30px] md:mt-[-45px] h-[220] md:h-[420]"
               />
             </div>
 
