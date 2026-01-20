@@ -8,11 +8,12 @@ export function Header() {
 
   const navItems = [
     { label: "Home", href: "#", active: true },
-    { label: "About Us", href: "#" },
+    { label: "Exams", href: "#" },
     { label: "Courses", href: "#" },
     { label: "Categories", href: "#" },
     { label: "Careers", href: "#" },
     { label: "Blog", href: "#" },
+    { label: "About Us", href: "#" },
   ]
 
   return (
