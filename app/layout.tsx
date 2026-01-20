@@ -5,6 +5,7 @@ import { Analytics } from "@vercel/analytics/next"
 import { TopBar } from "@/components/layout/top-bar"
 import { Header } from "@/components/layout/header"
 import { Footer } from "@/components/layout/footer"
+import { CareerAssistant } from "@/components/career-assistant"
 import "./globals.css"
 
 const exo = Exo({
@@ -40,8 +41,10 @@ export default function RootLayout({
           {children}
         </main>
         <Footer />
+        <CareerAssistant />
         <Analytics />
       </body>
     </html>
   )
 }
+
