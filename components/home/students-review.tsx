@@ -23,7 +23,9 @@ export function StudentsReview() {
   }
 
   return (
-    <section className="py-16">
+    <section className="py-16" style={{
+        background: "linear-gradient(180deg, #272D6B 0%, #000431 100%)",
+      }}>
       <div className="container max-w-screen-xl mx-auto px-4 relative">
         
         {/* Header */}
@@ -33,16 +35,16 @@ export function StudentsReview() {
           </h2>
 
           <div className="flex gap-3">
-            <button
+            <button role="button"
               onClick={() => scroll("left")}
-              className="w-12 h-12 rounded-full bg-[#3a46a8] text-white flex items-center justify-center hover:bg-[#5b72ee] transition"
+              className="w-12 h-12 rounded-full cursor-pointer bg-[#3a46a8] text-white flex items-center justify-center hover:bg-[#5b72ee] transition"
             >
               <ChevronLeft />
             </button>
 
-            <button
+            <button role="button"
               onClick={() => scroll("right")}
-              className="w-12 h-12 rounded-full bg-[#5b72ee] text-white flex items-center justify-center hover:scale-105 transition"
+              className="w-12 h-12 rounded-full cursor-pointer bg-[#5b72ee] text-white flex items-center justify-center hover:scale-105 transition"
             >
               <ChevronRight />
             </button>
