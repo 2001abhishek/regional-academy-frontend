@@ -1,3 +1,4 @@
+import { Download } from "lucide-react"
 
 export function Subscribe() {
   return (
@@ -6,7 +7,7 @@ export function Subscribe() {
         <div className="relative rounded-3xl bg-[linear-gradient(90deg,#5B72EE,#29B9E7,#344188),radial-gradient(circle_at_65%_50%,rgba(255,255,255,0.3),transparent_60%)]
   bg-blend-soft-light py-8 md:py-0">
           <div className="grid grid-cols-1 lg:grid-cols-2 items-center min-h-[280px] px-6 lg:pl-16 lg:pr-0 md:mr-[-50px]">
-            
+
             {/* LEFT CONTENT */}
             <div className="text-white max-w-xl">
               <h2 className="font-heading text-[#fff] mb-4">
@@ -18,9 +19,20 @@ export function Subscribe() {
                 sed do eiusmod tempor
               </p>
 
-              <button className="bg-white text-[#252641] font-medium px-8 py-4 rounded-full hover:scale-105 transition">
-                Subscribe Now
-              </button>
+              <div className="flex flex-col sm:flex-row gap-4">
+                <button className="bg-white text-[#252641] font-medium px-8 py-4 rounded-full hover:scale-105 transition">
+                  Subscribe Now
+                </button>
+
+                <a
+                  href="/download/ra_brochure.pdf"
+                  download="Regional_Academy_Brochure.pdf"
+                  className="bg-transparent border-2 border-white text-white font-medium px-8 py-4 rounded-full hover:bg-white/10 hover:scale-105 transition flex items-center justify-center gap-2"
+                >
+                  <Download className="w-5 h-5" />
+                  Download Brochure
+                </a>
+              </div>
             </div>
 
             {/* RIGHT IMAGE */}
