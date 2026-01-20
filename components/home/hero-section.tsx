@@ -79,7 +79,7 @@ export function HeroSection() {
             />
 
             <a
-              href="https://wa.me/917852945081?text=Hi%20Regional%20Academy!%20I%20am%20interested%20in%20getting%20admission%20guidance.%20Please%20help%20me%20choose%20the%20right%20college."
+              href="https://wa.me/8018980222?text=Hi%20Regional%20Academy!%20I%20am%20interested%20in%20getting%20admission%20guidance.%20Please%20help%20me%20choose%20the%20right%20college."
               target="_blank"
               rel="noopener noreferrer"
               className="w-full sm:w-[240px] flex items-center justify-between px-7 py-4 cursor-pointer rounded-full bg-gradient-to-r from-[#29b9e7] to-[#5b72ee] text-white font-medium text-base hover:shadow-xl transition-all group border-[3px] border-white/30"
