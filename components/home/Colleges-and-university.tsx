@@ -10,26 +10,30 @@ export function CollegesSection() {
   }))
 
   return (
-    <section className="py-16 bg-[#F9F9F9]">
+    <section className="py-10 md:py-16 bg-[#F9F9F9]">
       <div className="container max-w-screen-xl mx-auto px-4">
         {/* Header */}
-        <div className="flex items-center justify-between mb-8">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6 md:mb-8">
           <div>
-            <h2 className="font-heading text-[#252641]">
-              Colleges & University’s
+            <h2 className="font-heading text-xl md:text-2xl lg:text-3xl text-[#252641]">
+              Colleges & University's
             </h2>
-            <p className="text-[#848d9b] mt-1">
+            <p className="text-sm md:text-base text-[#848d9b] mt-1">
               Explore our Popular Colleges
             </p>
           </div>
 
-          <button role="button" type="button" className="heading-button border-[#252641] hover:border-[#5B72EE] text-[#252641] transition">
+          <button
+            role="button"
+            type="button"
+            className="heading-button border-[#252641] hover:border-[#5B72EE] text-[#252641] transition text-sm md:text-base px-4 md:px-6 py-2 w-fit"
+          >
             All Colleges
           </button>
         </div>
 
-        {/* Grid */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        {/* Grid - Responsive: 1 col mobile, 2 cols tablet, 3 cols desktop */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
           {colleges.map((item, index) => (
             <div
               key={index}
@@ -40,13 +44,17 @@ export function CollegesSection() {
                 <img
                   src={item.image}
                   alt={item.name}
-                  className="w-full h-48 object-cover transition-transform duration-500 ease-in-out group-hover:scale-110"
+                  className="w-full h-36 sm:h-40 md:h-48 object-cover transition-transform duration-500 ease-in-out group-hover:scale-110"
                 />
 
-                {/* Download Button */}
-                <button role="button" className="absolute top-4 left-4 cursor-pointer flex items-center gap-3 bg-[#2bb0f4] text-white text-[16px] font-medium px-3 py-2 rounded-[8px] shadow-md hover:bg-[#1fa4e3] transition">
-                  <Download className="w-5 h-5" />
-                  Download Brochure
+                {/* Download Button - Responsive sizing */}
+                <button
+                  role="button"
+                  className="absolute top-2 left-2 md:top-4 md:left-4 cursor-pointer flex items-center gap-2 md:gap-3 bg-[#2bb0f4] text-white text-xs md:text-sm lg:text-base font-medium px-2 md:px-3 py-1.5 md:py-2 rounded-md md:rounded-lg shadow-md hover:bg-[#1fa4e3] transition"
+                >
+                  <Download className="w-4 h-4 md:w-5 md:h-5" />
+                  <span className="hidden xs:inline sm:inline">Download Brochure</span>
+                  <span className="xs:hidden sm:hidden">Brochure</span>
                 </button>
 
                 {/* Optional Overlay */}
@@ -54,32 +62,32 @@ export function CollegesSection() {
               </div>
 
               {/* Content */}
-              <div className="p-4">
-                <p className="text-[16px] text-gray-500 mb-1">
+              <div className="p-3 md:p-4">
+                <p className="text-xs md:text-sm lg:text-base text-gray-500 mb-1 truncate">
                   {item.location}
                 </p>
 
-                <h3 className="font-semibold text-[#252641] text-[20px] mb-3">
+                <h3 className="font-semibold text-[#252641] text-sm md:text-base lg:text-lg mb-2 md:mb-3 line-clamp-2">
                   {item.name}
                 </h3>
 
-                <div className="flex items-center gap-4 text-[16px] text-gray-500 mb-3">
+                <div className="flex items-center gap-3 md:gap-4 text-xs md:text-sm lg:text-base text-gray-500 mb-2 md:mb-3">
                   <span>⏱ {item.duration}</span>
                   <span>🎓 {item.students}</span>
                 </div>
 
                 {/* Footer */}
                 <div className="flex items-center justify-between">
-                  <div className="flex gap-1">
+                  <div className="flex gap-0.5 md:gap-1">
                     {Array.from({ length: 5 }).map((_, i) => (
                       <Star
                         key={i}
-                        className="w-4 h-4 fill-[#5B72EE] text-[#5B72EE]"
+                        className="w-3 h-3 md:w-4 md:h-4 fill-[#5B72EE] text-[#5B72EE]"
                       />
                     ))}
                   </div>
 
-                  <span className="text-sm font-medium text-[#252641]">
+                  <span className="text-xs md:text-sm font-medium text-[#252641] hover:text-[#5B72EE] transition-colors">
                     View More
                   </span>
                 </div>
