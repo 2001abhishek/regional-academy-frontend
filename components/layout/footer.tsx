@@ -1,5 +1,4 @@
 import Link from "next/link"
-import { StudentsReview } from "@/components/home/students-review"
 
 export function Footer() {
   return (
@@ -9,7 +8,6 @@ export function Footer() {
         background: "linear-gradient(180deg, #272D6B 0%, #000431 100%)",
       }}
     >
-      <StudentsReview />
       <div className="container max-w-screen-xl mx-auto px-4 py-20 flex-1">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
           {/* About */}
