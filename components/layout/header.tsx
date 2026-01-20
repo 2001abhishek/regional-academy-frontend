@@ -18,7 +18,7 @@ export function Header() {
   return (
     <header className="bg-white border-b border-[#ededed] sticky top-0 z-50">
       {/* Container - padding changes from mobile (px-4) to desktop (px-8) */}
-      <div className="w-full px-4 md:px-8 py-2 flex items-center justify-between">
+      <div className="w-full px-4 md:px-8 py-1 flex items-center justify-between">
 
         {/* Logo - Left side on all screens */}
         <Link href="/" className="flex items-center">
