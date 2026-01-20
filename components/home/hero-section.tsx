@@ -45,6 +45,18 @@ export function HeroSection() {
       <div className="relative z-10 w-full mx-auto px-6 md:px-12 lg:px-16 h-full flex flex-col justify-center items-center lg:items-end">
         <div className="w-full lg:w-[55%] flex flex-col items-center lg:items-start text-center lg:text-left">
 
+          {/* Study Abroad Badge */}
+          <a
+            href="/home/study-abroad"
+            className="inline-flex items-center gap-2 bg-gradient-to-r from-emerald-500 via-teal-500 to-cyan-500 px-4 py-2 rounded-full mb-4 text-white text-sm font-medium hover:shadow-lg hover:scale-105 transition-all group"
+          >
+            <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
+              <path strokeLinecap="round" strokeLinejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+            Study Abroad
+            <ArrowUpRight className="w-4 h-4 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+          </a>
+
           <h1 className="font-heading text-3xl md:text-5xl lg:text-[54px] font-bold text-white mb-6 md:mb-8 leading-tight lg:leading-[1.3]">
             Your Gateway to Top <br className="hidden md:block" />
             Colleges in India & Abroad
