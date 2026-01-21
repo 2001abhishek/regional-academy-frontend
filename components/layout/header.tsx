@@ -44,11 +44,11 @@ export function Header() {
           ))}
         </nav>
 
-     {/*
-  Right side: Auth Buttons (desktop) + Menu Icon (mobile)
+     
+  {/* Right side: Auth Buttons (desktop) + Menu Icon (mobile) */}
   <div className="flex items-center gap-2 md:gap-5">
     
-    Auth buttons - hidden on very small screens, show on sm+
+    {/* Auth buttons - hidden on very small screens, show on sm+ */}
     <Link
       href="#"
       className="hidden sm:flex items-center gap-1 md:gap-2 text-[#252641] hover:text-[#5b72ee] text-sm md:text-base font-medium"
@@ -64,18 +64,17 @@ export function Header() {
       Login
     </Link>
 
-    // Mobile Menu Button (Right on Mobile) would be place here once this component is ready 
-   
-  </div>
-*/}
-
- {/* Mobile Menu Button (Right on Mobile) */}
+{/* Mobile Menu Button (Right on Mobile) */}
     <button
       className="lg:hidden p-2 text-[#252641]"
       onClick={() => setIsOpen(!isOpen)}
     >
       {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
-    </button>
+    </button>   
+  </div>
+
+
+ 
 
       </div>
 
@@ -110,7 +109,7 @@ export function Header() {
           </nav>
 
           {/* Mobile Auth buttons inside sidebar */}
-          {/* <div className="mt-8 pt-6 border-t border-gray-200 flex flex-col gap-4 sm:hidden">
+          <div className="mt-8 pt-6 border-t border-gray-200 flex flex-col gap-4 sm:hidden">
             <Link href="#" className="flex items-center gap-2 text-[#252641] text-base font-medium">
               <User className="h-5 w-5" />
               Sign Up
@@ -121,7 +120,7 @@ export function Header() {
             >
               Login
             </Link>
-          </div> */}
+          </div>
         </div>
       </div>
     </header>
