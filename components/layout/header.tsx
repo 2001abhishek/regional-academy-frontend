@@ -44,28 +44,36 @@ export function Header() {
           ))}
         </nav>
 
-        {/* Right side: Auth Buttons (desktop) + Menu Icon (mobile) */}
-        <div className="flex items-center gap-2 md:gap-5">
-          {/* Auth buttons - hidden on very small screens, show on sm+ */}
-          <Link href="#" className="hidden sm:flex items-center gap-1 md:gap-2 text-[#252641] hover:text-[#5b72ee] text-sm md:text-base font-medium">
-            <User className="h-4 w-4 md:h-5 md:w-5" />
-            <span>Sign Up</span>
-          </Link>
-          <Link
-            href="#"
-            className="hidden sm:block bg-[#5b72ee] text-white px-4 md:px-7 py-1.5 md:py-2.5 rounded-full text-sm md:text-base font-medium hover:bg-[#4a61dd] transition-all"
-          >
-            Login
-          </Link>
+     {/*
+  Right side: Auth Buttons (desktop) + Menu Icon (mobile)
+  <div className="flex items-center gap-2 md:gap-5">
+    
+    Auth buttons - hidden on very small screens, show on sm+
+    <Link
+      href="#"
+      className="hidden sm:flex items-center gap-1 md:gap-2 text-[#252641] hover:text-[#5b72ee] text-sm md:text-base font-medium"
+    >
+      <User className="h-4 w-4 md:h-5 md:w-5" />
+      <span>Sign Up</span>
+    </Link>
 
-          {/* Mobile Menu Button (Right on Mobile) */}
-          <button
-            className="lg:hidden p-2 text-[#252641]"
-            onClick={() => setIsOpen(!isOpen)}
-          >
-            {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
-          </button>
-        </div>
+    <Link
+      href="#"
+      className="hidden sm:block bg-[#5b72ee] text-white px-4 md:px-7 py-1.5 md:py-2.5 rounded-full text-sm md:text-base font-medium hover:bg-[#4a61dd] transition-all"
+    >
+      Login
+    </Link>
+
+    Mobile Menu Button (Right on Mobile)
+    <button
+      className="lg:hidden p-2 text-[#252641]"
+      onClick={() => setIsOpen(!isOpen)}
+    >
+      {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+    </button>
+  </div>
+*/}
+
       </div>
 
       {/* Mobile/iPad Sidebar Menu overlay */}
@@ -99,7 +107,7 @@ export function Header() {
           </nav>
 
           {/* Mobile Auth buttons inside sidebar */}
-          <div className="mt-8 pt-6 border-t border-gray-200 flex flex-col gap-4 sm:hidden">
+          {/* <div className="mt-8 pt-6 border-t border-gray-200 flex flex-col gap-4 sm:hidden">
             <Link href="#" className="flex items-center gap-2 text-[#252641] text-base font-medium">
               <User className="h-5 w-5" />
               Sign Up
@@ -110,7 +118,7 @@ export function Header() {
             >
               Login
             </Link>
-          </div>
+          </div> */}
         </div>
       </div>
     </header>
