@@ -64,15 +64,18 @@ export function Header() {
       Login
     </Link>
 
-    Mobile Menu Button (Right on Mobile)
+    // Mobile Menu Button (Right on Mobile) would be place here once this component is ready 
+   
+  </div>
+*/}
+
+ {/* Mobile Menu Button (Right on Mobile) */}
     <button
       className="lg:hidden p-2 text-[#252641]"
       onClick={() => setIsOpen(!isOpen)}
     >
       {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
     </button>
-  </div>
-*/}
 
       </div>
 
