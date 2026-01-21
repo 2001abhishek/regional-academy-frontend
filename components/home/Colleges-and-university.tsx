@@ -1,13 +1,64 @@
 import { Download, Star } from "lucide-react"
 
 export function CollegesSection() {
-  const colleges = Array.from({ length: 6 }).map(() => ({
-    name: "IIMA - Indian Institute Of Management",
-    location: "Ahmedabad, Gujarat | UGC",
-    duration: "2 Weeks",
-    students: "156 Students",
-    image: "/law-college-building-with-columns.jpg",
-  }))
+  const colleges = [
+    {
+      name: "KIIT University",
+      location: "Bhubaneswar, Odisha | UGC",
+      duration: "4 Years",
+      students: "30,000+ Students",
+      image: "/popular-colleges/KIIT-UNIVERSITY.png",
+    },
+    {
+      name: "SOA University (Siksha 'O' Anusandhan)",
+      location: "Bhubaneswar, Odisha | UGC",
+      duration: "4 Years",
+      students: "20,000+ Students",
+      image: "/popular-colleges/SOA-UNIVERSITY.png",
+    },
+    {
+      name: "Birla Global University",
+      location: "Bhubaneswar, Odisha | UGC",
+      duration: "4 Years",
+      students: "5,000+ Students",
+      image: "/popular-colleges/BIRLA-GLOBAL-UNIVERSITY.png",
+    },
+    {
+      name: "C V Raman Global University",
+      location: "Bhubaneswar, Odisha | UGC",
+      duration: "4 Years",
+      students: "10,000+ Students",
+      image: "/popular-colleges/C-V-RAMANA-GLOBAL-UNIVERSITY.png",
+    },
+    {
+      name: "Silicon University",
+      location: "Bhubaneswar, Odisha | UGC",
+      duration: "4 Years",
+      students: "8,000+ Students",
+      image: "/popular-colleges/SILICON-UNIVERSITY.png",
+    },
+    {
+      name: "DRIEMS University",
+      location: "Cuttack, Odisha | UGC",
+      duration: "4 Years",
+      students: "5,000+ Students",
+      image: "/popular-colleges/DRIMS-UNIVERSITY.png",
+    },
+    {
+      name: "Sri Sri University",
+      location: "Cuttack, Odisha | UGC",
+      duration: "4 Years",
+      students: "3,500+ Students",
+      image: "/popular-colleges/SRI-SRI-UNIVERSITY.png",
+    },
+    {
+      name: "Centurion University",
+      location: "Paralakhemundi, Odisha | UGC",
+      duration: "4 Years",
+      students: "15,000+ Students",
+      image: "/popular-colleges/centurion-university.png",
+    },
+  ]
 
   return (
     <section className="py-10 md:py-16 bg-[#F9F9F9]">
@@ -32,8 +83,8 @@ export function CollegesSection() {
           </button>
         </div>
 
-        {/* Grid - Responsive: 1 col mobile, 2 cols tablet, 3 cols desktop */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
+        {/* Grid - Responsive: 1 col mobile, 2 cols tablet, 4 cols desktop */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
           {colleges.map((item, index) => (
             <div
               key={index}
