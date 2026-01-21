@@ -53,15 +53,15 @@ export function ForeignUniversities() {
     ]
 
     return (
-        <section className="py-10 md:py-16 bg-[#FFF]">
+        <section className="py-10 md:py-16 bg-background">
             <div className="container max-w-screen-xl mx-auto px-4">
                 {/* Header */}
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6 md:mb-8">
                     <div>
-                        <h2 className="font-heading text-xl md:text-2xl lg:text-3xl text-[#252641]">
+                        <h2 className="font-heading text-xl md:text-2xl lg:text-3xl text-foreground">
                             Top Foreign Universities
                         </h2>
-                        <p className="text-sm md:text-base text-[#848d9b] mt-1">
+                        <p className="text-sm md:text-base text-muted-foreground mt-1">
                             Explore world-renowned universities across the globe
                         </p>
                     </div>
@@ -69,7 +69,7 @@ export function ForeignUniversities() {
                     <button
                         role="button"
                         type="button"
-                        className="heading-button border-[#f59e0b] hover:bg-[#f59e0b] text-[#f59e0b] hover:text-white  transition text-sm md:text-base px-4 md:px-6 py-2 w-fit"
+                        className="heading-button border-[var(--study-abroad-primary)] hover:bg-[var(--study-abroad-primary)] text-[var(--study-abroad-primary)] hover:text-white transition text-sm md:text-base px-4 md:px-6 py-2 w-fit"
                     >
                         All Universities
                     </button>
@@ -80,7 +80,7 @@ export function ForeignUniversities() {
                     {universities.map((item, index) => (
                         <div
                             key={index}
-                            className="group bg-white relative overflow-hidden rounded-xl border shadow-sm hover:shadow-lg transition cursor-pointer"
+                            className="group bg-card relative overflow-hidden rounded-xl border border-border shadow-sm hover:shadow-lg transition cursor-pointer"
                         >
                             {/* Image Wrapper */}
                             <div className="relative overflow-hidden rounded-t-xl h-36 sm:h-40 md:h-48 w-full">
@@ -90,15 +90,10 @@ export function ForeignUniversities() {
                                     className="w-full h-full object-cover transition-transform duration-500 ease-in-out group-hover:scale-110"
                                 />
 
-                                {/* Country Flag Badge */}
-                                {/* <div className="absolute top-2 right-2 md:top-4 md:right-4 bg-white/90 backdrop-blur-sm px-3 py-1.5 rounded-full text-xs md:text-sm font-medium shadow-md">
-                                    {item.country} {item.ranking}
-                                </div> */}
-
                                 {/* Download Button - Responsive sizing */}
                                 <button
                                     role="button"
-                                    className="absolute top-2 left-2 md:top-4 md:left-4 cursor-pointer flex items-center gap-2 md:gap-3 bg-gradient-to-r from-teal-500 to-cyan-500 text-white text-xs md:text-sm lg:text-base font-medium px-2 md:px-3 py-1.5 md:py-2 rounded-md md:rounded-lg shadow-md hover:from-teal-600 hover:to-cyan-600 transition"
+                                    className="absolute top-2 left-2 md:top-4 md:left-4 cursor-pointer flex items-center gap-2 md:gap-3 bg-gradient-to-r from-[var(--study-abroad-primary)] to-[var(--study-abroad-secondary)] text-white text-xs md:text-sm lg:text-base font-medium px-2 md:px-3 py-1.5 md:py-2 rounded-md md:rounded-lg shadow-md hover:opacity-90 transition"
                                 >
                                     <Download className="w-4 h-4 md:w-5 md:h-5" />
                                     <span className="hidden xs:inline sm:inline">Download Brochure</span>
@@ -111,16 +106,16 @@ export function ForeignUniversities() {
 
                             {/* Content */}
                             <div className="p-3 md:p-4">
-                                <div className="flex items-center gap-1 text-xs md:text-sm text-gray-500 mb-1">
+                                <div className="flex items-center gap-1 text-xs md:text-sm text-muted-foreground mb-1">
                                     <MapPin className="w-3 h-3" />
                                     <span className="truncate">{item.location}</span>
                                 </div>
 
-                                <h3 className="font-semibold text-[#252641] text-sm md:text-base lg:text-lg mb-2 md:mb-3 line-clamp-2">
+                                <h3 className="font-semibold text-foreground text-sm md:text-base lg:text-lg mb-2 md:mb-3 line-clamp-2">
                                     {item.name}
                                 </h3>
 
-                                <div className="flex items-center gap-3 md:gap-4 text-xs md:text-sm lg:text-base text-gray-500 mb-2 md:mb-3">
+                                <div className="flex items-center gap-3 md:gap-4 text-xs md:text-sm lg:text-base text-muted-foreground mb-2 md:mb-3">
                                     <span>🎓 {item.students}</span>
                                 </div>
 
@@ -130,12 +125,12 @@ export function ForeignUniversities() {
                                         {Array.from({ length: 5 }).map((_, i) => (
                                             <Star
                                                 key={i}
-                                                className="w-3 h-3 md:w-4 md:h-4 fill-teal-500 text-teal-500"
+                                                className="w-3 h-3 md:w-4 md:h-4 fill-[var(--study-abroad-primary)] text-[var(--study-abroad-primary)]"
                                             />
                                         ))}
                                     </div>
 
-                                    <span className="text-xs md:text-sm font-medium text-teal-600 hover:text-cyan-600 transition-colors">
+                                    <span className="text-xs md:text-sm font-medium text-[var(--study-abroad-primary)] hover:text-[var(--study-abroad-accent)] transition-colors">
                                         View Details →
                                     </span>
                                 </div>
