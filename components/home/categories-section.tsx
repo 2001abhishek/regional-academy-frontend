@@ -13,14 +13,14 @@ export function CategoriesSection() {
   ]
 
   return (
-    <section className="py-16 bg-white">
+    <section className="py-16 bg-background">
       <div className="container max-w-screen-xl mx-auto px-4">
         <div className="flex items-center justify-between mb-8">
           <div>
-            <h2 className="font-heading text-[#252641]">Top Categories</h2>
-            <p className="text-[#848d9b] mt-1">Explore our Popular Categories</p>
+            <h2 className="font-heading text-foreground">Top Categories</h2>
+            <p className="text-muted-foreground mt-1">Explore our Popular Categories</p>
           </div>
-          <button role="button" type="button" className="heading-button border-[#252641] hover:border-[#5B72EE] text-[#252641] hover:text-white transition-colors">
+          <button role="button" type="button" className="heading-button border-foreground hover:border-primary text-foreground hover:text-white transition-colors">
             All Categories
           </button>
         </div>
@@ -37,11 +37,11 @@ export function CategoriesSection() {
               </div>
               <div className="flex items-center justify-between">
                 <div>
-                  <h3 className="font-medium text-[#252641]">{category.name}</h3>
-                  <p className="text-sm text-[#848d9b]">{category.colleges} Colleges</p>
+                  <h3 className="font-medium text-foreground">{category.name}</h3>
+                  <p className="text-sm text-muted-foreground">{category.colleges} Colleges</p>
                 </div>
-                <div className="w-8 h-8 rounded-full border border-[#5b72ee] flex items-center justify-center group-hover:bg-[#5b72ee] transition-colors">
-                  <ArrowUpRight className="h-4 w-4 text-[#5b72ee] group-hover:text-white transition-colors" />
+                <div className="w-8 h-8 rounded-full border border-primary flex items-center justify-center group-hover:bg-primary transition-colors">
+                  <ArrowUpRight className="h-4 w-4 text-primary group-hover:text-white transition-colors" />
                 </div>
               </div>
             </div>

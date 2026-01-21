@@ -43,6 +43,7 @@
   --dark-blue: #272d6b;
   --deep-blue: #002b6b;
   --blue: #5b72ee;
+  --blue-hover: #4a61dd;
   --light-blue: #29b9e7;
   --light-cyan: #c6f1ff;
   --gray: #848d9b;
@@ -50,6 +51,12 @@
   --off-white: #fafafa;
   --very-light-blue: #f7f7ff;
   --light-lavender: #f1f1f9;
+  --section-bg: #f9f9f9;
+  --section-bg-alt: #f2f2f2;
+  --overlay-dark: #000a3d;
+  --purple: #a855f7;
+  --purple-gradient: #6b5ce7;
+  --cyan-gradient: #25c3d4;
 
   /* Study Abroad Theme Colors */
   --study-abroad-primary: #14b8a6;

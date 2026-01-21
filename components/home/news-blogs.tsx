@@ -12,20 +12,20 @@ export function NewsBlogs() {
   }))
 
   return (
-    <section className="py-16 bg-white">
+    <section className="py-16 bg-background">
       <div className="container max-w-screen-xl mx-auto px-4">
         {/* Header */}
         <div className="flex items-center justify-between mb-10">
           <div>
-            <h2 className="font-heading text-[#252641]">
+            <h2 className="font-heading text-foreground">
               Top News / Blogs
             </h2>
-            <p className="text-[#848d9b] mt-1">
+            <p className="text-muted-foreground mt-1">
               Explore our News & Blogs
             </p>
           </div>
 
-          <button role="button" type="button" className="heading-button border-[#252641] hover:border-[#5B72EE] text-[#252641] transition">
+          <button role="button" type="button" className="heading-button border-foreground hover:border-primary text-foreground transition">
             All News And Blogs
           </button>
         </div>
@@ -35,7 +35,7 @@ export function NewsBlogs() {
           {blogs.map((item, index) => (
             <div
               key={index}
-              className="bg-white rounded-2xl shadow-lg shadow-[#eef1ff] overflow-hidden hover:shadow-xl transition cursor-pointer"
+              className="bg-card rounded-2xl shadow-lg shadow-[#eef1ff] overflow-hidden hover:shadow-xl transition cursor-pointer"
             >
               {/* Image */}
               <div className="p-4">
@@ -49,7 +49,7 @@ export function NewsBlogs() {
               {/* Content */}
               <div className="px-6 pb-6">
                 {/* Meta */}
-                <div className="flex items-center justify-between text-sm text-[#5b72ee] mb-4">
+                <div className="flex items-center justify-between text-sm text-primary mb-4">
                   <div className="flex items-center gap-2">
                     <Grid className="w-4 h-4" />
                     <span>{item.category}</span>
@@ -62,12 +62,12 @@ export function NewsBlogs() {
                 </div>
 
                 {/* Title */}
-                <h3 className="text-lg font-semibold text-[#252641] leading-snug mb-4">
+                <h3 className="text-lg font-semibold text-foreground leading-snug mb-4">
                   {item.title}
                 </h3>
 
                 {/* Description */}
-                <p className="text-[#848d9b] text-sm leading-relaxed">
+                <p className="text-muted-foreground text-sm leading-relaxed">
                   {item.description}
                 </p>
               </div>

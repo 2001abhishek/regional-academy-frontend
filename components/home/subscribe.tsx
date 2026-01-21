@@ -4,13 +4,13 @@ export function Subscribe() {
   return (
     <section className="py-16 pt-0 md:pt-16">
       <div className="container max-w-screen-xl mx-auto px-4">
-        <div className="relative rounded-3xl bg-[linear-gradient(90deg,#5B72EE,#29B9E7,#344188),radial-gradient(circle_at_65%_50%,rgba(255,255,255,0.3),transparent_60%)]
+        <div className="relative rounded-3xl bg-[linear-gradient(90deg,var(--blue),var(--light-blue),var(--dark-blue)),radial-gradient(circle_at_65%_50%,rgba(255,255,255,0.3),transparent_60%)]
   bg-blend-soft-light py-8 md:py-0">
           <div className="grid grid-cols-1 lg:grid-cols-2 items-center min-h-[280px] px-6 lg:pl-16 lg:pr-0 md:mr-[-50px]">
 
             {/* LEFT CONTENT */}
             <div className="text-white max-w-xl">
-              <h2 className="font-heading text-[#fff] mb-4">
+              <h2 className="font-heading text-white mb-4">
                 Subscribe For Regular Alerts
               </h2>
 
@@ -20,7 +20,7 @@ export function Subscribe() {
               </p>
 
               <div className="flex flex-col sm:flex-row gap-4">
-                <button className="bg-white text-[#252641] font-medium px-8 py-4 rounded-full hover:scale-105 transition">
+                <button className="bg-white text-foreground font-medium px-8 py-4 rounded-full hover:scale-105 transition">
                   Subscribe Now
                 </button>
 

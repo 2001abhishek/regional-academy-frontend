@@ -5,7 +5,7 @@ import { useEffect, useState, useRef } from "react"
 function AnimatedNumber({ value }: { value: string }) {
   const [displayValue, setDisplayValue] = useState(0)
   const countRef = useRef<HTMLDivElement>(null)
-  
+
   // Parse "10K+" -> number: 10, suffix: "K+"
   const numericTarget = parseInt(value.replace(/[^0-9]/g, ""))
   const suffix = value.replace(/[0-9]/g, "")
@@ -15,7 +15,7 @@ function AnimatedNumber({ value }: { value: string }) {
     const duration = 2000 // 2 seconds
     const totalFrames = 60
     const increment = numericTarget / totalFrames
-    
+
     // Intersection Observer to start animation when visible
     const observer = new IntersectionObserver((entries) => {
       if (entries[0].isIntersecting) {
@@ -32,7 +32,7 @@ function AnimatedNumber({ value }: { value: string }) {
     }, { threshold: 0.1 })
 
     if (countRef.current) observer.observe(countRef.current)
-    
+
     return () => observer.disconnect()
   }, [numericTarget])
 
@@ -55,9 +55,10 @@ export function StatsSection() {
           {stats.map((stat, index) => (
             <div
               key={index}
-              className={`py-8 px-4 text-center ${
-                index < 2 ? "bg-gradient-to-r from-[#5b72ee] to-[#6b5ce7]" : "bg-gradient-to-r from-[#29b9e7] to-[#25c3d4]"
-              } ${index % 2 !== 0 ? "border-l border-white/20" : ""}`}
+              className={`py-8 px-4 text-center ${index < 2
+                  ? "bg-gradient-to-r from-primary to-[var(--purple-gradient)]"
+                  : "bg-gradient-to-r from-secondary to-[var(--cyan-gradient)]"
+                } ${index % 2 !== 0 ? "border-l border-white/20" : ""}`}
             >
               <div className="font-heading text-2xl sm:text-3xl font-bold text-white">
                 <AnimatedNumber value={stat.value} />
@@ -73,7 +74,7 @@ export function StatsSection() {
       {/* Desktop: Two-tone horizontal layout */}
       <div className="hidden lg:flex w-full">
         {/* Left section */}
-        <div className="flex-1 bg-gradient-to-r from-[#5b72ee] to-[#6b5ce7] py-8">
+        <div className="flex-1 bg-gradient-to-r from-primary to-[var(--purple-gradient)] py-8">
           <div className="flex justify-end">
             <div className="flex items-center">
               {stats.slice(0, 2).map((stat, index) => (
@@ -89,7 +90,7 @@ export function StatsSection() {
         </div>
 
         {/* Right section */}
-        <div className="flex-1 bg-gradient-to-r from-[#29b9e7] to-[#20c5d9] py-8">
+        <div className="flex-1 bg-gradient-to-r from-secondary to-[var(--cyan-gradient)] py-8">
           <div className="flex justify-start">
             <div className="flex items-center">
               {stats.slice(2, 4).map((stat, index) => (

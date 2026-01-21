@@ -36,7 +36,7 @@ export function HeroSection() {
           >
             {/* Dark Overlays for better text contrast */}
             <div className="absolute inset-0 bg-black/40 lg:bg-transparent" />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#000A3D]/90 via-[#000A3D]/40 to-transparent lg:bg-gradient-to-r lg:from-transparent lg:to-[#000A3D]/80" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[var(--overlay-dark)]/90 via-[var(--overlay-dark)]/40 to-transparent lg:bg-gradient-to-r lg:from-transparent lg:to-[var(--overlay-dark)]/80" />
           </div>
         ))}
       </div>
@@ -52,16 +52,16 @@ export function HeroSection() {
 
           {/* Search Bar - Responsive padding and width */}
           <div className="w-full max-w-[650px] mb-8 md:mb-10">
-            <div className="relative bg-white rounded-2xl md:rounded-full p-1.5 md:p-2 shadow-2xl flex flex-col md:flex-row items-center gap-2">
+            <div className="relative bg-card rounded-2xl md:rounded-full p-1.5 md:p-2 shadow-2xl flex flex-col md:flex-row items-center gap-2">
               <div className="hidden md:flex pl-4 pr-1">
-                <Search className="h-5 w-5 text-[#002B6B]" />
+                <Search className="h-5 w-5 text-[var(--deep-blue)]" />
               </div>
               <input
                 type="text"
                 placeholder="Search college, exams, courses..."
-                className="w-full flex-1 px-4 md:px-0 py-3 bg-transparent text-[#252641] placeholder:text-[#848d9b] text-sm md:text-base focus:outline-none"
+                className="w-full flex-1 px-4 md:px-0 py-3 bg-transparent text-foreground placeholder:text-muted-foreground text-sm md:text-base focus:outline-none"
               />
-              <button className="w-full md:w-auto bg-[#5b72ee] hover:bg-[#4a61dd] text-white px-8 py-3 rounded-xl md:rounded-full text-base font-medium transition-all active:scale-95">
+              <button className="w-full md:w-auto bg-primary hover:bg-[var(--blue-hover)] text-primary-foreground px-8 py-3 rounded-xl md:rounded-full text-base font-medium transition-all active:scale-95">
                 Search
               </button>
             </div>
@@ -71,7 +71,7 @@ export function HeroSection() {
           <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto justify-center lg:justify-start">
             <EnquiryForm
               trigger={
-                <button className="w-full sm:w-[240px] flex items-center justify-between px-7 py-4 cursor-pointer rounded-full bg-gradient-to-r from-[#5b72ee] to-[#a855f7] text-white font-medium text-base hover:shadow-xl transition-all group border-[3px] border-white/30">
+                <button className="w-full sm:w-[240px] flex items-center justify-between px-7 py-4 cursor-pointer rounded-full bg-gradient-to-r from-primary to-[var(--purple)] text-white font-medium text-base hover:shadow-xl transition-all group border-[3px] border-white/30">
                   Enquire Now
                   <ArrowUpRight className="h-5 w-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
                 </button>
@@ -82,7 +82,7 @@ export function HeroSection() {
               href="https://wa.me/918018980222?text=Hi%20Regional%20Academy!%20I%20am%20interested%20in%20getting%20admission%20guidance.%20Please%20help%20me%20choose%20the%20right%20college."
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full sm:w-[240px] flex items-center justify-between px-7 py-4 cursor-pointer rounded-full bg-gradient-to-r from-[#29b9e7] to-[#5b72ee] text-white font-medium text-base hover:shadow-xl transition-all group border-[3px] border-white/30"
+              className="w-full sm:w-[240px] flex items-center justify-between px-7 py-4 cursor-pointer rounded-full bg-gradient-to-r from-secondary to-primary text-white font-medium text-base hover:shadow-xl transition-all group border-[3px] border-white/30"
             >
               <div className="flex items-center gap-2">
                 <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
@@ -96,7 +96,7 @@ export function HeroSection() {
             {/* Study Abroad Button */}
             <a
               href="/home/study-abroad"
-              className="w-full sm:w-[240px] flex items-center justify-between px-7 py-4 cursor-pointer rounded-full bg-gradient-to-r from-teal-500 to-cyan-500 text-white font-medium text-base hover:shadow-xl hover:from-teal-600 hover:to-cyan-600 transition-all group border-[3px] border-white/30"
+              className="w-full sm:w-[240px] flex items-center justify-between px-7 py-4 cursor-pointer rounded-full bg-gradient-to-r from-[var(--study-abroad-primary)] to-[var(--study-abroad-secondary)] text-white font-medium text-base hover:shadow-xl hover:opacity-90 transition-all group border-[3px] border-white/30"
             >
               <div className="flex items-center gap-2">
                 <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
@@ -118,7 +118,7 @@ export function HeroSection() {
             onClick={() => setCurrent(index)}
             className={`w-2.5 h-2.5 md:w-3 md:h-3 rounded-full transition-all 
               ${current === index
-                ? "bg-[#5b72ee] w-6 md:w-8 ring-2 ring-white"
+                ? "bg-primary w-6 md:w-8 ring-2 ring-white"
                 : "bg-white/50 hover:bg-white"
               }
             `}
