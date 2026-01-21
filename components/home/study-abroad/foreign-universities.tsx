@@ -53,7 +53,7 @@ export function ForeignUniversities() {
     ]
 
     return (
-        <section className="py-10 md:py-16 bg-[#FFF8F0]">
+        <section className="py-10 md:py-16 bg-[#FFF]">
             <div className="container max-w-screen-xl mx-auto px-4">
                 {/* Header */}
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6 md:mb-8">
@@ -69,7 +69,7 @@ export function ForeignUniversities() {
                     <button
                         role="button"
                         type="button"
-                        className="heading-button border-[#f59e0b] hover:bg-[#f59e0b] hover:text-white text-[#f59e0b] transition text-sm md:text-base px-4 md:px-6 py-2 w-fit"
+                        className="heading-button border-[#f59e0b] hover:bg-[#f59e0b] text-[#f59e0b] hover:text-white  transition text-sm md:text-base px-4 md:px-6 py-2 w-fit"
                     >
                         All Universities
                     </button>
@@ -91,9 +91,9 @@ export function ForeignUniversities() {
                                 />
 
                                 {/* Country Flag Badge */}
-                                <div className="absolute top-2 right-2 md:top-4 md:right-4 bg-white/90 backdrop-blur-sm px-3 py-1.5 rounded-full text-xs md:text-sm font-medium shadow-md">
+                                {/* <div className="absolute top-2 right-2 md:top-4 md:right-4 bg-white/90 backdrop-blur-sm px-3 py-1.5 rounded-full text-xs md:text-sm font-medium shadow-md">
                                     {item.country} {item.ranking}
-                                </div>
+                                </div> */}
 
                                 {/* Download Button - Responsive sizing */}
                                 <button

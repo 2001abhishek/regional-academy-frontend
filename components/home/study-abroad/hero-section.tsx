@@ -91,10 +91,10 @@ export function StudyAbroadHero() {
                     </div>
 
                     {/* CTA Buttons */}
-                    <div className="flex flex-col sm:flex-row flex-wrap gap-4 w-full sm:w-auto justify-center lg:justify-start">
+                    <div className="flex flex-col sm:flex-row flex-wrap gap-2 w-full sm:w-auto justify-center lg:justify-start">
                         <EnquiryForm
                             trigger={
-                                <button className="w-full sm:w-[220px] flex items-center justify-between px-6 py-4 cursor-pointer rounded-full bg-gradient-to-r from-[#f59e0b] to-[#ef4444] text-white font-medium text-base hover:shadow-xl transition-all group border-[3px] border-white/30">
+                                <button className="w-full sm:w-[240px] flex items-center justify-between px-5 py-4 cursor-pointer rounded-full bg-gradient-to-r from-[#f59e0b] to-[#ef4444] text-white font-medium text-base hover:shadow-xl transition-all group border-[3px] border-white/30 whitespace-nowrap">
                                     Get Free Counseling
                                     <ArrowUpRight className="h-5 w-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
                                 </button>
@@ -105,7 +105,7 @@ export function StudyAbroadHero() {
                             href="https://wa.me/918018980222?text=Hi%20Regional%20Academy!%20I%20am%20interested%20in%20studying%20abroad.%20Please%20guide%20me."
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="w-full sm:w-[200px] flex items-center justify-between px-6 py-4 cursor-pointer rounded-full bg-gradient-to-r from-[#25D366] to-[#128C7E] text-white font-medium text-base hover:shadow-xl transition-all group border-[3px] border-white/30"
+                            className="w-full sm:w-[200px] flex items-center justify-between px-5 py-4 cursor-pointer rounded-full bg-gradient-to-r from-[#29b9e7] to-[#5b72ee] text-white font-medium text-base hover:shadow-xl transition-all group border-[3px] border-white/30"
                         >
                             <div className="flex items-center gap-2">
                                 <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
