@@ -77,7 +77,7 @@ export function CollegesSection() {
           <button
             role="button"
             type="button"
-            className="heading-button border-[#252641] hover:border-[#5B72EE] text-[#252641] transition text-sm md:text-base px-4 md:px-6 py-2 w-fit"
+            className="heading-button border-[#252641] hover:border-[#5B72EE] text-[#252641]  hover:text-white transition text-sm md:text-base px-4 md:px-6 py-2 w-fit"
           >
             All Colleges
           </button>

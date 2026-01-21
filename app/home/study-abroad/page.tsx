@@ -12,6 +12,7 @@ import { CareerPlacements } from "@/components/home/career-placements"
 import { CompareColleges } from "@/components/home/compare-colleges"
 
 export default function StudyAbroad() {
+    
     return (
         <>
             {/* Study Abroad Specific Sections */}

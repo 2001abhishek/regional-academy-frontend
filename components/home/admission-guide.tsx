@@ -59,7 +59,7 @@ export function AdmissionGuide() {
 
               <Button role="button" 
                 className={`rounded-[10px] px-8 py-3 h-auto cursor-pointer
-                     "border-[#5b72ee] text-white hover:bg-[#272D6B] hover:text-white"
+                     "border-[#5b72ee] text-white hover:bg-[#4a61dd] hover:text-white"
                   }`}
               >
                 {step.buttonText}
