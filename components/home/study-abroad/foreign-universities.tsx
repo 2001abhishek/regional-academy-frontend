@@ -53,7 +53,7 @@ export function ForeignUniversities() {
     ]
 
     return (
-        <section className="py-10 md:py-16 bg-[#FFF8F0]">
+        <section className="py-10 md:py-16 bg-teal-50">
             <div className="container max-w-screen-xl mx-auto px-4">
                 {/* Header */}
                 <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6 md:mb-8">
@@ -69,7 +69,7 @@ export function ForeignUniversities() {
                     <button
                         role="button"
                         type="button"
-                        className="heading-button border-[#f59e0b] hover:bg-[#f59e0b] hover:text-white text-[#f59e0b] transition text-sm md:text-base px-4 md:px-6 py-2 w-fit"
+                        className="heading-button border-teal-500 hover:bg-teal-500 hover:text-white text-teal-600 transition text-sm md:text-base px-4 md:px-6 py-2 w-fit"
                     >
                         All Universities
                     </button>
@@ -98,7 +98,7 @@ export function ForeignUniversities() {
                                 {/* Download Button - Responsive sizing */}
                                 <button
                                     role="button"
-                                    className="absolute top-2 left-2 md:top-4 md:left-4 cursor-pointer flex items-center gap-2 md:gap-3 bg-gradient-to-r from-[#f59e0b] to-[#ef4444] text-white text-xs md:text-sm lg:text-base font-medium px-2 md:px-3 py-1.5 md:py-2 rounded-md md:rounded-lg shadow-md hover:opacity-90 transition"
+                                    className="absolute top-2 left-2 md:top-4 md:left-4 cursor-pointer flex items-center gap-2 md:gap-3 bg-gradient-to-r from-teal-500 to-cyan-500 text-white text-xs md:text-sm lg:text-base font-medium px-2 md:px-3 py-1.5 md:py-2 rounded-md md:rounded-lg shadow-md hover:from-teal-600 hover:to-cyan-600 transition"
                                 >
                                     <Download className="w-4 h-4 md:w-5 md:h-5" />
                                     <span className="hidden xs:inline sm:inline">Download Brochure</span>
@@ -130,12 +130,12 @@ export function ForeignUniversities() {
                                         {Array.from({ length: 5 }).map((_, i) => (
                                             <Star
                                                 key={i}
-                                                className="w-3 h-3 md:w-4 md:h-4 fill-[#f59e0b] text-[#f59e0b]"
+                                                className="w-3 h-3 md:w-4 md:h-4 fill-teal-500 text-teal-500"
                                             />
                                         ))}
                                     </div>
 
-                                    <span className="text-xs md:text-sm font-medium text-[#f59e0b] hover:text-[#ef4444] transition-colors">
+                                    <span className="text-xs md:text-sm font-medium text-teal-600 hover:text-cyan-600 transition-colors">
                                         View Details →
                                     </span>
                                 </div>

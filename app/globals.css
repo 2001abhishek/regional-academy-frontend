@@ -50,6 +50,12 @@
   --off-white: #fafafa;
   --very-light-blue: #f7f7ff;
   --light-lavender: #f1f1f9;
+
+  /* Study Abroad Theme Colors */
+  --study-abroad-primary: #14b8a6;
+  --study-abroad-secondary: #06b6d4;
+  --study-abroad-accent: #0891b2;
+  --study-abroad-bg: #f0fdfa;
 }
 
 .dark {
@@ -134,27 +140,39 @@
   * {
     @apply border-border outline-ring/50;
   }
+
   body {
     @apply bg-background text-foreground;
   }
 }
+
 @layer components {
   h2.font-heading {
     @apply text-[24px] md:text-[28px] lg:text-[32px] font-bold;
   }
-  .heading-button{
+
+  .heading-button {
     @apply cursor-pointer border px-3 whitespace-nowrap md:px-6 py-2 rounded-full text-sm font-medium hover:bg-[#5B72EE] hover:text-white
   }
 }
-.font-poppins{ font-family: var(--font-poppins) !important;}
-.header-menu.active{ font-weight: 600;}
+
+.font-poppins {
+  font-family: var(--font-poppins) !important;
+}
+
+.header-menu.active {
+  font-weight: 600;
+}
+
 /* Use CSS class for heading font instead of var() reference */
 .font-heading {
   font-family: var(--font-exo), "Exo", ui-sans-serif, system-ui, sans-serif;
 }
+
 .no-scrollbar::-webkit-scrollbar {
   display: none;
 }
+
 .no-scrollbar {
   -ms-overflow-style: none;
   scrollbar-width: none;
