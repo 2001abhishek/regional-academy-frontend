@@ -2,7 +2,7 @@
 
 import { useState } from "react"
 import Link from "next/link"
-import { User, Menu, X, ChevronDown } from "lucide-react"
+import { User, X, ChevronDown } from "lucide-react"
 import { examCategories, popularExams } from "./exams-mega-menu"
 
 interface MobileMenuProps {
@@ -18,25 +18,17 @@ export function MobileMenu({ isOpen, onClose, navItems }: MobileMenuProps) {
         <>
             {/* Overlay */}
             <div
-                className={`
-          fixed inset-0 bg-black/50 transition-opacity lg:hidden z-40
-          ${isOpen ? "opacity-100 visible" : "opacity-0 invisible"}
-        `}
+                className={`mobile-overlay ${isOpen ? "opacity-100 visible" : "opacity-0 invisible"}`}
                 onClick={onClose}
             />
 
             {/* Sidebar Content */}
-            <div
-                className={`
-          fixed top-0 right-0 h-full w-[300px] bg-white z-50 transform transition-transform lg:hidden overflow-y-auto
-          ${isOpen ? "translate-x-0" : "translate-x-full"}
-        `}
-            >
+            <div className={`mobile-sidebar ${isOpen ? "translate-x-0" : "translate-x-full"}`}>
                 <div className="p-6">
                     {/* Header */}
                     <div className="flex justify-between items-center mb-8">
                         <span className="font-bold text-[#5b72ee]">Menu</span>
-                        <button onClick={onClose}>
+                        <button onClick={onClose} aria-label="Close menu">
                             <X className="h-6 w-6" />
                         </button>
                     </div>
@@ -50,12 +42,14 @@ export function MobileMenu({ isOpen, onClose, navItems }: MobileMenuProps) {
                                         <button
                                             onClick={() => setMobileExamOpen(!mobileExamOpen)}
                                             className="flex items-center justify-between w-full py-3 text-lg font-medium text-[#252641]"
+                                            aria-expanded={mobileExamOpen}
                                         >
                                             {item.label}
                                             <ChevronDown
                                                 className={`h-5 w-5 transition-transform ${mobileExamOpen ? "rotate-180" : ""}`}
                                             />
                                         </button>
+
                                         {mobileExamOpen && (
                                             <div className="pl-4 pb-4 space-y-4">
                                                 {/* Categories */}
@@ -67,13 +61,14 @@ export function MobileMenu({ isOpen, onClose, navItems }: MobileMenuProps) {
                                                                 key={cat.name}
                                                                 href={cat.href}
                                                                 onClick={onClose}
-                                                                className="text-xs bg-gray-100 text-[#252641] px-3 py-1.5 rounded-full hover:bg-[#5b72ee] hover:text-white transition-colors"
+                                                                className="category-pill"
                                                             >
                                                                 {cat.name}
                                                             </Link>
                                                         ))}
                                                     </div>
                                                 </div>
+
                                                 {/* Popular Exams */}
                                                 <div>
                                                     <h4 className="text-sm font-semibold text-[#252641] mb-2">Popular Exams</h4>
@@ -83,7 +78,7 @@ export function MobileMenu({ isOpen, onClose, navItems }: MobileMenuProps) {
                                                                 key={exam.name}
                                                                 href={exam.href}
                                                                 onClick={onClose}
-                                                                className="text-sm text-[#848d9b] hover:text-[#5b72ee]"
+                                                                className="mega-menu-exam-link"
                                                             >
                                                                 {exam.name}
                                                             </Link>
@@ -113,10 +108,7 @@ export function MobileMenu({ isOpen, onClose, navItems }: MobileMenuProps) {
                             <User className="h-5 w-5" />
                             Sign Up
                         </Link>
-                        <Link
-                            href="#"
-                            className="bg-[#5b72ee] text-white px-6 py-2.5 rounded-full text-base font-medium text-center hover:bg-[#4a61dd] transition-all"
-                        >
+                        <Link href="#" className="btn-primary text-center">
                             Login
                         </Link>
                     </div>

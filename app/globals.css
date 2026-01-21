@@ -152,7 +152,64 @@
   }
 
   .heading-button {
-    @apply cursor-pointer border px-3 whitespace-nowrap md:px-6 py-2 rounded-full text-sm font-medium hover:bg-[#5B72EE] hover:text-white
+    @apply cursor-pointer border px-3 whitespace-nowrap md:px-6 py-2 rounded-full text-sm font-medium hover:bg-[#5B72EE] hover:text-white;
+  }
+
+  /* Navigation Link Styles */
+  .nav-link {
+    @apply text-base font-poppins transition-colors py-4 block text-[#252641] hover:text-[#5b72ee];
+  }
+
+  .nav-link-active {
+    @apply text-[#5b72ee] font-semibold;
+  }
+
+  /* Mega Menu Styles */
+  .mega-menu-container {
+    @apply flex bg-white rounded-lg shadow-2xl border overflow-hidden;
+  }
+
+  .mega-menu-sidebar {
+    @apply bg-[#252641] text-white py-4 flex-shrink-0;
+  }
+
+  .mega-menu-sidebar-link {
+    @apply block py-2 px-4 text-sm text-white/80 hover:text-white hover:bg-white/10 transition-colors;
+  }
+
+  .mega-menu-section-title {
+    @apply text-xs font-semibold uppercase tracking-wider;
+  }
+
+  .mega-menu-exam-link {
+    @apply text-sm text-[#848d9b] hover:text-[#5b72ee] transition-colors;
+  }
+
+  /* Button Styles */
+  .btn-primary {
+    @apply bg-[#5b72ee] text-white px-6 py-2.5 rounded-full font-medium hover:bg-[#4a61dd] transition-all;
+  }
+
+  .btn-secondary {
+    @apply border-2 border-[#5b72ee] text-[#5b72ee] px-6 py-2.5 rounded-full font-medium hover:bg-[#5b72ee] hover:text-white transition-all;
+  }
+
+  .btn-whatsapp {
+    @apply bg-[#25D366] text-white px-6 py-2.5 rounded-full font-medium hover:bg-[#1fbd5a] transition-all;
+  }
+
+  /* Mobile Menu Overlay */
+  .mobile-overlay {
+    @apply fixed inset-0 bg-black/50 transition-opacity lg:hidden z-40;
+  }
+
+  .mobile-sidebar {
+    @apply fixed top-0 right-0 h-full w-[300px] bg-white z-50 transform transition-transform lg:hidden overflow-y-auto;
+  }
+
+  /* Category Pill */
+  .category-pill {
+    @apply text-xs bg-gray-100 text-[#252641] px-3 py-1.5 rounded-full hover:bg-[#5b72ee] hover:text-white transition-colors;
   }
 }
 

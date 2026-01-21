@@ -82,19 +82,16 @@ export const popularExams = [
 // Mega Menu Component
 export function ExamsMegaMenu() {
     return (
-        <div className="flex bg-white rounded-lg shadow-2xl border overflow-hidden min-w-[900px]">
+        <div className="mega-menu-container min-w-[900px]">
             {/* Left Sidebar - Categories */}
-            <div className="w-[220px] bg-[#252641] text-white py-4 flex-shrink-0">
-                <h3 className="text-xs font-semibold mb-3 px-4 text-white/60 uppercase tracking-wider">
+            <div className="mega-menu-sidebar w-[220px]">
+                <h3 className="mega-menu-section-title mb-3 px-4 text-white/60">
                     Categories
                 </h3>
                 <ul className="space-y-0.5">
                     {examCategories.map((category) => (
                         <li key={category.name}>
-                            <Link
-                                href={category.href}
-                                className="block py-2 px-4 text-sm text-white/80 hover:text-white hover:bg-white/10 transition-colors"
-                            >
+                            <Link href={category.href} className="mega-menu-sidebar-link">
                                 {category.name}
                             </Link>
                         </li>
@@ -104,7 +101,7 @@ export function ExamsMegaMenu() {
 
             {/* Right Content - Popular Exams */}
             <div className="flex-1 p-6 bg-white">
-                <h3 className="text-xs font-semibold mb-4 text-[#252641] uppercase tracking-wider">
+                <h3 className="mega-menu-section-title mb-4 text-[#252641]">
                     Popular Exams
                 </h3>
                 <div className="grid grid-cols-5 gap-6">
@@ -119,10 +116,7 @@ export function ExamsMegaMenu() {
                             <ul className="space-y-2">
                                 {exam.links.map((link) => (
                                     <li key={link.label}>
-                                        <Link
-                                            href={link.href}
-                                            className="text-sm text-[#848d9b] hover:text-[#5b72ee] transition-colors"
-                                        >
+                                        <Link href={link.href} className="mega-menu-exam-link">
                                             {link.label}
                                         </Link>
                                     </li>

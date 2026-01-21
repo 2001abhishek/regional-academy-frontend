@@ -6,7 +6,7 @@ import { User, Menu, X, ChevronDown } from "lucide-react"
 import { ExamsMegaMenu } from "../header-items/exams/exams-mega-menu"
 import { MobileMenu } from "../header-items/exams/mobile-menu"
 
-// Navigation items
+// Navigation items - can be moved to a constants file later
 const navItems = [
   { label: "Home", href: "/home", active: true },
   { label: "Exams", href: "/exams", hasMegaMenu: true },
@@ -22,7 +22,7 @@ export function Header() {
   const [isExamsOpen, setIsExamsOpen] = useState(false)
 
   return (
-    <header className="bg-white border-b border-[#ededed] sticky top-0 z-50">
+    <header className="bg-white border-b border-border sticky top-0 z-50">
       <div className="w-full px-4 md:px-8 py-1 flex items-center justify-between">
         {/* Logo */}
         <Link href="/" className="flex items-center">
@@ -44,17 +44,21 @@ export function Header() {
                   onMouseLeave={() => setIsExamsOpen(false)}
                 >
                   <button
-                    className="flex items-center gap-1 text-[16px] font-poppins text-[#252641] hover:text-[#5b72ee] transition-colors py-4"
+                    className="nav-link flex items-center gap-1"
+                    aria-expanded={isExamsOpen}
+                    aria-haspopup="true"
                   >
                     {item.label}
-                    <ChevronDown className={`h-4 w-4 transition-transform ${isExamsOpen ? "rotate-180" : ""}`} />
+                    <ChevronDown
+                      className={`h-4 w-4 transition-transform ${isExamsOpen ? "rotate-180" : ""}`}
+                    />
                   </button>
 
                   {/* Mega Menu Dropdown */}
                   <div
                     className={`absolute top-full left-1/2 -translate-x-1/2 pt-2 transition-all duration-200 ${isExamsOpen
-                      ? "opacity-100 visible translate-y-0"
-                      : "opacity-0 invisible -translate-y-2"
+                        ? "opacity-100 visible translate-y-0"
+                        : "opacity-0 invisible -translate-y-2"
                       }`}
                   >
                     <ExamsMegaMenu />
@@ -63,10 +67,7 @@ export function Header() {
               ) : (
                 <Link
                   href={item.href}
-                  className={`text-[16px] font-poppins transition-colors py-4 block ${item.active
-                    ? "text-[#5b72ee] font-semibold"
-                    : "text-[#252641] hover:text-[#5b72ee]"
-                    }`}
+                  className={`nav-link ${item.active ? "nav-link-active" : ""}`}
                 >
                   {item.label}
                 </Link>
@@ -79,16 +80,13 @@ export function Header() {
         <div className="flex items-center gap-2 md:gap-5">
           <Link
             href="#"
-            className="hidden sm:flex items-center gap-1 md:gap-2 text-[#252641] hover:text-[#5b72ee] text-sm md:text-base font-medium"
+            className="hidden sm:flex items-center gap-1 md:gap-2 text-[#252641] hover:text-[#5b72ee] text-sm md:text-base font-medium transition-colors"
           >
             <User className="h-4 w-4 md:h-5 md:w-5" />
             <span>Sign Up</span>
           </Link>
 
-          <Link
-            href="#"
-            className="hidden sm:block bg-[#5b72ee] text-white px-4 md:px-7 py-1.5 md:py-2.5 rounded-full text-sm md:text-base font-medium hover:bg-[#4a61dd] transition-all"
-          >
+          <Link href="#" className="hidden sm:block btn-primary text-sm md:text-base px-4 md:px-7 py-1.5 md:py-2.5">
             Login
           </Link>
 
@@ -96,6 +94,8 @@ export function Header() {
           <button
             className="lg:hidden p-2 text-[#252641]"
             onClick={() => setIsOpen(!isOpen)}
+            aria-label={isOpen ? "Close menu" : "Open menu"}
+            aria-expanded={isOpen}
           >
             {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
           </button>
