@@ -1,6 +1,5 @@
 "use client"
 import { useEffect, useState, useRef } from "react"
-import { useTheme } from "@/contexts/theme-context"
 
 // Pure React Count-Up Logic
 function AnimatedNumber({ value }: { value: string }) {
@@ -41,23 +40,12 @@ function AnimatedNumber({ value }: { value: string }) {
 }
 
 export function StatsSection() {
-  const { colors, isStudyAbroad } = useTheme()
-
   const stats = [
     { value: "10K+", label: "Successful Admissions" },
     { value: "30+", label: "Cities Covered" },
     { value: "11+", label: "Years of Excellence" },
     { value: "500K+", label: "Education Counseling" },
   ]
-
-  // Define gradient colors based on theme
-  const gradientLeft = isStudyAbroad
-    ? `linear-gradient(to right, var(--study-abroad-primary), var(--study-abroad-accent))`
-    : `linear-gradient(to right, var(--primary), var(--purple-gradient))`
-
-  const gradientRight = isStudyAbroad
-    ? `linear-gradient(to right, var(--study-abroad-secondary), var(--study-abroad-primary))`
-    : `linear-gradient(to right, var(--secondary), var(--cyan-gradient))`
 
   return (
     <section className="relative w-full">
@@ -67,11 +55,8 @@ export function StatsSection() {
           {stats.map((stat, index) => (
             <div
               key={index}
-              className={`py-8 px-4 text-center transition-all duration-300 ${index % 2 !== 0 ? "border-l border-white/20" : ""
-                }`}
-              style={{
-                background: index < 2 ? gradientLeft : gradientRight,
-              }}
+              className={`py-8 px-4 text-center transition-all duration-300 ${index < 2 ? "bg-theme-gradient-left" : "bg-theme-gradient-right"
+                } ${index % 2 !== 0 ? "border-l border-white/20" : ""}`}
             >
               <div className="font-heading text-2xl sm:text-3xl font-bold text-white">
                 <AnimatedNumber value={stat.value} />
@@ -87,10 +72,7 @@ export function StatsSection() {
       {/* Desktop: Two-tone horizontal layout */}
       <div className="hidden lg:flex w-full">
         {/* Left section */}
-        <div
-          className="flex-1 py-8 transition-all duration-300"
-          style={{ background: gradientLeft }}
-        >
+        <div className="flex-1 bg-theme-gradient-left py-8 transition-all duration-300">
           <div className="flex justify-end">
             <div className="flex items-center">
               {stats.slice(0, 2).map((stat, index) => (
@@ -106,10 +88,7 @@ export function StatsSection() {
         </div>
 
         {/* Right section */}
-        <div
-          className="flex-1 py-8 transition-all duration-300"
-          style={{ background: gradientRight }}
-        >
+        <div className="flex-1 bg-theme-gradient-right py-8 transition-all duration-300">
           <div className="flex justify-start">
             <div className="flex items-center">
               {stats.slice(2, 4).map((stat, index) => (
