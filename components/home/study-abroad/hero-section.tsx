@@ -34,13 +34,14 @@ export function StudyAbroadHero() {
                             backgroundImage: `url('${img}')`,
                             transform: `translateX(${(index - current) * 100}%)`,
                         }}
-                    >
-                        {/* Dark Overlays for better text contrast */}
-                        <div className="absolute inset-0 bg-black/40 lg:bg-transparent" />
-                        <div className="absolute inset-0 bg-gradient-to-t from-[var(--overlay-dark)]/90 via-[var(--overlay-dark)]/40 to-transparent lg:bg-gradient-to-r lg:from-transparent lg:to-[var(--overlay-dark)]/80" />
-                    </div>
+                    />
                 ))}
+
+                {/* Fixed Dark Overlays - Stay in place while images slide */}
+                <div className="absolute inset-0 bg-black/40 lg:bg-transparent pointer-events-none" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[var(--overlay-dark)]/90 via-[var(--overlay-dark)]/40 to-transparent lg:bg-gradient-to-r lg:from-transparent lg:to-[var(--overlay-dark)]/80 pointer-events-none" />
             </div>
+
 
             {/* Content Container */}
             <div className="relative z-10 w-full mx-auto px-6 md:px-12 lg:px-16 h-full flex flex-col justify-center items-center lg:items-end">
@@ -60,18 +61,6 @@ export function StudyAbroadHero() {
                     <p className="text-white/80 text-base md:text-lg mb-6 max-w-xl">
                         Get expert guidance for admissions in top universities across USA, UK, Canada, Australia, Germany and more.
                     </p>
-
-                    {/* Popular Countries */}
-                    <div className="flex flex-wrap gap-2 mb-8 justify-center lg:justify-start">
-                        {popularCountries.map((country) => (
-                            <span
-                                key={country}
-                                className="px-4 py-2 bg-white/10 backdrop-blur-sm text-white text-sm rounded-full border border-white/20 hover:bg-white/20 cursor-pointer transition-colors"
-                            >
-                                🌍 {country}
-                            </span>
-                        ))}
-                    </div>
 
                     {/* Search Bar */}
                     <div className="w-full max-w-[650px] mb-8 md:mb-10">
