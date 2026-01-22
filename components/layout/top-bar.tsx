@@ -11,7 +11,7 @@ import {
   DropdownMenuSubTrigger,
   DropdownMenuSubContent,
 } from "@/components/ui/dropdown-menu"
-
+import { useTheme } from "@/contexts/theme-context"
 export function TopBar() {
   const { isStudyAbroad } = useTheme()
 
