@@ -44,20 +44,20 @@ export function CollegesSection() {
       students: "5,000+ Students",
       image: "/popular-colleges/DRIMS-UNIVERSITY.png",
     },
-    {
-      name: "Sri Sri University",
-      location: "Cuttack, Odisha | UGC",
-      duration: "4 Years",
-      students: "3,500+ Students",
-      image: "/popular-colleges/SRI-SRI-UNIVERSITY.png",
-    },
-    {
-      name: "Centurion University",
-      location: "Paralakhemundi, Odisha | UGC",
-      duration: "4 Years",
-      students: "15,000+ Students",
-      image: "/popular-colleges/centurion-university.png",
-    },
+    // {
+    //   name: "Sri Sri University",
+    //   location: "Cuttack, Odisha | UGC",
+    //   duration: "4 Years",
+    //   students: "3,500+ Students",
+    //   image: "/popular-colleges/SRI-SRI-UNIVERSITY.png",
+    // },
+    // {
+    //   name: "Centurion University",
+    //   location: "Paralakhemundi, Odisha | UGC",
+    //   duration: "4 Years",
+    //   students: "15,000+ Students",
+    //   image: "/popular-colleges/centurion-university.png",
+    // },
   ]
 
   return (
@@ -84,7 +84,7 @@ export function CollegesSection() {
         </div>
 
         {/* Grid - Responsive: 1 col mobile, 2 cols tablet, 4 cols desktop */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
           {colleges.map((item, index) => (
             <div
               key={index}

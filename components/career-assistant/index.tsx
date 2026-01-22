@@ -81,7 +81,7 @@ export function CareerAssistant() {
             return "Our admission process is simple: 1) Fill the enquiry form 2) Talk to a counselor 3) Get college recommendations 4) Apply with our support. Would you like to start now?"
         }
         if (lowerInput.includes("counselor") || lowerInput.includes("talk")) {
-            return "I'd be happy to connect you with a counselor! Please call us at +91 8018980222 or click the WhatsApp button to chat directly."
+            return "I'd be happy to connect you with a counselor! Please call us at +91 8018979222 or click the WhatsApp button to chat directly."
         }
         return "Thanks for your message! Our team will get back to you shortly. In the meantime, feel free to explore our courses or fill out the enquiry form for personalized guidance."
     }

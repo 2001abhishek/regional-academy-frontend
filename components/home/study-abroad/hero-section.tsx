@@ -102,7 +102,7 @@ export function StudyAbroadHero() {
                         />
 
                         <a
-                            href="https://wa.me/918018980222?text=Hi%20Regional%20Academy!%20I%20am%20interested%20in%20studying%20abroad.%20Please%20guide%20me."
+                            href="https://wa.me/918018979222?text=Hi%20Regional%20Academy!%20I%20am%20interested%20in%20studying%20abroad.%20Please%20guide%20me."
                             target="_blank"
                             rel="noopener noreferrer"
                             className="w-full sm:w-[200px] flex items-center justify-between px-5 py-4 cursor-pointer rounded-full bg-gradient-to-r from-secondary to-primary text-white font-medium text-base hover:shadow-xl transition-all group border-[3px] border-white/30"
