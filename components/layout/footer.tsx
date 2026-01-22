@@ -5,7 +5,7 @@ export function Footer() {
     <footer
       className="text-white min-h-[50vh] md:min-h-[60vh] lg:min-h-[75vh] flex flex-col"
       style={{
-        background: "linear-gradient(180deg, #272D6B 0%, #000431 100%)",
+        background: "linear-gradient(180deg, var(--dark-blue) 0%, #000431 100%)",
       }}
     >
       <div className="container max-w-screen-xl mx-auto px-4 py-10 md:py-16 lg:py-20 flex-1">

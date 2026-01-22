@@ -22,7 +22,7 @@ export function Header() {
   const [isExamsOpen, setIsExamsOpen] = useState(false)
 
   return (
-    <header className="bg-white border-b border-border sticky top-0 z-50">
+    <header className="bg-background border-b border-border sticky top-0 z-50">
       <div className="w-full px-4 md:px-8 py-1 flex items-center justify-between">
         {/* Logo */}
         <Link href="/" className="flex items-center">
@@ -80,7 +80,7 @@ export function Header() {
         <div className="flex items-center gap-2 md:gap-5">
           <Link
             href="#"
-            className="hidden sm:flex items-center gap-1 md:gap-2 text-[#252641] hover:text-[#5b72ee] text-sm md:text-base font-medium transition-colors"
+            className="hidden sm:flex items-center gap-1 md:gap-2 text-foreground hover:text-primary text-sm md:text-base font-medium transition-colors"
           >
             <User className="h-4 w-4 md:h-5 md:w-5" />
             <span>Sign Up</span>
@@ -92,7 +92,7 @@ export function Header() {
 
           {/* Mobile Menu Button */}
           <button
-            className="lg:hidden p-2 text-[#252641]"
+            className="lg:hidden p-2 text-foreground"
             onClick={() => setIsOpen(!isOpen)}
             aria-label={isOpen ? "Close menu" : "Open menu"}
             aria-expanded={isOpen}
