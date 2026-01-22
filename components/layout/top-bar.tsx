@@ -11,8 +11,11 @@ import {
   DropdownMenuSubTrigger,
   DropdownMenuSubContent,
 } from "@/components/ui/dropdown-menu"
+import { useTheme } from "@/contexts/theme-context"
 
 export function TopBar() {
+  const { colors, isStudyAbroad } = useTheme()
+
   const quickGoals = ["B.Tech", "MBA", "M.Tech", "MBBS", "B.Com", "B.Sc", "BA", "BBA", "BCA"]
 
   const categoriesWithCourses = [
@@ -101,7 +104,10 @@ export function TopBar() {
   ]
 
   return (
-    <div className="bg-primary text-white text-sm">
+    <div
+      className="text-white text-sm transition-colors duration-300"
+      style={{ backgroundColor: colors.primary }}
+    >
       <div className="w-full px-8 py-1.5 flex items-center justify-between">
         <div className="flex items-center gap-6">
           <DropdownMenu>
@@ -139,7 +145,11 @@ export function TopBar() {
           </div>
         </div>
         <div className="flex items-center gap-4">
-          <Link href="#" className="hover:underline hidden sm:block text-sm font-medium">
+          <Link
+            href="/home/study-abroad"
+            className={`hover:underline hidden sm:block text-sm font-medium ${isStudyAbroad ? "font-bold underline" : ""
+              }`}
+          >
             Study Abroad
           </Link>
           <span className="text-white/50 hidden sm:block">|</span>

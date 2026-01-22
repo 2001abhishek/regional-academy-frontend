@@ -5,6 +5,7 @@ import Link from "next/link"
 import { User, Menu, X, ChevronDown } from "lucide-react"
 import { ExamsMegaMenu } from "../header-items/exams/exams-mega-menu"
 import { MobileMenu } from "../header-items/exams/mobile-menu"
+import { useTheme } from "@/contexts/theme-context"
 
 // Navigation items - can be moved to a constants file later
 const navItems = [
@@ -20,9 +21,10 @@ const navItems = [
 export function Header() {
   const [isOpen, setIsOpen] = useState(false)
   const [isExamsOpen, setIsExamsOpen] = useState(false)
+  const { colors, isStudyAbroad } = useTheme()
 
   return (
-    <header className="bg-background border-b border-border sticky top-0 z-50">
+    <header className="bg-background border-b border-border sticky top-0 z-50 transition-all duration-300">
       <div className="w-full px-4 md:px-8 py-1 flex items-center justify-between">
         {/* Logo */}
         <Link href="/" className="flex items-center">
@@ -44,14 +46,27 @@ export function Header() {
                   onMouseLeave={() => setIsExamsOpen(false)}
                 >
                   <button
-                    className="nav-link flex items-center gap-1"
+                    className="text-base font-poppins transition-colors py-4 block text-foreground"
+                    style={{
+                      color: isExamsOpen ? colors.primary : undefined,
+                    }}
+                    onMouseEnter={(e) => {
+                      e.currentTarget.style.color = colors.primary
+                    }}
+                    onMouseLeave={(e) => {
+                      if (!isExamsOpen) {
+                        e.currentTarget.style.color = ""
+                      }
+                    }}
                     aria-expanded={isExamsOpen}
                     aria-haspopup="true"
                   >
-                    {item.label}
-                    <ChevronDown
-                      className={`h-4 w-4 transition-transform ${isExamsOpen ? "rotate-180" : ""}`}
-                    />
+                    <span className="flex items-center gap-1">
+                      {item.label}
+                      <ChevronDown
+                        className={`h-4 w-4 transition-transform ${isExamsOpen ? "rotate-180" : ""}`}
+                      />
+                    </span>
                   </button>
 
                   {/* Mega Menu Dropdown */}
@@ -67,7 +82,20 @@ export function Header() {
               ) : (
                 <Link
                   href={item.href}
-                  className={`nav-link ${item.active ? "nav-link-active" : ""}`}
+                  className="text-base font-poppins transition-colors py-4 block text-foreground group"
+                  style={{
+                    ...(item.active && { color: colors.primary, fontWeight: 600 }),
+                  }}
+                  onMouseEnter={(e) => {
+                    if (!item.active) {
+                      e.currentTarget.style.color = colors.primary
+                    }
+                  }}
+                  onMouseLeave={(e) => {
+                    if (!item.active) {
+                      e.currentTarget.style.color = ""
+                    }
+                  }}
                 >
                   {item.label}
                 </Link>
@@ -80,13 +108,31 @@ export function Header() {
         <div className="flex items-center gap-2 md:gap-5">
           <Link
             href="#"
-            className="hidden sm:flex items-center gap-1 md:gap-2 text-foreground hover:text-primary text-sm md:text-base font-medium transition-colors"
+            className="hidden sm:flex items-center gap-1 md:gap-2 text-foreground text-sm md:text-base font-medium transition-colors group"
+            onMouseEnter={(e) => {
+              e.currentTarget.style.color = colors.primary
+            }}
+            onMouseLeave={(e) => {
+              e.currentTarget.style.color = ""
+            }}
           >
             <User className="h-4 w-4 md:h-5 md:w-5" />
             <span>Sign Up</span>
           </Link>
 
-          <Link href="#" className="hidden sm:block btn-primary text-sm md:text-base px-4 md:px-7 py-1.5 md:py-2.5">
+          <Link
+            href="#"
+            className="hidden sm:block text-white font-medium text-sm md:text-base px-4 md:px-7 py-1.5 md:py-2.5 rounded-full transition-all"
+            style={{
+              backgroundColor: colors.primary,
+            }}
+            onMouseEnter={(e) => {
+              e.currentTarget.style.backgroundColor = colors.primaryHover
+            }}
+            onMouseLeave={(e) => {
+              e.currentTarget.style.backgroundColor = colors.primary
+            }}
+          >
             Login
           </Link>
 

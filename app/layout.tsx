@@ -1,30 +1,27 @@
-import type React from "react"
 import type { Metadata } from "next"
-import { Exo, Poppins } from "next/font/google"
-import { Analytics } from "@vercel/analytics/next"
+import { Poppins, Exo } from "next/font/google"
+import "./globals.css"
 import { TopBar } from "@/components/layout/top-bar"
 import { Header } from "@/components/layout/header"
 import { Footer } from "@/components/layout/footer"
 import { CareerAssistant } from "@/components/career-assistant"
-import "./globals.css"
-
-const exo = Exo({
-  subsets: ['latin'],
-  weight: ['100', '200', '300', '400', '500', '600', '700', '800', '900'],
-  variable: '--font-exo',
-  display: 'swap',
-})
+import { ThemeProvider } from "@/contexts/theme-context"
 
 const poppins = Poppins({
-  subsets: ['latin'],
-  weight: ['100', '200', '300', '400', '500', '600', '700', '800', '900'],
-  variable: '--font-poppins',
-  display: 'swap',
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700"],
+  variable: "--font-poppins",
+})
+
+const exo = Exo({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700", "800"],
+  variable: "--font-exo",
 })
 
 export const metadata: Metadata = {
   title: "Regional Academy - Your Gateway to Top Colleges",
-  description: "Career counseling and admission guidance for top colleges in India & Abroad",
+  description: "Find and compare top colleges in India and abroad",
 }
 
 export default function RootLayout({
@@ -34,17 +31,15 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${exo.variable} ${poppins.variable} font-sans antialiased`}>
-        <TopBar />
-        <Header />
-        <main className="min-h-screen">
+      <body className={`${poppins.variable} ${exo.variable} font-poppins antialiased`}>
+        <ThemeProvider>
+          <TopBar />
+          <Header />
           {children}
-        </main>
-        <Footer />
-        <CareerAssistant />
-        <Analytics />
+          <Footer />
+          <CareerAssistant />
+        </ThemeProvider>
       </body>
     </html>
   )
 }
-
