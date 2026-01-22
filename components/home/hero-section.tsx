@@ -33,13 +33,14 @@ export function HeroSection() {
               backgroundImage: `url('${img}')`,
               transform: `translateX(${(index - current) * 100}%)`,
             }}
-          >
-            {/* Dark Overlays for better text contrast */}
-            <div className="absolute inset-0 bg-black/40 lg:bg-transparent" />
-            <div className="absolute inset-0 bg-gradient-to-t from-[var(--overlay-dark)]/90 via-[var(--overlay-dark)]/40 to-transparent lg:bg-gradient-to-r lg:from-transparent lg:to-[var(--overlay-dark)]/80" />
-          </div>
+          />
         ))}
+
+        {/* Fixed Dark Overlays - Stay in place while images slide */}
+        <div className="absolute inset-0 bg-black/40 lg:bg-transparent pointer-events-none" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[var(--overlay-dark)]/90 via-[var(--overlay-dark)]/40 to-transparent lg:bg-gradient-to-r lg:from-transparent lg:to-[var(--overlay-dark)]/80 pointer-events-none" />
       </div>
+
 
       {/* Content Container */}
       <div className="relative z-10 w-full mx-auto px-6 md:px-12 lg:px-16 h-full flex flex-col justify-center items-center lg:items-end">

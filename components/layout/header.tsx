@@ -22,7 +22,7 @@ export function Header() {
   const [isExamsOpen, setIsExamsOpen] = useState(false)
 
   return (
-    <header className="bg-background border-b border-border sticky top-0 z-50 transition-all duration-300">
+    <header className="bg-background border-b border-border sticky top-0 z-50">
       <div className="w-full px-4 md:px-8 py-1 flex items-center justify-between">
         {/* Logo */}
         <Link href="/" className="flex items-center">
@@ -49,12 +49,10 @@ export function Header() {
                     aria-expanded={isExamsOpen}
                     aria-haspopup="true"
                   >
-                    <span className="flex items-center gap-1">
-                      {item.label}
-                      <ChevronDown
-                        className={`h-4 w-4 transition-transform ${isExamsOpen ? "rotate-180" : ""}`}
-                      />
-                    </span>
+                    {item.label}
+                    <ChevronDown
+                      className={`h-4 w-4 transition-transform ${isExamsOpen ? "rotate-180" : ""}`}
+                    />
                   </button>
 
                   {/* Mega Menu Dropdown */}

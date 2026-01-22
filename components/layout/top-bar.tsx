@@ -11,7 +11,6 @@ import {
   DropdownMenuSubTrigger,
   DropdownMenuSubContent,
 } from "@/components/ui/dropdown-menu"
-import { useTheme } from "@/contexts/theme-context"
 
 export function TopBar() {
   const { isStudyAbroad } = useTheme()
@@ -142,11 +141,7 @@ export function TopBar() {
           </div>
         </div>
         <div className="flex items-center gap-4">
-          <Link
-            href="/home/study-abroad"
-            className={`hover:underline hidden sm:block text-sm font-medium ${isStudyAbroad ? "font-bold underline" : ""
-              }`}
-          >
+          <Link href="#" className="hover:underline hidden sm:block text-sm font-medium">
             Study Abroad
           </Link>
           <span className="text-white/50 hidden sm:block">|</span>
