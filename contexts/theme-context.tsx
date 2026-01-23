@@ -8,6 +8,7 @@ type ThemeVariant = "default" | "study-abroad"
 interface ThemeContextType {
     variant: ThemeVariant
     isStudyAbroad: boolean
+    country: string | null
 }
 
 const ThemeContext = createContext<ThemeContextType | undefined>(undefined)
@@ -15,8 +16,16 @@ const ThemeContext = createContext<ThemeContextType | undefined>(undefined)
 export function ThemeProvider({ children }: { children: ReactNode }) {
     const pathname = usePathname()
 
-    // Detect if we're on study abroad page
-    const isStudyAbroad = pathname?.startsWith("/home/study-abroad") ?? false
+    // Extract country from URL pattern: /{country}/{type}/{slug}
+    const country = pathname?.split("/")[1] || null
+
+    // Detect if we're on study abroad page (any country except India)
+    // If URL starts with /india, use default theme
+    // If URL starts with any other country, use study-abroad theme
+    const isStudyAbroad =
+        pathname?.startsWith("/home/study-abroad") ||
+        (country !== null && country !== "india" && country !== "home" && country !== "")
+
     const variant: ThemeVariant = isStudyAbroad ? "study-abroad" : "default"
 
     // Set data-theme attribute on document root
@@ -26,7 +35,7 @@ export function ThemeProvider({ children }: { children: ReactNode }) {
     }, [variant])
 
     return (
-        <ThemeContext.Provider value={{ variant, isStudyAbroad }}>
+        <ThemeContext.Provider value={{ variant, isStudyAbroad, country }}>
             {children}
         </ThemeContext.Provider>
     )
