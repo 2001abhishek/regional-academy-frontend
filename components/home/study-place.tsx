@@ -4,14 +4,14 @@ import { ChevronLeft, ChevronRight, Landmark } from "lucide-react"
 import { useRef } from "react"
 
 const destinations = [
-  { name: "Odisha", image: "/odisha.jpg" },
-  { name: "Kolkata", image: "/kolkata.jpg" },
-  { name: "Pune", image: "/pune.jpg" },
-  { name: "Bangalore", image: "/bangalore.png" },
-  { name: "Delhi", image: "/delhi.jpg" },
-  { name: "Mumbai", image: "/mumbai.jpg" },
-  { name: "Chennai", image: "/chennai.jpg" },
-  { name: "Hyderabad", image: "/hyderabad.jpg" },
+  { name: "Odisha", image: "/destinations/odisha.png" },
+  { name: "Kolkata", image: "/destinations/kolkata.png" },
+  { name: "Pune", image: "/destinations/pune.png" },
+  { name: "Bangalore", image: "/destinations/bangalore.png" },
+  { name: "Delhi", image: "/destinations/delhi.png" },
+  { name: "Mumbai", image: "/destinations/mumbai.png" },
+  { name: "Chennai", image: "/destinations/chennai.png" },
+  { name: "Hyderabad", image: "/destinations/hyderabad.png" },
 ]
 
 export function StudyPlace() {
