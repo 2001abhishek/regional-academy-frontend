@@ -4,38 +4,51 @@ import {
     LatestUpdate,
 } from "@/components/institution-details"
 
-export default function UniversityPage() {
-    // This would come from API/database based on slug
-    const universityData = {
-        name: "Medicaps University",
-        title: "Medicaps Indore Admission 2026: Dates, Courses, Applications Process & Fees",
-        logo: "/universities/medicaps-logo.png",
-        rating: 4.6,
-        totalReviews: 700,
-        location: "Indore",
+interface PageProps {
+    params: Promise<{
+        country: string
+        type: string
+        slug: string
+    }>
+}
+
+export default async function InstitutionPage({ params }: PageProps) {
+    const { country, type, slug } = await params
+
+    // This would come from API/database based on country, type, and slug
+    // Example: /india/college/iit-delhi-new-delhi
+    // Example: /germany/university/tu-munich-munich
+
+    const institutionData = {
+        name: "IIT Delhi", // Would be fetched from DB
+        title: "IIT Delhi Admission 2026: Dates, Courses, Applications Process & Fees",
+        logo: "/institutions/iit-delhi-logo.png",
+        rating: 4.8,
+        totalReviews: 1250,
+        location: "New Delhi",
         established: "1961",
-        totalStudents: "20000+ Students",
-        type: "university" as const,
+        totalStudents: "11000+ Students",
+        type: type as "college" | "university",
     }
 
     const updates = [
         {
             id: "1",
-            title: "Medicaps University Admission 2026 Application Form Released",
+            title: `${institutionData.name} Admission 2026 Application Form Released`,
             date: "Jan 15, 2026",
             category: "Admission",
             link: "#",
         },
         {
             id: "2",
-            title: "MBA Entrance Exam Dates Announced for 2026",
+            title: "JEE Advanced 2026 Exam Dates Announced",
             date: "Jan 10, 2026",
             category: "Exam",
             link: "#",
         },
         {
             id: "3",
-            title: "New B.Tech Programs in AI & Data Science Launched",
+            title: "New B.Tech Programs in AI & Quantum Computing Launched",
             date: "Dec 28, 2025",
             category: "Courses",
             link: "#",
@@ -45,12 +58,25 @@ export default function UniversityPage() {
     return (
         <main className="min-h-screen bg-background">
             {/* Banner Section */}
-            <InstitutionBanner {...universityData} />
+            <InstitutionBanner {...institutionData} />
 
             {/* Details Section */}
             <section className="py-8 md:py-12">
                 <DetailsContainer>
                     <div className="space-y-6">
+                        {/* Breadcrumb */}
+                        <nav className="text-sm text-muted-foreground">
+                            <ol className="flex items-center gap-2">
+                                <li><a href="/" className="hover:text-primary">Home</a></li>
+                                <li>/</li>
+                                <li><a href={`/${country}`} className="hover:text-primary capitalize">{country}</a></li>
+                                <li>/</li>
+                                <li><a href={`/${country}/${type}`} className="hover:text-primary capitalize">{type}</a></li>
+                                <li>/</li>
+                                <li className="text-foreground font-medium">{slug.replace(/-/g, ' ')}</li>
+                            </ol>
+                        </nav>
+
                         {/* Latest Updates */}
                         <LatestUpdate updates={updates} />
 
@@ -59,10 +85,9 @@ export default function UniversityPage() {
                             <h2 className="text-2xl font-bold text-foreground mb-4">Overview</h2>
                             <div className="prose prose-gray max-w-none">
                                 <p className="text-muted-foreground leading-relaxed">
-                                    Medicaps University is a premier educational institution established in 1961,
-                                    offering world-class education in various disciplines including Engineering,
-                                    Management, Pharmacy, and more. With over 20,000 students, the university
-                                    maintains a strong focus on academic excellence, research, and holistic development.
+                                    {institutionData.name} is a premier educational institution in {country.toUpperCase()},
+                                    offering world-class education in various disciplines. With over {institutionData.totalStudents},
+                                    the institution maintains a strong focus on academic excellence, research, and holistic development.
                                 </p>
                             </div>
                         </div>
@@ -73,11 +98,11 @@ export default function UniversityPage() {
                             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                                 {[
                                     "B.Tech in Computer Science",
-                                    "MBA in Marketing",
-                                    "B.Pharm",
+                                    "B.Tech in Electrical Engineering",
+                                    "B.Tech in Mechanical Engineering",
                                     "M.Tech in AI & ML",
-                                    "BBA",
-                                    "B.Com",
+                                    "MBA",
+                                    "Ph.D Programs",
                                 ].map((course, index) => (
                                     <div
                                         key={index}
@@ -123,7 +148,7 @@ export default function UniversityPage() {
                                     <div>
                                         <h3 className="font-semibold text-foreground mb-1">Entrance Exam</h3>
                                         <p className="text-sm text-muted-foreground">
-                                            Appear for the university entrance examination
+                                            Appear for the entrance examination (JEE Advanced for India)
                                         </p>
                                     </div>
                                 </div>
