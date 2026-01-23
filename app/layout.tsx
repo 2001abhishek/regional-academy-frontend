@@ -7,6 +7,7 @@ import { Header } from "@/components/layout/header"
 import { Footer } from "@/components/layout/footer"
 import { CareerAssistant } from "@/components/career-assistant"
 import "./globals.css"
+import { ThemeProvider } from "@/contexts/theme-context"
 
 const exo = Exo({
   subsets: ['latin'],
@@ -33,6 +34,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
+    <ThemeProvider>
     <html lang="en">
       <body className={`${exo.variable} ${poppins.variable} font-sans antialiased`}>
         <TopBar />
@@ -45,6 +47,7 @@ export default function RootLayout({
         <Analytics />
       </body>
     </html>
+    </ThemeProvider>
   )
 }
 

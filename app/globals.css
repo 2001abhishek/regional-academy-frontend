@@ -59,10 +59,26 @@
   --cyan-gradient: #25c3d4;
 
   /* Study Abroad Theme Colors */
-  --study-abroad-primary: #142db8;
+  --study-abroad-primary: #1440b8;
   --study-abroad-secondary: #06b6d4;
   --study-abroad-accent: #0891b2;
   --study-abroad-bg: #f0fdfa;
+
+  /* Theme-aware variables - Default theme */
+  --theme-primary: var(--primary);
+  --theme-primary-hover: var(--blue-hover);
+  --theme-secondary: var(--secondary);
+  --theme-gradient-left: linear-gradient(to right, var(--primary), var(--purple-gradient));
+  --theme-gradient-right: linear-gradient(to right, var(--secondary), var(--cyan-gradient));
+}
+
+/* Study Abroad Theme Override - Automatically applied via data-theme */
+:root[data-theme="study-abroad"] {
+  --theme-primary: var(--study-abroad-primary);
+  --theme-primary-hover: var(--study-abroad-accent);
+  --theme-secondary: var(--study-abroad-secondary);
+  --theme-gradient-left: linear-gradient(to right, var(--study-abroad-primary), var(--study-abroad-accent));
+  --theme-gradient-right: linear-gradient(to right, var(--study-abroad-secondary), var(--study-abroad-primary));
 
   /* Institution Banner Gradient */
   --banner-gradient-start: #d4f1f4;
@@ -221,6 +237,35 @@
   /* Category Pill */
   .category-pill {
     @apply text-xs bg-gray-100 text-[#252641] px-3 py-1.5 rounded-full hover:bg-[#5b72ee] hover:text-white transition-colors;
+  }
+
+  /* Theme-aware utilities - automatically switch colors */
+  .bg-theme-primary {
+    background-color: var(--theme-primary);
+  }
+
+  .bg-theme-secondary {
+    background-color: var(--theme-secondary);
+  }
+
+  .text-theme-primary {
+    color: var(--theme-primary);
+  }
+
+  .hover-theme-primary {
+    transition: color 0.2s ease;
+  }
+
+  .hover-theme-primary:hover {
+    color: var(--theme-primary);
+  }
+
+  .bg-theme-gradient-left {
+    background: var(--theme-gradient-left);
+  }
+
+  .bg-theme-gradient-right {
+    background: var(--theme-gradient-right);
   }
 }
 

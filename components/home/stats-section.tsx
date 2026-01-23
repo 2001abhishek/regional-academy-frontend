@@ -55,9 +55,7 @@ export function StatsSection() {
           {stats.map((stat, index) => (
             <div
               key={index}
-              className={`py-8 px-4 text-center ${index < 2
-                  ? "bg-gradient-to-r from-primary to-[var(--purple-gradient)]"
-                  : "bg-gradient-to-r from-secondary to-[var(--cyan-gradient)]"
+              className={`py-8 px-4 text-center transition-all duration-300 ${index < 2 ? "bg-theme-gradient-left" : "bg-theme-gradient-right"
                 } ${index % 2 !== 0 ? "border-l border-white/20" : ""}`}
             >
               <div className="font-heading text-2xl sm:text-3xl font-bold text-white">
@@ -74,7 +72,7 @@ export function StatsSection() {
       {/* Desktop: Two-tone horizontal layout */}
       <div className="hidden lg:flex w-full">
         {/* Left section */}
-        <div className="flex-1 bg-gradient-to-r from-primary to-[var(--purple-gradient)] py-8">
+        <div className="flex-1 bg-theme-gradient-left py-8 transition-all duration-300">
           <div className="flex justify-end">
             <div className="flex items-center">
               {stats.slice(0, 2).map((stat, index) => (
@@ -90,7 +88,7 @@ export function StatsSection() {
         </div>
 
         {/* Right section */}
-        <div className="flex-1 bg-gradient-to-r from-secondary to-[var(--cyan-gradient)] py-8">
+        <div className="flex-1 bg-theme-gradient-right py-8 transition-all duration-300">
           <div className="flex justify-start">
             <div className="flex items-center">
               {stats.slice(2, 4).map((stat, index) => (
