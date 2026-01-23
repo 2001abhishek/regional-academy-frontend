@@ -44,7 +44,7 @@ export function Header() {
                   onMouseLeave={() => setIsExamsOpen(false)}
                 >
                   <button
-                    className={`text-base font-poppins transition-colors py-4 block text-foreground hover-theme-primary ${isExamsOpen ? "text-theme-primary" : ""
+                    className={`text-base font-poppins transition-colors py-4 flex items-center gap-1 text-foreground hover-theme-primary ${isExamsOpen ? "text-theme-primary" : ""
                       }`}
                     aria-expanded={isExamsOpen}
                     aria-haspopup="true"
