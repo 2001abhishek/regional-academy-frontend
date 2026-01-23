@@ -79,6 +79,10 @@
   --theme-secondary: var(--study-abroad-secondary);
   --theme-gradient-left: linear-gradient(to right, var(--study-abroad-primary), var(--study-abroad-accent));
   --theme-gradient-right: linear-gradient(to right, var(--study-abroad-secondary), var(--study-abroad-primary));
+
+  /* Institution Banner Gradient */
+  --banner-gradient-start: #d4f1f4;
+  --banner-gradient-end: #e8d9f3;
 }
 
 .dark {
