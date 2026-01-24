@@ -4,12 +4,32 @@ import { useEffect, useState } from "react";
 import { ArrowUpRight, Search } from "lucide-react";
 import { EnquiryForm } from "@/components/enquiry-form";
 
-const heroImages = [
-  "/banners/new/kiit.png",
-  "/banners/new/centurion.png",
-  "/banners/new/silicon.png",
-  "/banners/new/soa.png",
-  "/banners/new/sri_sri.png"
+const slides = [
+  {
+    banner: "/banners/new/kiit.png",
+    logo: "/universities-logos/new/kiit_logo.png",
+    name: "KIIT University"
+  },
+  {
+    banner: "/banners/new/centurion.png",
+    logo: "/universities-logos/new/Centurion_University_Logo.png",
+    name: "Centurion University"
+  },
+  {
+    banner: "/banners/new/silicon.png",
+    logo: "/universities-logos/new/silicon-logo.png",
+    name: "Silicon University"
+  },
+  {
+    banner: "/banners/new/soa.png",
+    logo: "/universities-logos/new/soa-logo.png",
+    name: "SOA University"
+  },
+  {
+    banner: "/banners/new/sri_sri.png",
+    logo: "/universities-logos/new/sri_sri_logo.png",
+    name: "Sri Sri University"
+  }
 ];
 
 export function HeroSection() {
@@ -17,7 +37,7 @@ export function HeroSection() {
 
   useEffect(() => {
     const interval = setInterval(() => {
-      setCurrent((prev) => (prev + 1) % heroImages.length);
+      setCurrent((prev) => (prev + 1) % slides.length);
     }, 5000);
     return () => clearInterval(interval);
   }, []);
@@ -26,15 +46,31 @@ export function HeroSection() {
     <section className="relative h-[650px] md:h-[700px] lg:h-[750px] overflow-hidden flex items-center">
       {/* Background Images */}
       <div className="absolute inset-0 z-0">
-        {heroImages.map((img, index) => (
+        {slides.map((slide, index) => (
           <div
             key={index}
-            className="absolute inset-0 bg-cover bg-center transition-transform duration-1000 ease-in-out"
+            className="absolute inset-0 transition-transform duration-1000 ease-in-out"
             style={{
-              backgroundImage: `url('${img}')`,
               transform: `translateX(${(index - current) * 100}%)`,
             }}
-          />
+          >
+            {/* Banner Image */}
+            <div
+              className="absolute inset-0 bg-cover bg-center"
+              style={{ backgroundImage: `url('${slide.banner}')` }}
+            />
+
+            {/* Logo Badge - Slides with the image */}
+            <div className="absolute top-6 left-6 md:top-10 md:left-12 z-20">
+              <div className="bg-gradient-to-br from-white/95 to-white/70 backdrop-blur-md p-3 md:p-4 rounded-xl shadow-lg border border-white/40">
+                <img
+                  src={slide.logo}
+                  alt={`${slide.name} Logo`}
+                  className="w-16 h-16 md:w-20 md:h-20 object-contain"
+                />
+              </div>
+            </div>
+          </div>
         ))}
 
         {/* Fixed Dark Overlays - Stay in place while images slide */}
@@ -114,7 +150,7 @@ export function HeroSection() {
 
       {/* Carousel Dots - Slightly larger for mobile tap targets */}
       <div className="absolute bottom-6 md:bottom-8 left-1/2 -translate-x-1/2 flex items-center gap-3 z-20">
-        {heroImages.map((_, index) => (
+        {slides.map((_, index) => (
           <button
             key={index}
             onClick={() => setCurrent(index)}
