@@ -49,8 +49,8 @@
   --gray: #848d9b;
   --light-gray: #ededed;
   --off-white: #fafafa;
-  --very-light-blue: #f7f7ff;
-  --light-lavender: #f1f1f9;
+  --very-light-blue: #acebf9;
+  --light-lavender: #ddddf4;
   --section-bg: #f9f9f9;
   --section-bg-alt: #f2f2f2;
   --overlay-dark: #000a3d;
@@ -69,7 +69,13 @@
   --theme-primary-hover: var(--blue-hover);
   --theme-secondary: var(--secondary);
   --theme-gradient-left: linear-gradient(to right, var(--primary), var(--purple-gradient));
+  --theme-gradient-left: linear-gradient(to right, var(--primary), var(--purple-gradient));
   --theme-gradient-right: linear-gradient(to right, var(--secondary), var(--cyan-gradient));
+
+  /* Institution Banner Gradient - Default */
+  --banner-gradient-start: var(--very-light-blue);
+  --banner-gradient-middle: #ffffff;
+  --banner-gradient-end: var(--light-lavender);
 }
 
 /* Study Abroad Theme Override - Automatically applied via data-theme */

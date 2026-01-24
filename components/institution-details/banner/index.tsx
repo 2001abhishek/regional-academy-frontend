@@ -34,7 +34,7 @@ export function InstitutionBanner({
         <section className="bg-background py-4 md:py-8">
             <div className="container max-w-screen-xl mx-auto px-4">
                 {/* Main Banner Card - Fully rounded with extra bottom padding for overlap */}
-                <div className="relative bg-gradient-to-r from-[var(--banner-gradient-start)] to-[var(--banner-gradient-end)] rounded-2xl md:rounded-3xl p-6 md:p-8 pb-16 md:pb-20 shadow-sm">
+                <div className="relative bg-gradient-to-r from-[var(--banner-gradient-start)] via-[var(--banner-gradient-middle)] to-[var(--banner-gradient-end)] rounded-2xl md:rounded-3xl p-6 md:p-8 pb-16 md:pb-20 shadow-sm">
                     <div className="flex flex-col md:flex-row gap-6">
                         {/* Logo Box */}
                         <div className="flex-shrink-0">
