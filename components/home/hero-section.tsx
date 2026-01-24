@@ -11,6 +11,11 @@ const slides = [
     name: "KIIT University"
   },
   {
+    banner: "/banners/new/birla_global.png",
+    logo: "/universities-logos/new/bgu-logo.png",
+    name: "Birla Global University"
+  },
+  {
     banner: "/banners/new/centurion.png",
     logo: "/universities-logos/new/Centurion_University_Logo.png",
     name: "Centurion University"
@@ -62,13 +67,11 @@ export function HeroSection() {
 
             {/* Logo Badge - Slides with the image */}
             <div className="absolute top-6 left-6 md:top-10 md:left-12 z-20">
-              <div className="bg-gradient-to-br from-white/95 to-white/70 backdrop-blur-md p-3 md:p-4 rounded-xl shadow-lg border border-white/40">
-                <img
-                  src={slide.logo}
-                  alt={`${slide.name} Logo`}
-                  className="w-16 h-16 md:w-20 md:h-20 object-contain"
-                />
-              </div>
+              <img
+                src={slide.logo}
+                alt={`${slide.name} Logo`}
+                className="w-20 h-20 md:w-44 md:h-44 object-contain drop-shadow-xl/50"
+              />
             </div>
           </div>
         ))}
