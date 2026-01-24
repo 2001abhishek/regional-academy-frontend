@@ -3,7 +3,7 @@ import {
     DetailsContainer,
     LatestUpdate,
 } from "@/components/institution-details"
-import { getInstitutionPageData } from "@/api/institutions-details"
+import { getInstitutionPageData } from "@/app/api/institutions-details"
 import { notFound } from "next/navigation"
 import Link from "next/link"
 

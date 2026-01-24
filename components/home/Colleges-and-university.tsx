@@ -2,7 +2,7 @@
 
 import { Download, Star } from "lucide-react"
 import Link from "next/link"
-import { getInstitutionsList } from "@/api/institutions"
+import { getInstitutionsList } from "@/app/api/institutions"
 
 export function CollegesSection() {
   const colleges = getInstitutionsList()
@@ -103,8 +103,8 @@ export function CollegesSection() {
                           <Star
                             key={i}
                             className={`w-3 h-3 md:w-4 md:h-4 ${i < Math.floor(item.rating)
-                                ? "fill-primary text-primary"
-                                : "fill-muted text-muted"
+                              ? "fill-primary text-primary"
+                              : "fill-muted text-muted"
                               }`}
                           />
                         ))}
