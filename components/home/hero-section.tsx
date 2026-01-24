@@ -70,7 +70,8 @@ export function HeroSection() {
               <img
                 src={slide.logo}
                 alt={`${slide.name} Logo`}
-                className="w-20 h-20 md:w-44 md:h-44 object-contain drop-shadow-xl/50"
+                className="w-24 h-24 md:w-50 md:h-50 object-contain"
+                style={{ filter: "drop-shadow(var(--shadow-bold-dark))" }}
               />
             </div>
           </div>
