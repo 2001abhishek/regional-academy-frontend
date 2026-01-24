@@ -3,13 +3,50 @@
 import { ChevronLeft, ChevronRight } from "lucide-react"
 import { useRef } from "react"
 
-const testimonials = Array.from({ length: 6 }).map(() => ({
-  name: "Bulkin Simons",
-  role: "Software Engineer at Google",
-  message:
-    "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmodadipiscing elit, sed do eiusmod",
-  image: "/student.jpg",
-}))
+const testimonials = [
+  {
+    name: "Priya Sharma",
+    role: "Computer Science at IIT Delhi",
+    message:
+      "Regional Academy provided me with excellent guidance during my JEE preparation. The college comparison tools and expert counseling helped me secure my dream seat at IIT Delhi.",
+    image: "/students-review/student1.png",
+  },
+  {
+    name: "Rahul Verma",
+    role: "Software Developer at Amazon",
+    message:
+      "I was confused about which engineering branch to choose. The mentors here clarified my doubts and helped me pick the right path. Highly recommended for every aspirant!",
+    image: "/students-review/student2.png",
+  },
+  {
+    name: "Anjali Das",
+    role: "Medical Student at AIIMS",
+    message:
+      "The admission process can be overwhelming, but Regional Academy made it smooth. Their detailed insights into medical colleges were a lifesaver for my NEET journey.",
+    image: "/students-review/student3.png", // Group photo implying community/support
+  },
+  {
+    name: "Sneha Patel",
+    role: "B.Tech Student at VIT",
+    message:
+      "A fantastic platform for finding the best colleges in India. The reviews and placement data are very accurate and helped me make an informed decision.",
+    image: "/students-review/student1.png",
+  },
+  {
+    name: "Vikram Singh",
+    role: "MBA at IIM Bangalore",
+    message:
+      "From CAT preparation tips to GD/PI guidance, Regional Academy was there at every step. Truly the best admission consultant in the region.",
+    image: "/students-review/student2.png",
+  },
+  {
+    name: "Arjun Mehta",
+    role: "Student at NIT Trichy",
+    message:
+      "I found the mock tests and previous year papers extremely helpful. The community support is also great for clearing doubts instantly.",
+    image: "/students-review/student2.png",
+  },
+]
 
 export function StudentsReview() {
   const sliderRef = useRef<HTMLDivElement>(null)
