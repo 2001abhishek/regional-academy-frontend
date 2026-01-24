@@ -26,6 +26,9 @@ const poppins = Poppins({
 export const metadata: Metadata = {
   title: "Regional Academy - Your Gateway to Top Colleges",
   description: "Career counseling and admission guidance for top colleges in India & Abroad",
+  icons: {
+    icon: '/favicon.png',
+  },
 }
 
 export default function RootLayout({
@@ -35,18 +38,18 @@ export default function RootLayout({
 }>) {
   return (
     <ThemeProvider>
-    <html lang="en">
-      <body className={`${exo.variable} ${poppins.variable} font-sans antialiased`}>
-        <TopBar />
-        <Header />
-        <main className="min-h-screen">
-          {children}
-        </main>
-        <Footer />
-        <CareerAssistant />
-        <Analytics />
-      </body>
-    </html>
+      <html lang="en">
+        <body className={`${exo.variable} ${poppins.variable} font-sans antialiased`}>
+          <TopBar />
+          <Header />
+          <main className="min-h-screen">
+            {children}
+          </main>
+          <Footer />
+          <CareerAssistant />
+          <Analytics />
+        </body>
+      </html>
     </ThemeProvider>
   )
 }
