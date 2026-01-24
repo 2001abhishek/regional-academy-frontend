@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server';
 import { Resend } from 'resend';
 
 const resend = new Resend(process.env.RESEND_API_KEY);
+const TO_EMAIL = process.env.TO_EMAIL;
 
 export async function POST(req: Request) {
     try {
@@ -18,7 +19,7 @@ export async function POST(req: Request) {
 
         const { data, error } = await resend.emails.send({
             from: 'Regional Academy Enquiry <onboarding@resend.dev>',
-            to: ['[EMAIL_ADDRESS]'],
+            to: [TO_EMAIL],
             subject: `New Admission Enquiry from ${name}`,
             html: `
         <div style="font-family: sans-serif; max-width: 600px; margin: 0 auto;">
