@@ -5,10 +5,11 @@ import { ArrowUpRight, Search } from "lucide-react";
 import { EnquiryForm } from "@/components/enquiry-form";
 
 const heroImages = [
-  "/banners/soa-banner-final.png",
-  "/banners/kiit-banner-final.png",
-  "/banners/centurion-banner-final.png",
-  "/banners/silicon-banner-final.png",
+  "/banners/new/kiit.png",
+  "/banners/new/centurion.png",
+  "/banners/new/silicon.png",
+  "/banners/new/soa.png",
+  "/banners/new/sri_sri.png"
 ];
 
 export function HeroSection() {
