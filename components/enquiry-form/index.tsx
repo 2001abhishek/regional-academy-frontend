@@ -81,12 +81,58 @@ interface EnquiryFormProps {
 export function EnquiryForm({ trigger }: EnquiryFormProps) {
     const [selectedTime, setSelectedTime] = useState("11AM - 12PM")
     const [open, setOpen] = useState(false)
+    const [loading, setLoading] = useState(false)
+    const [formData, setFormData] = useState({
+        name: "",
+        email: "",
+        phone: "",
+        course: "management",
+        state: "odisha"
+    })
 
-    const handleSubmit = (e: React.FormEvent) => {
+    const handleInputChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+        const { name, value } = e.target
+        setFormData(prev => ({ ...prev, [name]: value }))
+    }
+
+    const handleSubmit = async (e: React.FormEvent) => {
         e.preventDefault()
-        // Handle form submission
-        console.log("Form submitted")
-        setOpen(false)
+        setLoading(true)
+
+        try {
+            const response = await fetch("/api/enquiry-form", {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json",
+                },
+                body: JSON.stringify({
+                    ...formData,
+                    timeSlot: selectedTime
+                }),
+            })
+
+            const data = await response.json()
+
+            if (!response.ok) {
+                throw new Error(data.error || "Failed to submit enquiry")
+            }
+
+            alert("Thank you! Your enquiry has been submitted successfully.")
+            setOpen(false)
+            // Reset form
+            setFormData({
+                name: "",
+                email: "",
+                phone: "",
+                course: "management",
+                state: "odisha"
+            })
+        } catch (error) {
+            console.error("Submission error:", error)
+            alert("Something went wrong. Please try again later.")
+        } finally {
+            setLoading(false)
+        }
     }
 
     return (
@@ -126,6 +172,10 @@ export function EnquiryForm({ trigger }: EnquiryFormProps) {
                                         Name
                                     </label>
                                     <Input
+                                        name="name"
+                                        required
+                                        value={formData.name}
+                                        onChange={handleInputChange}
                                         placeholder="Jaims Smith"
                                         className="h-12 rounded-lg border-[rgba(0,0,0,0.25)] bg-white"
                                     />
@@ -135,7 +185,11 @@ export function EnquiryForm({ trigger }: EnquiryFormProps) {
                                         Email
                                     </label>
                                     <Input
+                                        name="email"
                                         type="email"
+                                        required
+                                        value={formData.email}
+                                        onChange={handleInputChange}
                                         placeholder="jaims@gmail.com"
                                         className="h-12 rounded-lg border-[rgba(0,0,0,0.25)] bg-white"
                                     />
@@ -149,6 +203,10 @@ export function EnquiryForm({ trigger }: EnquiryFormProps) {
                                         Contact Number
                                     </label>
                                     <Input
+                                        name="phone"
+                                        required
+                                        value={formData.phone}
+                                        onChange={handleInputChange}
                                         placeholder="+91 2356415"
                                         className="h-12 rounded-lg border-[rgba(0,0,0,0.25)] bg-white"
                                     />
@@ -157,7 +215,10 @@ export function EnquiryForm({ trigger }: EnquiryFormProps) {
                                     <label className="block text-sm font-medium text-[#252641] mb-2">
                                         Select Course
                                     </label>
-                                    <Select>
+                                    <Select
+                                        value={formData.course}
+                                        onValueChange={(value) => setFormData(prev => ({ ...prev, course: value }))}
+                                    >
                                         <SelectTrigger className="!h-12 w-full shadow-none rounded-lg border-[rgba(0,0,0,0.25)] bg-white">
                                             <SelectValue placeholder="Management" />
                                         </SelectTrigger>
@@ -177,7 +238,10 @@ export function EnquiryForm({ trigger }: EnquiryFormProps) {
                                 <label className="block text-sm font-medium text-[#252641] mb-2">
                                     Select State
                                 </label>
-                                <Select>
+                                <Select
+                                    value={formData.state}
+                                    onValueChange={(value) => setFormData(prev => ({ ...prev, state: value }))}
+                                >
                                     <SelectTrigger className="!h-12 w-full shadow-none rounded-lg border-[rgba(0,0,0,0.25)] bg-white">
                                         <SelectValue placeholder="Odisha" />
                                     </SelectTrigger>
@@ -217,9 +281,10 @@ export function EnquiryForm({ trigger }: EnquiryFormProps) {
                             <div className="flex justify-center pt-4">
                                 <Button role="button"
                                     type="submit"
-                                    className="bg-[#5b72ee] hover:bg-[#4a61dd] text-white px-16 py-6 rounded-[8px] cursor-pointer text-base font-medium"
+                                    disabled={loading}
+                                    className="bg-[#5b72ee] hover:bg-[#4a61dd] text-white px-16 py-6 rounded-[8px] cursor-pointer text-base font-medium disabled:opacity-70"
                                 >
-                                    Submit
+                                    {loading ? "Submitting..." : "Submit"}
                                 </Button>
                             </div>
                         </form>
