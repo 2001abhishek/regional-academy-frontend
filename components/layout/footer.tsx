@@ -14,8 +14,7 @@ export function Footer() {
           <div className="col-span-2 md:col-span-2 lg:col-span-1">
             <h3 className="font-heading font-semibold text-lg md:text-xl mb-4 md:mb-6">About Regional Academy</h3>
             <p className="text-white/60 text-sm md:text-base leading-relaxed mb-4 md:mb-6">
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
-              dolore magna aliqua.
+              Regional Academy, Jagamara Road, Near Royal Enfield Showroom, Bhubaneswar, Odisha - 751030
             </p>
             <div className="flex items-center gap-2 md:gap-3">
               {[
