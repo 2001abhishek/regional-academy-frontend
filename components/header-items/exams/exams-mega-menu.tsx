@@ -24,12 +24,12 @@ export const examCategories = [
 export const popularExams = [
     {
         name: "JEE Mains",
-        href: "/exams/jee-mains",
+        href: "/exams/jee-main",
         links: [
-            { label: "Eligibility", href: "/exams/jee-mains/eligibility" },
-            { label: "Syllabus", href: "/exams/jee-mains/syllabus" },
-            { label: "Exam Pattern", href: "/exams/jee-mains/pattern" },
-            { label: "How to Prepare", href: "/exams/jee-mains/prepare" },
+            { label: "Eligibility", href: "/exams/jee-main/eligibility" },
+            { label: "Syllabus", href: "/exams/jee-main/syllabus" },
+            { label: "Exam Pattern", href: "/exams/jee-main/pattern" },
+            { label: "How to Prepare", href: "/exams/jee-main/prepare" },
             { label: "Previous Year Papers", href: "/exams/jee-mains/papers" },
         ],
     },
