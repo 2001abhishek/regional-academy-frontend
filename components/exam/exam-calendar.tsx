@@ -1,3 +1,4 @@
+import Link from "next/link"
 import {
   Table,
   TableBody,
@@ -11,6 +12,7 @@ export default function ExamCalendar() {
   const exams = [
     {
       name: "JEE Main",
+      slug: "jee-main",
       description:
         "National-level engineering entrance exam for admission into NITs, IIITs, and top engineering colleges in India.",
       examDate: "12 Feb 2026",
@@ -19,6 +21,7 @@ export default function ExamCalendar() {
     },
     {
       name: "NEET",
+      slug: "neet",
       description:
         "Medical entrance examination for MBBS, BDS, AYUSH, and other medical courses across India.",
       examDate: "05 May 2026",
@@ -27,6 +30,7 @@ export default function ExamCalendar() {
     },
     {
       name: "CAT",
+       slug: "cat",
       description:
         "Common Admission Test for admission into IIMs and other top MBA colleges in India.",
       examDate: "24 Nov 2026",
@@ -35,6 +39,7 @@ export default function ExamCalendar() {
     },
     {
       name: "GATE",
+      slug: "gate",
       description:
         "Graduate Aptitude Test in Engineering for M.Tech admissions and PSU recruitment.",
       examDate: "02 Feb 2026",
@@ -113,9 +118,11 @@ export default function ExamCalendar() {
                     </span>
                   </TableCell>
                   <TableCell className="text-center align-top">
+                    <Link href={`/exams/${exam.slug}`}>
                     <Button variant="outline" size="sm">
-                      View Details
-                    </Button>
+                    View Details
+                   </Button>
+                   </Link>
                   </TableCell>
                 </TableRow>
               ))}
