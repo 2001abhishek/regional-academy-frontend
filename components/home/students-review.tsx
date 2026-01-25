@@ -30,7 +30,7 @@ const testimonials = [
     role: "B.Tech Student at VIT",
     message:
       "A fantastic platform for finding the best colleges in India. The reviews and placement data are very accurate and helped me make an informed decision.",
-    image: "/students-review/student1.png",
+    image: "/students-review/student4.png",
   },
   {
     name: "Vikram Singh",
@@ -67,10 +67,9 @@ export function StudentsReview() {
       }}
     >
       <div className="container max-w-screen-xl mx-auto px-4 relative">
-
         {/* Header */}
         <div className="flex items-center justify-between mb-12">
-          <h2 className="font-heading text-white">
+          <h2 className="font-heading text-white text-3xl md:text-4xl">
             What our students have to say
           </h2>
 
@@ -78,17 +77,19 @@ export function StudentsReview() {
             <button
               role="button"
               onClick={() => scroll("left")}
-              className="w-12 h-12 rounded-full cursor-pointer bg-[var(--dark-blue)] text-white flex items-center justify-center hover:bg-primary transition"
+              className="w-10 h-10 md:w-12 md:h-12 rounded-lg cursor-pointer bg-white/10 text-white flex items-center justify-center hover:bg-white/20 transition backdrop-blur-sm"
+              aria-label="Previous slide"
             >
-              <ChevronLeft />
+              <ChevronLeft className="w-5 h-5 md:w-6 md:h-6" />
             </button>
 
             <button
               role="button"
               onClick={() => scroll("right")}
-              className="w-12 h-12 rounded-full cursor-pointer bg-primary text-white flex items-center justify-center hover:scale-105 transition"
+              className="w-10 h-10 md:w-12 md:h-12 rounded-lg cursor-pointer bg-white/10 text-white flex items-center justify-center hover:bg-white/20 transition backdrop-blur-sm"
+              aria-label="Next slide"
             >
-              <ChevronRight />
+              <ChevronRight className="w-5 h-5 md:w-6 md:h-6" />
             </button>
           </div>
         </div>
@@ -96,36 +97,39 @@ export function StudentsReview() {
         {/* Slider */}
         <div
           ref={sliderRef}
-          className="flex gap-6 overflow-x-auto scroll-smooth no-scrollbar"
+          className="flex gap-6 overflow-x-auto scroll-smooth no-scrollbar pb-4"
         >
           {testimonials.map((item, index) => (
             <div
               key={index}
-              className="min-w-[320px] lg:min-w-[360px] bg-card rounded-2xl p-8 text-center shadow-lg"
+              className="min-w-[300px] md:min-w-[350px] lg:min-w-[400px] h-[450px] relative rounded-2xl overflow-hidden shadow-xl group select-none"
             >
-              {/* Avatar */}
-              <div className="flex justify-center mb-4">
-                <img
-                  src={item.image}
-                  alt={item.name}
-                  className="w-24 h-24 rounded-xl object-cover"
-                />
+              {/* Background Image */}
+              <img
+                src={item.image}
+                alt={item.name}
+                className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+              />
+
+              {/* Gradient Overlay */}
+              <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-90" />
+
+              {/* Content */}
+              <div className="absolute bottom-0 left-0 w-full p-6 md:p-8 flex flex-col justify-end h-full">
+                <h3 className="text-2xl font-bold text-white mb-1 font-heading">
+                  {item.name}
+                </h3>
+
+                <p className="text-white/80 text-sm font-medium mb-4">
+                  {item.role}
+                </p>
+
+                <div className="bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/10">
+                  <p className="text-white/90 text-sm leading-relaxed line-clamp-4">
+                    {item.message}
+                  </p>
+                </div>
               </div>
-
-              {/* Name */}
-              <h3 className="text-xl font-semibold text-foreground mb-1">
-                {item.name}
-              </h3>
-
-              {/* Role */}
-              <p className="text-primary font-medium mb-4">
-                {item.role}
-              </p>
-
-              {/* Message */}
-              <p className="text-muted-foreground leading-relaxed text-sm">
-                {item.message}
-              </p>
             </div>
           ))}
         </div>
