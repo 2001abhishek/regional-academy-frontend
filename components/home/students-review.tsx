@@ -39,13 +39,6 @@ const testimonials = [
       "From CAT preparation tips to GD/PI guidance, Regional Academy was there at every step. Truly the best admission consultant in the region.",
     image: "/students-review/student2.png",
   },
-  {
-    name: "Arjun Mehta",
-    role: "Student at NIT Trichy",
-    message:
-      "I found the mock tests and previous year papers extremely helpful. The community support is also great for clearing doubts instantly.",
-    image: "/students-review/student2.png",
-  },
 ]
 
 export function StudentsReview() {
