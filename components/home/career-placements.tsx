@@ -1,82 +1,137 @@
-import Image from 'next/image';
+import Image from "next/image";
+import {
+  Target,
+  GraduationCap,
+  Briefcase,
+  Rocket,
+} from "lucide-react";
 
 export function CareerPlacements() {
-  // Define the list items
-  const careerItems = [
-    { title: 'Expert Career Guidance', description: 'Lorem ipsum dolar sit amet ipsum dolar' },
-    { title: 'Admission Support', description: 'Lorem ipsum dolar sit amet ipsum dolar' },
-    { title: 'Internships & Job', description: 'Customized to your unique needs.' },
-    { title: 'High placement success rate', description: 'Robust protection for your assets.' },
+  const items = [
+    {
+      icon: <Target className="text-pink-500" />,
+      title: "Expert Career Guidance",
+      desc: "Personal mentoring from industry professionals",
+    },
+    {
+      icon: <GraduationCap className="text-green-500" />,
+      title: "Admission Support",
+      desc: "End-to-end assistance from application to offer",
+    },
+    {
+      icon: <Briefcase className="text-purple-500" />,
+      title: "Internships & Jobs",
+      desc: "Industry-linked opportunities tailored for you",
+    },
+    {
+      icon: <Rocket className="text-rose-500" />,
+      title: "High Placement Success Rate",
+      desc: "Proven outcomes with top institutions",
+    },
   ];
 
   return (
-    // Main background color from the image
-    <section className="py-10 md:py-14 lg:py-16 bg-background relative
-          before:content-['']
-          before:absolute before:inset-0
-          before:bg-[url('/bg-type-2.svg')]
-          before:bg-[length:60%] md:before:bg-[length:45%] lg:before:bg-[length:35%]
-          before:bg-left-top
-          before:bg-no-repeat
-          before:z-[0]
-          after:content-['']
-          after:absolute before:inset-0
-          after:bg-[var(--section-bg-alt)]
-          after:bottom-[20px] md:after:bottom-[35px] lg:after:bottom-[45px]
-          after:right-[0]
-          after:rounded-[20px] md:after:rounded-[28px] lg:after:rounded-[36px]
-          after:w-[90%] md:after:w-[60%] lg:after:w-[50%]
-          after:h-[180px] md:after:h-[220px] lg:after:h-[250px]
-          after:z-[0]
-          after:hidden sm:after:block
-          ">
-      <div className="container mx-auto px-4 max-w-screen-xl relative z-[1]">
-        <div className="flex flex-col lg:flex-row gap-8 lg:gap-12">
+    <section className="relative py-24 bg-linear-to-b from-[#f6f9ff] via-white to-white overflow-hidden">
+      
+      {/* Ambient background glow */}
+      <div className="pointer-events-none absolute -top-40 left-1/2 -translate-x-1/2
+                      w-150 h-150 bg-primary/10 blur-[160px]" />
 
-          {/* Left Content Area */}
-          <div className="lg:w-1/2 flex flex-col justify-center order-2 lg:order-1">
-            <span className="text-primary text-xs md:text-sm font-medium mb-1 md:mb-2">Your success story starts here</span>
-            <h2 className="font-heading text-xl md:text-2xl lg:text-3xl text-foreground mb-2 md:mb-3">Career Placements</h2>
-            <p className="text-muted-foreground text-sm md:text-base lg:text-lg mb-6 md:mb-8">Get placed in top universities worldwide</p>
+      <div className="relative max-w-7xl mx-auto px-4">
+        <div className="grid lg:grid-cols-2 gap-16 items-center">
 
-            {/* List of features */}
-            <ul className="space-y-4 md:space-y-5 lg:space-y-6 mb-6 md:mb-8 lg:mb-10">
-              {careerItems.map((item, index) => (
-                <li key={index} className="flex items-start">
-                  {/* Custom bullet point style matching the image */}
-                  <div className="relative w-2 h-2 bg-primary rounded-full mt-1.5 md:mt-2 mr-3 md:mr-4 flex-shrink-0
-             before:content-['']
-             before:absolute before:inset-0
-             before:rounded-full
-             before:bg-primary
-             before:animate-ping"
-                  />
-                  <div>
-                    <h4 className="text-sm md:text-base lg:text-lg font-semibold text-foreground">{item.title}</h4>
-                    <p className="text-muted-foreground text-xs md:text-sm lg:text-base mt-0.5 md:mt-1">{item.description}</p>
+          {/* LEFT CONTENT */}
+          <div>
+            {/* Top label – Poppins */}
+            <p className="font-body text-primary text-sm font-medium mb-2">
+              Your success story starts here
+            </p>
+
+            {/* Heading – Exo */}
+            <h2 className="font-heading text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+              Career <span className="text-primary">Placements</span>
+            </h2>
+
+            {/* Subtitle – Poppins */}
+            <p className="font-body text-gray-600 text-lg mb-10">
+              Get placed in top universities and organizations worldwide
+            </p>
+
+            {/* Feature Cards */}
+            <div className="space-y-6">
+              {items.map((item, index) => (
+                <div
+                  key={index}
+                  className="relative group flex items-center gap-5
+                             bg-white px-6 py-5 rounded-2xl
+                             shadow-[0_10px_30px_rgba(0,0,0,0.06)]
+                             hover:shadow-[0_20px_50px_rgba(79,108,255,0.18)]
+                             hover:-translate-y-1
+                             transition-all duration-300"
+                >
+                  {/* Left hover accent */}
+                  <span className="absolute left-0 top-1/2 -translate-y-1/2
+                                   h-8 w-1 rounded-full bg-primary opacity-0
+                                   group-hover:opacity-100 transition" />
+
+                  {/* Icon */}
+                  <div className="w-12 h-12 rounded-xl bg-primary/10
+                                  flex items-center justify-center
+                                  transition-transform duration-300
+                                  group-hover:scale-110">
+                    {item.icon}
                   </div>
-                </li>
+
+                  {/* Text */}
+                  <div>
+                    <h4 className="font-heading text-lg font-semibold text-gray-900">
+                      {item.title}
+                    </h4>
+                    <p className="font-body text-gray-600 text-base">
+                      {item.desc}
+                    </p>
+                  </div>
+                </div>
               ))}
-            </ul>
+            </div>
 
-            {/* Call to Action Button */}
-            <button role='button' className="bg-primary text-primary-foreground cursor-pointer px-6 md:px-8 py-2.5 md:py-3 rounded-lg md:rounded-[10px] text-sm md:text-base font-medium shadow-lg hover:opacity-90 transition-colors self-start flex items-center group">
-              Start Your Journey
-            </button>
+            {/* CTA – Exo */}
+            <div className="mt-12">
+              <button
+                className="relative overflow-hidden font-heading text-lg font-semibold
+                           bg-primary text-white px-10 py-4 rounded-xl
+                           shadow-[0_15px_40px_rgba(79,108,255,0.35)]
+                           hover:shadow-[0_20px_60px_rgba(79,108,255,0.45)]
+                           transition-all active:scale-95"
+              >
+                <span className="relative z-10">
+                  Explore Career Support →
+                </span>
+                <span className="absolute inset-0 bg-white/10 opacity-0
+                                 hover:opacity-100 transition" />
+              </button>
+            </div>
           </div>
 
-          {/* Right Image Area */}
-          <div className="lg:w-1/2 relative h-56 sm:h-72 md:h-80 lg:h-auto order-1 lg:order-2">
+          {/* RIGHT IMAGE */}
+          <div className="relative h-105 md:h-120 lg:h-130 group">
             <Image
-              src="/career-placements-img.png" // Replace with your actual image path
-              alt="Students with books"
+              src="/career-placements-img.png"
+              alt="Career Placements"
               fill
-              className="object-cover rounded-2xl md:rounded-3xl lg:rounded-[36px]"
               priority
+              className="object-cover rounded-3xl
+                         shadow-[0_30px_80px_rgba(0,0,0,0.18)]
+                         transition-transform duration-700
+                         group-hover:scale-[1.03]"
             />
+            <div className="absolute inset-0 rounded-3xl
+                            bg-linear-to-tr from-black/10 via-transparent to-transparent" />
           </div>
+
         </div>
       </div>
     </section>
   );
 }
+
