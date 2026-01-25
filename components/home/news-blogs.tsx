@@ -1,33 +1,53 @@
-import { Calendar, Grid } from "lucide-react"
+import { Calendar, Grid, ArrowRight } from "lucide-react"
+import { Button } from "@/components/ui/button"
+import Image from "next/image"
 
 export function NewsBlogs() {
-  const blogs = Array.from({ length: 3 }).map(() => ({
-    title:
-      "MHT CET Registration on January 1, 2026: Check MHT CET Login, Live Updates & Direct Link @mahacet.org",
-    category: "Exam Alerts",
-    date: "Jan 2, 2026",
-    description:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor",
-    image: "/blog.jpg",
-  }))
+  const blogs = [
+    {
+      title: "JEE Main 2026 Session 1: Exam Underway, Facial Biometric Auth Introduced",
+      category: "Exam Alerts",
+      date: "Jan 25, 2026",
+      description:
+        "NTA has commenced JEE Main 2026 Session 1 exams. New facial biometric authentication measures are now in place for enhanced security.",
+      image: "/news/jee-main.png",
+    },
+    {
+      title: "NEET UG 2026 Tentatively Scheduled for May 3; Official Notification Soon",
+      category: "Medical Entrance",
+      date: "Jan 24, 2026",
+      description:
+        "Aspirants gear up as NEET UG 2026 is expected to be held on May 3rd. Detailed notification and application forms likely in February.",
+      image: "/news/neet-ug.png",
+    },
+    {
+      title: "CAT 2024 Results Announced: Engineers Dominate Top Percentiles",
+      category: "MBA News",
+      date: "Dec 19, 2024",
+      description:
+        "IIM Calcutta has declared CAT 2024 results. 13 out of 14 candidates scoring 100 percentile are from engineering backgrounds.",
+      image: "/news/cat-exam.png",
+    },
+  ]
 
   return (
-    <section className="py-16 bg-background">
+    <section className="py-16 md:py-24 bg-muted/40">
       <div className="container max-w-screen-xl mx-auto px-4">
         {/* Header */}
-        <div className="flex items-center justify-between mb-10">
+        <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
           <div>
-            <h2 className="font-heading text-foreground">
-              Top News / Blogs
+            <h2 className="text-3xl md:text-4xl font-bold font-heading text-foreground mb-3">
+              Top News & Updates
             </h2>
-            <p className="text-muted-foreground mt-1">
-              Explore our News & Blogs
+            <p className="text-muted-foreground text-lg">
+              Stay informed with the latest exam alerts and educational news
             </p>
           </div>
 
-          <button role="button" type="button" className="heading-button border-foreground hover:border-primary text-foreground transition">
-            All News And Blogs
-          </button>
+          <Button variant="outline" className="hidden md:flex gap-2 group">
+            View All News
+            <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+          </Button>
         </div>
 
         {/* Cards */}
@@ -35,44 +55,59 @@ export function NewsBlogs() {
           {blogs.map((item, index) => (
             <div
               key={index}
-              className="bg-card rounded-2xl shadow-lg shadow-[#eef1ff] overflow-hidden hover:shadow-xl transition cursor-pointer"
+              className="group bg-card rounded-2xl overflow-hidden border border-border/50 hover:shadow-2xl hover:shadow-primary/5 transition-all duration-300 cursor-pointer flex flex-col h-full"
             >
               {/* Image */}
-              <div className="p-4">
-                <img
+              <div className="relative h-56 overflow-hidden">
+                <Image
                   src={item.image}
                   alt={item.title}
-                  className="rounded-xl w-full h-[220px] object-cover"
+                  fill
+                  className="object-cover transition-transform duration-700 group-hover:scale-110"
                 />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
               </div>
 
               {/* Content */}
-              <div className="px-6 pb-6">
+              <div className="p-6 flex flex-col flex-1">
                 {/* Meta */}
-                <div className="flex items-center justify-between text-sm text-primary mb-4">
-                  <div className="flex items-center gap-2">
-                    <Grid className="w-4 h-4" />
+                <div className="flex items-center justify-between text-xs font-medium text-primary mb-4">
+                  <div className="flex items-center gap-1.5 bg-primary/10 px-2.5 py-1 rounded-full">
+                    <Grid className="w-3.5 h-3.5" />
                     <span>{item.category}</span>
                   </div>
 
-                  <div className="flex items-center gap-2">
-                    <Calendar className="w-4 h-4" />
+                  <div className="flex items-center gap-1.5 text-muted-foreground">
+                    <Calendar className="w-3.5 h-3.5" />
                     <span>{item.date}</span>
                   </div>
                 </div>
 
                 {/* Title */}
-                <h3 className="text-lg font-semibold text-foreground leading-snug mb-4">
+                <h3 className="text-xl font-bold text-foreground leading-snug mb-3 group-hover:text-primary transition-colors line-clamp-2">
                   {item.title}
                 </h3>
 
                 {/* Description */}
-                <p className="text-muted-foreground text-sm leading-relaxed">
+                <p className="text-muted-foreground text-sm leading-relaxed mb-6 line-clamp-3">
                   {item.description}
                 </p>
+
+                {/* Read More Link */}
+                <div className="mt-auto pt-4 border-t border-border flex items-center text-sm font-semibold text-primary group-hover:gap-2 transition-all">
+                  Read Full Story
+                  <ArrowRight className="w-4 h-4 ml-1 opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300" />
+                </div>
               </div>
             </div>
           ))}
+        </div>
+
+        <div className="mt-8 md:hidden">
+          <Button variant="outline" className="w-full gap-2 group">
+            View All News
+            <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+          </Button>
         </div>
       </div>
     </section>

@@ -20,6 +20,8 @@
   --accent-foreground: #ffffff;
   --destructive: #ef4444;
   --destructive-foreground: #ffffff;
+  --success: #10b981;
+  --success-foreground: #ffffff;
   --border: #ededed;
   --input: #ededed;
   --ring: #5b72ee;
@@ -108,6 +110,8 @@
   --accent-foreground: #fafafa;
   --destructive: #7f1d1d;
   --destructive-foreground: #fafafa;
+  --success: #22c55e;
+  --success-foreground: #fafafa;
   --border: #262626;
   --input: #262626;
   --ring: #525252;
