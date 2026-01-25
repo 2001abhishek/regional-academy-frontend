@@ -1,11 +1,9 @@
 import { Search } from "lucide-react";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
-
 export function CompareColleges() {
   // Shared input styling for consistency and reduced code
   const inputClasses = "w-full px-4 py-3 rounded-xl border border-border bg-background text-foreground focus:outline-none focus:ring-2 focus:ring-primary transition-shadow focus:shadow-md";
-
   const CollegeCard = ({ name }: { name: string }) => (
     <div className="group bg-card rounded-2xl overflow-hidden max-w-md w-full shadow-xl transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl">
       {/* Image Header */}
