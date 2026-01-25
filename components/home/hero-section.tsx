@@ -21,20 +21,10 @@ const slides = [
     name: "Centurion University"
   },
   {
-    banner: "/banners/new/silicon.png",
-    logo: "/universities-logos/new/silicon-logo.png",
-    name: "Silicon University"
-  },
-  {
     banner: "/banners/new/soa.png",
     logo: "/universities-logos/new/soa-logo.png",
     name: "SOA University"
   },
-  {
-    banner: "/banners/new/sri_sri.png",
-    logo: "/universities-logos/new/sri_sri_logo.png",
-    name: "Sri Sri University"
-  }
 ];
 
 export function HeroSection() {
