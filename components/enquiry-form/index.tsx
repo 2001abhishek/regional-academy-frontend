@@ -94,7 +94,7 @@ export function EnquiryForm({ trigger }: EnquiryFormProps) {
             <DialogTrigger asChild>
                 {trigger}
             </DialogTrigger>
-            <DialogContent className="sm:max-w-[750px] p-0 overflow-hidden bg-white to-white border-0 rounded-2xl">
+            <DialogContent className="sm:max-w-[950px] p-0 overflow-hidden bg-white border-0 rounded-2xl h-[90vh] sm:h-auto">
                 {/* Visually hidden title for accessibility */}
                 <DialogTitle className="sr-only">
                     Enquiry Form - Choose the Right College
@@ -102,127 +102,140 @@ export function EnquiryForm({ trigger }: EnquiryFormProps) {
                 <DialogDescription className="sr-only">
                     Fill out this form to get help choosing the right college for you.
                 </DialogDescription>
-                <div className="bg-white">
-                    {/* Header */}
-                    <div className="flex flex-col items-center mb-4 pt-8 px-8">
+
+                <div className="flex flex-col lg:flex-row h-full">
+                    {/* Left Side - Image Section */}
+                    <div className="hidden lg:flex flex-col justify-end w-[35%] bg-[#eef1ff] relative overflow-hidden">
+                        <div className="absolute top-0 left-0 w-full h-full opacity-10 bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-blue-400 to-transparent"></div>
                         <img
-                            src="/REGIONAL-ACADEMY-LOGO.svg"
-                            alt="Regional Academy"
-                            className="h-14 mb-4"
+                            src="/subscribe-image-2.svg"
+                            alt="Student"
+                            className="w-[90%] mx-auto object-contain transform -scale-x-100 mb-0 relative z-10"
                         />
-                        <h2 className="text-xl font-semibold text-[#252641]">
-                            Let&apos;s Help You CHOOSE the{" "}
-                            <span className="text-[#5b72ee]">RIGHT COLLEGE</span>
-                        </h2>
                     </div>
 
-                    {/* Form */}
-                    <div className="p-8 bg-[#F2F4FF] rounded-t-2xl">
-                        <form onSubmit={handleSubmit} className="space-y-6">
-                            {/* Name & Email Row */}
-                            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                                <div>
-                                    <label className="block text-sm font-medium text-[#252641] mb-2">
-                                        Name
-                                    </label>
-                                    <Input
-                                        placeholder="Jaims Smith"
-                                        className="h-12 rounded-lg border-[rgba(0,0,0,0.25)] bg-white"
-                                    />
-                                </div>
-                                <div>
-                                    <label className="block text-sm font-medium text-[#252641] mb-2">
-                                        Email
-                                    </label>
-                                    <Input
-                                        type="email"
-                                        placeholder="jaims@gmail.com"
-                                        className="h-12 rounded-lg border-[rgba(0,0,0,0.25)] bg-white"
-                                    />
-                                </div>
-                            </div>
+                    {/* Right Side - Form Section */}
+                    <div className="flex-1 bg-white overflow-y-auto max-h-[90vh]">
+                        <div className="flex flex-col items-center mb-2 pt-6 px-8">
+                            <img
+                                src="/REGIONAL-ACADEMY-LOGO.svg"
+                                alt="Regional Academy"
+                                className="h-12 mb-3"
+                            />
+                            <h2 className="text-xl font-semibold text-[#252641]">
+                                Let&apos;s Help You CHOOSE the{" "}
+                                <span className="text-[#5b72ee]">RIGHT COLLEGE</span>
+                            </h2>
+                        </div>
 
-                            {/* Contact & Course Row */}
-                            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                                <div>
-                                    <label className="block text-sm font-medium text-[#252641] mb-2">
-                                        Contact Number
-                                    </label>
-                                    <Input
-                                        placeholder="+91 2356415"
-                                        className="h-12 rounded-lg border-[rgba(0,0,0,0.25)] bg-white"
-                                    />
+                        {/* Form */}
+                        <div className="p-8 pt-4">
+                            <form onSubmit={handleSubmit} className="space-y-5">
+                                {/* Name & Email Row */}
+                                <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+                                    <div>
+                                        <label className="block text-sm font-medium text-[#252641] mb-1.5">
+                                            Name
+                                        </label>
+                                        <Input
+                                            placeholder="Jaims Smith"
+                                            className="h-11 rounded-lg border-[rgba(0,0,0,0.25)] bg-white"
+                                        />
+                                    </div>
+                                    <div>
+                                        <label className="block text-sm font-medium text-[#252641] mb-1.5">
+                                            Email
+                                        </label>
+                                        <Input
+                                            type="email"
+                                            placeholder="jaims@gmail.com"
+                                            className="h-11 rounded-lg border-[rgba(0,0,0,0.25)] bg-white"
+                                        />
+                                    </div>
                                 </div>
-                                <div>
-                                    <label className="block text-sm font-medium text-[#252641] mb-2">
-                                        Select Course
+
+                                {/* Contact & Course Row */}
+                                <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+                                    <div>
+                                        <label className="block text-sm font-medium text-[#252641] mb-1.5">
+                                            Contact Number
+                                        </label>
+                                        <Input
+                                            placeholder="+91 2356415"
+                                            className="h-11 rounded-lg border-[rgba(0,0,0,0.25)] bg-white"
+                                        />
+                                    </div>
+                                    <div>
+                                        <label className="block text-sm font-medium text-[#252641] mb-1.5">
+                                            Select Course
+                                        </label>
+                                        <Select>
+                                            <SelectTrigger className="!h-11 w-full shadow-none rounded-lg border-[rgba(0,0,0,0.25)] bg-white">
+                                                <SelectValue placeholder="Management" />
+                                            </SelectTrigger>
+                                            <SelectContent>
+                                                {courses.map((course) => (
+                                                    <SelectItem key={course} value={course.toLowerCase()}>
+                                                        {course}
+                                                    </SelectItem>
+                                                ))}
+                                            </SelectContent>
+                                        </Select>
+                                    </div>
+                                </div>
+
+                                {/* State Row */}
+                                <div className="md:w-1/2 md:pr-2.5">
+                                    <label className="block text-sm font-medium text-[#252641] mb-1.5">
+                                        Select State
                                     </label>
                                     <Select>
-                                        <SelectTrigger className="!h-12 w-full shadow-none rounded-lg border-[rgba(0,0,0,0.25)] bg-white">
-                                            <SelectValue placeholder="Management" />
+                                        <SelectTrigger className="!h-11 w-full shadow-none rounded-lg border-[rgba(0,0,0,0.25)] bg-white">
+                                            <SelectValue placeholder="Odisha" />
                                         </SelectTrigger>
                                         <SelectContent>
-                                            {courses.map((course) => (
-                                                <SelectItem key={course} value={course.toLowerCase()}>
-                                                    {course}
+                                            {states.map((state) => (
+                                                <SelectItem key={state} value={state.toLowerCase()}>
+                                                    {state}
                                                 </SelectItem>
                                             ))}
                                         </SelectContent>
                                     </Select>
                                 </div>
-                            </div>
 
-                            {/* State Row */}
-                            <div className="md:w-1/2 md:pr-3">
-                                <label className="block text-sm font-medium text-[#252641] mb-2">
-                                    Select State
-                                </label>
-                                <Select>
-                                    <SelectTrigger className="!h-12 w-full shadow-none rounded-lg border-[rgba(0,0,0,0.25)] bg-white">
-                                        <SelectValue placeholder="Odisha" />
-                                    </SelectTrigger>
-                                    <SelectContent>
-                                        {states.map((state) => (
-                                            <SelectItem key={state} value={state.toLowerCase()}>
-                                                {state}
-                                            </SelectItem>
+                                {/* Time Slots */}
+                                <div>
+                                    <label className="block text-sm font-medium text-[#252641] mb-3">
+                                        Choose Timing
+                                    </label>
+                                    <div className="flex flex-wrap gap-2.5">
+                                        {timeSlots.map((slot) => (
+                                            <button
+                                                key={slot}
+                                                type="button"
+                                                onClick={() => setSelectedTime(slot)}
+                                                className={`px-3 py-2 rounded-lg text-xs font-medium transition-all ${selectedTime === slot
+                                                    ? "bg-[#5b72ee] text-white border border-[#5B72EE]"
+                                                    : "bg-[#f0f4ff] text-[#252641] hover:bg-[#e0e8ff] border border-[rgba(0,0,0,0.25)] cursor-pointer"
+                                                    }`}
+                                            >
+                                                {slot}
+                                            </button>
                                         ))}
-                                    </SelectContent>
-                                </Select>
-                            </div>
-
-                            {/* Time Slots */}
-                            <div>
-                                <label className="block text-sm font-medium text-[#252641] mb-4">
-                                    Choose Timing
-                                </label>
-                                <div className="flex flex-wrap gap-3">
-                                    {timeSlots.map((slot) => (
-                                        <button
-                                            key={slot}
-                                            type="button"
-                                            onClick={() => setSelectedTime(slot)}
-                                            className={`px-4 py-2.5 rounded-lg text-sm font-medium transition-all ${selectedTime === slot
-                                                ? "bg-[#5b72ee] text-white border border-[#5B72EE]"
-                                                : "bg-[#f0f4ff] text-[#252641] hover:bg-[#e0e8ff] border border-[rgba(0,0,0,0.25)] cursor-pointer"
-                                                }`}
-                                        >
-                                            {slot}
-                                        </button>
-                                    ))}
+                                    </div>
                                 </div>
-                            </div>
 
-                            {/* Submit Button */}
-                            <div className="flex justify-center pt-4">
-                                <Button role="button"
-                                    type="submit"
-                                    className="bg-[#5b72ee] hover:bg-[#4a61dd] text-white px-16 py-6 rounded-[8px] cursor-pointer text-base font-medium"
-                                >
-                                    Submit
-                                </Button>
-                            </div>
-                        </form>
+                                {/* Submit Button */}
+                                <div className="flex justify-center pt-2">
+                                    <Button role="button"
+                                        type="submit"
+                                        className="bg-[#5b72ee] hover:bg-[#4a61dd] text-white px-12 py-5 rounded-lg cursor-pointer text-base font-medium shadow-md hover:shadow-lg transition-all"
+                                    >
+                                        Submit Enquiry
+                                    </Button>
+                                </div>
+                            </form>
+                        </div>
                     </div>
                 </div>
             </DialogContent>
