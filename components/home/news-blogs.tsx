@@ -4,6 +4,8 @@ import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
 import Image from "next/image"
 
+import Link from "next/link"
+
 export function NewsBlogs() {
   const blogs = [
     {
@@ -13,6 +15,7 @@ export function NewsBlogs() {
       description:
         "NTA has commenced JEE Main 2026 Session 1 exams. New facial biometric authentication measures are now in place for enhanced security.",
       image: "/news/jee-main.png",
+      link: "/news/jee-main-2026",
     },
     {
       title: "NEET UG 2026 Tentatively Scheduled for May 3; Official Notification Soon",
@@ -21,6 +24,7 @@ export function NewsBlogs() {
       description:
         "Aspirants gear up as NEET UG 2026 is expected to be held on May 3rd. Detailed notification and application forms likely in February.",
       image: "/news/neet-ug.png",
+      link: "/news/neet-ug-2026",
     },
     {
       title: "CAT 2024 Results Announced: Engineers Dominate Top Percentiles",
@@ -29,6 +33,7 @@ export function NewsBlogs() {
       description:
         "IIM Calcutta has declared CAT 2024 results. 13 out of 14 candidates scoring 100 percentile are from engineering backgrounds.",
       image: "/news/cat-exam.png",
+      link: "/news/cat-2024-result",
     },
   ]
 
@@ -55,53 +60,54 @@ export function NewsBlogs() {
         {/* Cards */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {blogs.map((item, index) => (
-            <Card
-              key={index}
-              className="group overflow-hidden border-border/50 hover:shadow-2xl hover:shadow-primary/5 transition-all duration-300 cursor-pointer flex flex-col h-full"
-            >
-              {/* Image */}
-              <div className="relative h-56 overflow-hidden">
-                <Image
-                  src={item.image}
-                  alt={item.title}
-                  fill
-                  className="object-cover transition-transform duration-700 group-hover:scale-110"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-foreground/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-              </div>
+            <Link key={index} href={item.link} className="block h-full">
+              <Card
+                className="group overflow-hidden border-border/50 hover:shadow-2xl hover:shadow-primary/5 transition-all duration-300 cursor-pointer flex flex-col h-full"
+              >
+                {/* Image */}
+                <div className="relative h-56 overflow-hidden">
+                  <Image
+                    src={item.image}
+                    alt={item.title}
+                    fill
+                    className="object-cover transition-transform duration-700 group-hover:scale-110"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-foreground/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                </div>
 
-              {/* Content */}
-              <CardContent className="p-6 flex flex-col flex-1">
-                {/* Meta */}
-                <div className="flex items-center justify-between text-xs font-medium mb-4">
-                  <Badge variant="secondary" className="gap-1.5">
-                    <Grid className="w-3.5 h-3.5" />
-                    {item.category}
-                  </Badge>
+                {/* Content */}
+                <CardContent className="p-6 flex flex-col flex-1">
+                  {/* Meta */}
+                  <div className="flex items-center justify-between text-xs font-medium mb-4">
+                    <Badge variant="secondary" className="gap-1.5">
+                      <Grid className="w-3.5 h-3.5" />
+                      {item.category}
+                    </Badge>
 
-                  <div className="flex items-center gap-1.5 text-muted-foreground">
-                    <Calendar className="w-3.5 h-3.5" />
-                    <span>{item.date}</span>
+                    <div className="flex items-center gap-1.5 text-muted-foreground">
+                      <Calendar className="w-3.5 h-3.5" />
+                      <span>{item.date}</span>
+                    </div>
                   </div>
-                </div>
 
-                {/* Title */}
-                <h3 className="text-xl font-bold text-foreground leading-snug mb-3 group-hover:text-primary transition-colors line-clamp-2">
-                  {item.title}
-                </h3>
+                  {/* Title */}
+                  <h3 className="text-xl font-bold text-foreground leading-snug mb-3 group-hover:text-primary transition-colors line-clamp-2">
+                    {item.title}
+                  </h3>
 
-                {/* Description */}
-                <p className="text-muted-foreground text-sm leading-relaxed mb-6 line-clamp-3">
-                  {item.description}
-                </p>
+                  {/* Description */}
+                  <p className="text-muted-foreground text-sm leading-relaxed mb-6 line-clamp-3">
+                    {item.description}
+                  </p>
 
-                {/* Read More Link */}
-                <div className="mt-auto pt-4 border-t border-border flex items-center text-sm font-semibold text-primary group-hover:gap-2 transition-all">
-                  Read Full Story
-                  <ArrowRight className="w-4 h-4 ml-1 opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300" />
-                </div>
-              </CardContent>
-            </Card>
+                  {/* Read More Link */}
+                  <div className="mt-auto pt-4 border-t border-border flex items-center text-sm font-semibold text-primary group-hover:gap-2 transition-all">
+                    Read Full Story
+                    <ArrowRight className="w-4 h-4 ml-1 opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300" />
+                  </div>
+                </CardContent>
+              </Card>
+            </Link>
           ))}
         </div>
 
