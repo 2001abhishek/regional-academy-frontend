@@ -34,14 +34,7 @@ const testimonials = [
     message:
       "A fantastic platform for finding the best colleges in India. The reviews and placement data are very accurate and helped me make an informed decision.",
     image: "/students-review/student4.png",
-  },
-  {
-    name: "Vikram Singh",
-    role: "MBA at IIM Bangalore",
-    message:
-      "From CAT preparation tips to GD/PI guidance, Regional Academy was there at every step. Truly the best admission consultant in the region.",
-    image: "/students-review/student2.png",
-  },
+  }
 ]
 
 // Individual testimonial card component with video support
