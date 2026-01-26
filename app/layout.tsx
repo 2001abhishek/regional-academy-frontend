@@ -6,6 +6,7 @@ import { TopBar } from "@/components/layout/top-bar"
 import { Header } from "@/components/layout/header"
 import { Footer } from "@/components/layout/footer"
 import { CareerAssistant } from "@/components/career-assistant"
+import { Toaster } from "@/components/ui/toaster"
 import "./globals.css"
 import { ThemeProvider } from "@/contexts/theme-context"
 
@@ -48,6 +49,7 @@ export default function RootLayout({
           <Footer />
           <CareerAssistant />
           <Analytics />
+          <Toaster />
         </body>
       </html>
     </ThemeProvider>
