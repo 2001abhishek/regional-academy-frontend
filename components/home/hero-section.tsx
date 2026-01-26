@@ -74,38 +74,45 @@ export function HeroSection() {
 
 
       {/* Content Container */}
-      <div className="relative z-10 w-full mx-auto px-6 md:px-12 lg:px-16 h-full flex flex-col justify-center items-center lg:items-end">
-        <div className="w-full lg:w-[55%] flex flex-col items-center lg:items-start text-center lg:text-left">
+      <div className="relative z-10 w-full mx-auto px-6 md:px-12 lg:px-16 h-full flex flex-col justify-end md:justify-center items-center lg:items-end pb-8 md:pb-0">
+        <div className="w-full lg:w-[55%] mb-10 md:mb-0 flex flex-col items-center lg:items-start text-center lg:text-left">
 
           <h1 className="font-heading text-3xl md:text-5xl lg:text-[54px] font-bold text-white mb-6 md:mb-8 leading-tight lg:leading-[1.3]">
             Your Gateway to Top <br className="hidden md:block" />
             Colleges in India & Abroad
           </h1>
 
-          {/* Search Bar - Responsive padding and width */}
-          <div className="w-full max-w-[650px] mb-8 md:mb-10">
-            <div className="relative bg-card rounded-2xl md:rounded-full p-1.5 md:p-2 shadow-2xl flex flex-col md:flex-row items-center gap-2">
-              <div className="hidden md:flex pl-4 pr-1">
+          {/* Search Bar - Mobile simplified, Desktop with button */}
+          <div className="w-full max-w-[650px] mb-6 md:mb-10">
+            <div className="relative bg-card rounded-full p-1.5 md:p-2 shadow-2xl flex items-center gap-2">
+              <div className="flex pl-4 pr-1">
                 <Search className="h-5 w-5 text-[var(--deep-blue)]" />
               </div>
               <input
                 type="text"
                 placeholder="Search college, exams, courses..."
-                className="w-full flex-1 px-4 md:px-0 py-3 bg-transparent text-foreground placeholder:text-muted-foreground text-sm md:text-base focus:outline-none"
+                className="w-full flex-1 px-2 md:px-0 py-3 bg-transparent text-foreground placeholder:text-muted-foreground text-sm md:text-base focus:outline-none"
               />
-              <button className="w-full md:w-auto bg-primary hover:bg-[var(--blue-hover)] text-primary-foreground px-8 py-3 rounded-xl md:rounded-full text-base font-medium transition-all active:scale-95">
+              <button className="hidden md:block bg-primary hover:bg-[var(--blue-hover)] text-primary-foreground px-8 py-3 rounded-full text-base font-medium transition-all active:scale-95">
                 Search
               </button>
             </div>
           </div>
 
-          {/* CTA Buttons - Stacking on mobile, Row on tablet/iPad */}
-          <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto justify-center lg:justify-start">
+          {/* CTA Buttons - Responsive: Circular icons on mobile, Pill buttons on desktop */}
+          <div className="flex flex-row gap-6 md:gap-4 w-full md:w-auto justify-center lg:justify-start">
             <EnquiryForm
               trigger={
-                <button className="w-full sm:w-[240px] flex items-center justify-between px-7 py-4 cursor-pointer rounded-full bg-gradient-to-r from-primary to-[var(--purple)] text-white font-medium text-base hover:shadow-xl transition-all group border-[3px] border-white/30">
-                  Enquire Now
-                  <ArrowUpRight className="h-5 w-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
+                <button className="flex flex-col md:flex-row items-center md:justify-between gap-2 md:gap-0 w-auto md:w-[240px] px-0 md:px-7 py-0 md:py-4 cursor-pointer group md:rounded-full md:bg-gradient-to-r md:from-primary md:to-[var(--purple)] md:border-[3px] md:border-white/30 md:hover:shadow-xl md:transition-all">
+                  <div className="w-14 h-14 md:w-auto md:h-auto rounded-full bg-gradient-to-r from-primary to-[var(--purple)] md:bg-none md:bg-transparent text-white font-medium text-base shadow-lg md:shadow-none hover:shadow-xl md:hover:shadow-none transition-all hover:scale-105 md:hover:scale-100 flex items-center justify-center md:block">
+                    <svg className="w-7 h-7 md:hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
+                      <path strokeLinecap="round" strokeLinejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                      <path strokeLinecap="round" strokeLinejoin="round" d="M9 10a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1h-4a1 1 0 01-1-1v-4z" />
+                    </svg>
+                    <span className="hidden md:inline">Enquire Now</span>
+                  </div>
+                  <span className="text-white text-sm font-medium md:hidden">Enquire Now</span>
+                  <ArrowUpRight className="hidden md:block h-5 w-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
                 </button>
               }
             />
@@ -114,29 +121,30 @@ export function HeroSection() {
               href="https://wa.me/918018979222?text=Hi%20Regional%20Academy!%20I%20am%20interested%20in%20getting%20admission%20guidance.%20Please%20help%20me%20choose%20the%20right%20college."
               target="_blank"
               rel="noopener noreferrer"
-              className="w-full sm:w-[240px] flex items-center justify-between px-7 py-4 cursor-pointer rounded-full bg-gradient-to-r from-secondary to-primary text-white font-medium text-base hover:shadow-xl transition-all group border-[3px] border-white/30"
+              className="flex flex-col md:flex-row items-center md:justify-between gap-2 md:gap-0 w-auto md:w-[240px] px-0 md:px-7 py-0 md:py-4 cursor-pointer group md:rounded-full md:bg-gradient-to-r md:from-secondary md:to-primary md:border-[3px] md:border-white/30 md:hover:shadow-xl md:transition-all"
             >
-              <div className="flex items-center gap-2">
-                <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+              <div className="w-14 h-14 md:w-auto md:h-auto rounded-full bg-gradient-to-r from-[#25D366] to-[#128C7E] md:bg-none md:bg-transparent text-white font-medium text-base shadow-lg md:shadow-none hover:shadow-xl md:hover:shadow-none transition-all hover:scale-105 md:hover:scale-100 flex items-center justify-center md:flex md:flex-row md:items-center md:gap-2">
+                <svg className="w-7 h-7 md:w-5 md:h-5" fill="currentColor" viewBox="0 0 24 24">
                   <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
                 </svg>
-                WhatsApp
+                <span className="hidden md:inline">WhatsApp</span>
               </div>
-              <ArrowUpRight className="h-5 w-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
+              <span className="text-white text-sm font-medium md:hidden">WhatsApp</span>
+              <ArrowUpRight className="hidden md:block h-5 w-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
             </a>
 
-            {/* Study Abroad Button */}
             <a
               href="/home/study-abroad"
-              className="w-full sm:w-[240px] flex items-center justify-between px-7 py-4 cursor-pointer rounded-full bg-gradient-to-r from-[var(--study-abroad-primary)] to-[var(--study-abroad-secondary)] text-white font-medium text-base hover:shadow-xl hover:opacity-90 transition-all group border-[3px] border-white/30"
+              className="flex flex-col md:flex-row items-center md:justify-between gap-2 md:gap-0 w-auto md:w-[240px] px-0 md:px-7 py-0 md:py-4 cursor-pointer group md:rounded-full md:bg-gradient-to-r md:from-[var(--study-abroad-primary)] md:to-[var(--study-abroad-secondary)] md:border-[3px] md:border-white/30 md:hover:shadow-xl md:hover:opacity-90 md:transition-all"
             >
-              <div className="flex items-center gap-2">
-                <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
+              <div className="w-14 h-14 md:w-auto md:h-auto rounded-full bg-gradient-to-r from-[var(--study-abroad-primary)] to-[var(--study-abroad-secondary)] md:bg-none md:bg-transparent text-white font-medium text-base shadow-lg md:shadow-none hover:shadow-xl md:hover:shadow-none transition-all hover:scale-105 md:hover:scale-100 flex items-center justify-center md:flex md:flex-row md:items-center md:gap-2">
+                <svg className="w-7 h-7 md:w-5 md:h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
                 </svg>
-                Study Abroad
+                <span className="hidden md:inline">Study Abroad</span>
               </div>
-              <ArrowUpRight className="h-5 w-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
+              <span className="text-white text-sm font-medium md:hidden">Study Abroad</span>
+              <ArrowUpRight className="hidden md:block h-5 w-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
             </a>
           </div>
         </div>
