@@ -1,5 +1,7 @@
 import { Calendar, Grid, ArrowRight } from "lucide-react"
 import { Button } from "@/components/ui/button"
+import { Card, CardContent } from "@/components/ui/card"
+import { Badge } from "@/components/ui/badge"
 import Image from "next/image"
 
 export function NewsBlogs() {
@@ -53,9 +55,9 @@ export function NewsBlogs() {
         {/* Cards */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {blogs.map((item, index) => (
-            <div
+            <Card
               key={index}
-              className="group bg-card rounded-2xl overflow-hidden border border-border/50 hover:shadow-2xl hover:shadow-primary/5 transition-all duration-300 cursor-pointer flex flex-col h-full"
+              className="group overflow-hidden border-border/50 hover:shadow-2xl hover:shadow-primary/5 transition-all duration-300 cursor-pointer flex flex-col h-full"
             >
               {/* Image */}
               <div className="relative h-56 overflow-hidden">
@@ -65,17 +67,17 @@ export function NewsBlogs() {
                   fill
                   className="object-cover transition-transform duration-700 group-hover:scale-110"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                <div className="absolute inset-0 bg-gradient-to-t from-foreground/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
               </div>
 
               {/* Content */}
-              <div className="p-6 flex flex-col flex-1">
+              <CardContent className="p-6 flex flex-col flex-1">
                 {/* Meta */}
-                <div className="flex items-center justify-between text-xs font-medium text-primary mb-4">
-                  <div className="flex items-center gap-1.5 bg-primary/10 px-2.5 py-1 rounded-full">
+                <div className="flex items-center justify-between text-xs font-medium mb-4">
+                  <Badge variant="secondary" className="gap-1.5">
                     <Grid className="w-3.5 h-3.5" />
-                    <span>{item.category}</span>
-                  </div>
+                    {item.category}
+                  </Badge>
 
                   <div className="flex items-center gap-1.5 text-muted-foreground">
                     <Calendar className="w-3.5 h-3.5" />
@@ -98,8 +100,8 @@ export function NewsBlogs() {
                   Read Full Story
                   <ArrowRight className="w-4 h-4 ml-1 opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-300" />
                 </div>
-              </div>
-            </div>
+              </CardContent>
+            </Card>
           ))}
         </div>
 
