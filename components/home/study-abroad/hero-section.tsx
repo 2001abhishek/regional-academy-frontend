@@ -85,7 +85,7 @@ export function StudyAbroadHero() {
                                             <path strokeLinecap="round" strokeLinejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
                                             <path strokeLinecap="round" strokeLinejoin="round" d="M9 10a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1h-4a1 1 0 01-1-1v-4z" />
                                         </svg>
-                                        <span className="hidden md:inline">Get Free Counseling</span>
+                                        <span className="hidden md:inline">Free Counseling</span>
                                     </div>
                                     <span className="text-white text-sm font-medium md:hidden">Counseling</span>
                                     <ArrowUpRight className="hidden md:block h-5 w-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
