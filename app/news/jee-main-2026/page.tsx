@@ -38,7 +38,7 @@ export default function JeeMainNewsPage() {
                         </Badge>
                         <div className="flex items-center gap-1.5 text-sm text-muted-foreground">
                             <Calendar className="w-4 h-4" />
-                            <span>Jan 26, 2026</span>
+                            <span>Jan 24, 2026</span>
                         </div>
                         <div className="flex items-center gap-1.5 text-sm text-muted-foreground">
                             <Clock className="w-4 h-4" />
