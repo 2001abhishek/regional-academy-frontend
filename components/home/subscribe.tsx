@@ -3,7 +3,7 @@
 import { useState } from "react"
 import { Download } from "lucide-react"
 import { Button } from "@/components/ui/button"
-import { SubscribeEmailModal } from "@/components/subscribe-email-modal"
+import { SubscribeEmailModal } from "@/components/subscribe-email-modal/subscribe-email-modal"
 import Image from "next/image"
 
 export function Subscribe() {
