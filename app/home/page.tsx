@@ -7,7 +7,7 @@ import { WhyRegionalAcademy } from "@/components/home/WhyRegionalAcademy"
 import { Subscribe } from "@/components/home/subscribe"
 import { AdmissionGuide } from "@/components/home/admission-guide"
 import { NewsBlogs } from "@/components/home/news-blogs"
-import { CompareColleges } from "@/components/home/compare-colleges"
+import CompareColleges from "@/components/home/compare-colleges"
 import { StudentsReview } from "@/components/home/students-review"
 import { CareerPlacements } from "@/components/home/career-placements"
 

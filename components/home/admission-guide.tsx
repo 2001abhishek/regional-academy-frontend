@@ -1,87 +1,120 @@
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
+
 export function AdmissionGuide() {
   const steps = [
     {
-      number: "1",
+      number: "01",
       title: "Entrance Exam Preparation",
       description:
-        "Prepare for competitive exams like JEE, NEET, CAT, etc. with our comprehensive study materials and mock tests.",
+        "Build strong fundamentals with structured study plans, mock tests, and expert-curated learning resources.",
       buttonText: "View Exam Calendar",
       buttonVariant: "outline" as const,
       href: "/exams",
     },
     {
-      number: "2",
+      number: "02",
       title: "College Selection",
       description:
-        "Compare colleges based on rankings, placements, fees, and infrastructure to make an informed decision.",
+        "Compare colleges intelligently using rankings, placements, fees, and infrastructure insights.",
       buttonText: "Compare Colleges",
       buttonVariant: "default" as const,
       href: "/compare-colleges",
+      highlight: true,
     },
     {
-      number: "3",
+      number: "03",
       title: "Application Process",
       description:
-        "Complete online applications, submit required documents, and track your application status.",
+        "Submit applications, upload documents, and monitor your admission status from a unified dashboard.",
       buttonText: "Start Application",
       buttonVariant: "outline" as const,
       href: "/apply",
     },
     {
-      number: "4",
+      number: "04",
       title: "Counselling & Admission",
       description:
-        "Attend counseling sessions, secure your seat, and complete the admission formalities.",
-      buttonText: "Book Counseling",
-      buttonVariant: "default" as const,
+        "Receive expert counselling, secure your seat, and complete admission formalities seamlessly.",
+      buttonText: "Book Counselling",
+      buttonVariant: "outline" as const,
       href: "/counselling",
     },
   ]
+
   return (
-    <section className="py-16 bg-muted">
-      <div className="container mx-auto px-4 max-w-screen-xl">
-        <div className="text-center mb-16">
-          <h2 className="font-heading text-foreground mb-3">Admission Guide</h2>
-          <p className="text-muted-foreground">
-            Your step-by-step guide to securing admission in top colleges
+    <section className="relative pt-24 pb-36 bg-gradient-to-b from-[#eef2ff] via-white to-white overflow-hidden">
+      {/* soft background glow */}
+      <div className="absolute -top-40 left-1/2 -translate-x-1/2 w-[1200px] h-[450px] bg-primary/10 blur-[180px]" />
+
+      <div className="relative max-w-[1400px] mx-auto px-6">
+        {/* Header */}
+        <div className="text-center mb-20">
+          <h2 className="text-5xl font-bold tracking-tight mb-4">
+            Admission Guide
+          </h2>
+          <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
+            Your step-by-step journey to securing admission in top colleges
           </p>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+        {/* Steps */}
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-16">
           {steps.map((step, index) => (
             <div
               key={index}
-              className="flex flex-col items-center text-center h-full"
+              className={`
+                relative rounded-[36px]
+                px-12 py-12
+                min-h-[420px]
+                flex flex-col justify-between
+                bg-white/90 backdrop-blur-xl
+                transition-all duration-500
+                hover:-translate-y-4
+                ${
+                  step.highlight
+                    ? "shadow-[0_60px_160px_-40px_rgba(99,102,241,0.55)]"
+                    : "shadow-[0_30px_90px_-35px_rgba(0,0,0,0.22)]"
+                }
+              `}
             >
-              {/* Number */}
-              <div className="relative mb-6">
-                <div className="w-[80px] h-[80px] bg-[var(--deep-blue)]/30 rounded-[12px] flex items-center justify-center">
-                  <span
-                    aria-hidden="true"
-                    className="font-heading text-[92px] mb-[-15px] font-poppins font-bold text-white/40"
-                  >
-                    {step.number}
-                  </span>
+              {/* Step badge */}
+              <div className="mb-8">
+                <div
+                  className={`
+                    w-14 h-14 rounded-2xl flex items-center justify-center text-lg font-bold
+                    ${
+                      step.highlight
+                        ? "bg-primary text-white shadow-lg"
+                        : "bg-primary/10 text-primary"
+                    }
+                  `}
+                >
+                  {step.number}
                 </div>
               </div>
-              <h3 className="font-heading text-[20px] font-semibold text-foreground mb-3">
-                {step.title}
-              </h3>
 
-              <p className="text-muted-foreground text-[16px] mb-6 leading-relaxed flex-grow">
-                {step.description}
-              </p>
+              {/* Content */}
+              <div>
+                <h3 className="text-[22px] font-semibold mb-5 leading-snug">
+                  {step.title}
+                </h3>
 
-              {/* Button with Link */}
-              <Link href={step.href} className="w-full max-w-[200px]">
+                <p className="text-muted-foreground text-[16px] leading-relaxed max-w-[95%]">
+                  {step.description}
+                </p>
+              </div>
+
+              {/* CTA */}
+              <Link href={step.href} className="mt-10">
                 <Button
                   variant={step.buttonVariant}
-                  className={`rounded-[10px] px-8 py-3 h-auto cursor-pointer w-full
+                  className={`
+                    w-full h-14 rounded-full text-base font-semibold transition-all
                     ${
                       step.buttonVariant === "outline"
-                        ? "border-primary text-primary hover:bg-primary hover:text-white bg-transparent"
-                        : "bg-primary text-primary-foreground hover:bg-[var(--blue-hover)]"
+                        ? "border-primary text-primary hover:bg-primary hover:text-white"
+                        : "bg-primary text-white hover:bg-[var(--blue-hover)]"
                     }
                   `}
                 >
