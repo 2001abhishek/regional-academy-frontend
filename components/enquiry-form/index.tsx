@@ -18,15 +18,98 @@ import {
 } from "@/components/ui/select"
 import { Button } from "@/components/ui/button"
 
-const courses = [
-    "Management",
-    "Engineering",
-    "Medical",
-    "Law",
-    "Design",
-    "Architecture",
-    "Agriculture",
-    "Mass Communication",
+const qualifications = [
+    "10th",
+    "12th",
+    "Diploma",
+    "Bachelor's Degree",
+    "Master's Degree",
+    "PhD",
+]
+
+const categoriesWithCourses = [
+    {
+        name: "Engineering",
+        courses: [
+            "B.Tech (Bachelor of Technology)",
+            "M.Tech (Master of Technology)",
+            "BE (Bachelor of Engineering)",
+            "ME (Master of Engineering)",
+            "Diploma in Engineering",
+        ],
+    },
+    {
+        name: "Law",
+        courses: [
+            "LLB (Bachelor of Laws)",
+            "LLM (Master of Laws)",
+            "BA LLB (Integrated)",
+            "BBA LLB (Integrated)",
+        ],
+    },
+    {
+        name: "Agriculture",
+        courses: [
+            "B.Sc Agriculture",
+            "M.Sc Agriculture",
+            "B.Tech Agricultural Engineering",
+        ],
+    },
+    {
+        name: "Medical",
+        courses: [
+            "MBBS (Bachelor of Medicine)",
+            "BDS (Bachelor of Dental Surgery)",
+            "BAMS (Ayurvedic Medicine)",
+            "BHMS (Homeopathic Medicine)",
+            "B.Sc Nursing",
+            "Pharm.D (Doctor of Pharmacy)",
+        ],
+    },
+    {
+        name: "Design",
+        courses: [
+            "B.Des (Bachelor of Design)",
+            "M.Des (Master of Design)",
+            "BFA (Bachelor of Fine Arts)",
+            "MFA (Master of Fine Arts)",
+        ],
+    },
+    {
+        name: "Mass Communication & Media",
+        courses: [
+            "BJMC (Bachelor of Journalism)",
+            "MJMC (Master of Journalism)",
+            "BMM (Bachelor of Mass Media)",
+            "BA in Media Studies",
+        ],
+    },
+    {
+        name: "Management",
+        courses: [
+            "MBA (Master of Business Admin)",
+            "BBA (Bachelor of Business Admin)",
+            "PGDM (Post Graduate Diploma)",
+            "Executive MBA",
+        ],
+    },
+    {
+        name: "Architecture",
+        courses: [
+            "B.Arch (Bachelor of Architecture)",
+            "M.Arch (Master of Architecture)",
+            "M.Plan (Master of Planning)",
+        ],
+    },
+    {
+        name: "Vocational & Skill-Based",
+        courses: [
+            "ITI Courses",
+            "Polytechnic Diploma",
+            "B.Voc (Bachelor of Vocation)",
+            "Skill Development Programs",
+        ],
+    },
 ]
 
 const states = [
@@ -80,7 +163,20 @@ interface EnquiryFormProps {
 
 export function EnquiryForm({ trigger }: EnquiryFormProps) {
     const [selectedTime, setSelectedTime] = useState("11AM - 12PM")
+    const [selectedCategory, setSelectedCategory] = useState("")
+    const [selectedCourse, setSelectedCourse] = useState("")
     const [open, setOpen] = useState(false)
+
+    // Get courses based on selected category
+    const availableCourses = selectedCategory
+        ? categoriesWithCourses.find(cat => cat.name === selectedCategory)?.courses || []
+        : []
+
+    // Reset course when category changes
+    const handleCategoryChange = (value: string) => {
+        setSelectedCategory(value)
+        setSelectedCourse("") // Reset course when category changes
+    }
 
     const handleSubmit = (e: React.FormEvent) => {
         e.preventDefault()
@@ -154,7 +250,7 @@ export function EnquiryForm({ trigger }: EnquiryFormProps) {
                                     </div>
                                 </div>
 
-                                {/* Contact & Course Row */}
+                                {/* Contact & Qualification Row */}
                                 <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
                                     <div>
                                         <label className="block text-sm font-medium text-[#252641] mb-1.5">
@@ -167,15 +263,57 @@ export function EnquiryForm({ trigger }: EnquiryFormProps) {
                                     </div>
                                     <div>
                                         <label className="block text-sm font-medium text-[#252641] mb-1.5">
-                                            Select Course
+                                            Highest Qualification
                                         </label>
                                         <Select>
                                             <SelectTrigger className="!h-11 w-full shadow-none rounded-lg border-[rgba(0,0,0,0.25)] bg-white">
-                                                <SelectValue placeholder="Management" />
+                                                <SelectValue placeholder="Select Qualification" />
                                             </SelectTrigger>
                                             <SelectContent>
-                                                {courses.map((course) => (
-                                                    <SelectItem key={course} value={course.toLowerCase()}>
+                                                {qualifications.map((qualification) => (
+                                                    <SelectItem key={qualification} value={qualification.toLowerCase()}>
+                                                        {qualification}
+                                                    </SelectItem>
+                                                ))}
+                                            </SelectContent>
+                                        </Select>
+                                    </div>
+                                </div>
+
+                                {/* Category & Course Row */}
+                                <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+                                    <div>
+                                        <label className="block text-sm font-medium text-[#252641] mb-1.5">
+                                            Select a Category of Interest
+                                        </label>
+                                        <Select value={selectedCategory} onValueChange={handleCategoryChange}>
+                                            <SelectTrigger className="!h-11 w-full shadow-none rounded-lg border-[rgba(0,0,0,0.25)] bg-white">
+                                                <SelectValue placeholder="Select Category" />
+                                            </SelectTrigger>
+                                            <SelectContent>
+                                                {categoriesWithCourses.map((category) => (
+                                                    <SelectItem key={category.name} value={category.name}>
+                                                        {category.name}
+                                                    </SelectItem>
+                                                ))}
+                                            </SelectContent>
+                                        </Select>
+                                    </div>
+                                    <div>
+                                        <label className="block text-sm font-medium text-[#252641] mb-1.5">
+                                            Select a Course of Interest
+                                        </label>
+                                        <Select
+                                            value={selectedCourse}
+                                            onValueChange={setSelectedCourse}
+                                            disabled={!selectedCategory}
+                                        >
+                                            <SelectTrigger className="!h-11 w-full shadow-none rounded-lg border-[rgba(0,0,0,0.25)] bg-white disabled:opacity-50 disabled:cursor-not-allowed">
+                                                <SelectValue placeholder={selectedCategory ? "Select Course" : "First select a category"} />
+                                            </SelectTrigger>
+                                            <SelectContent>
+                                                {availableCourses.map((course) => (
+                                                    <SelectItem key={course} value={course}>
                                                         {course}
                                                     </SelectItem>
                                                 ))}
@@ -242,3 +380,4 @@ export function EnquiryForm({ trigger }: EnquiryFormProps) {
         </Dialog>
     )
 }
+
