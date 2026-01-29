@@ -112,37 +112,70 @@ const categoriesWithCourses = [
     },
 ]
 
-const states = [
-    "Andhra Pradesh",
-    "Arunachal Pradesh",
-    "Assam",
-    "Bihar",
-    "Chhattisgarh",
-    "Delhi",
-    "Goa",
-    "Gujarat",
-    "Haryana",
-    "Himachal Pradesh",
-    "Jharkhand",
-    "Karnataka",
-    "Kerala",
-    "Madhya Pradesh",
-    "Maharashtra",
-    "Manipur",
-    "Meghalaya",
-    "Mizoram",
-    "Nagaland",
-    "Odisha",
-    "Punjab",
-    "Rajasthan",
-    "Sikkim",
-    "Tamil Nadu",
-    "Telangana",
-    "Tripura",
-    "Uttar Pradesh",
-    "Uttarakhand",
-    "West Bengal",
-]
+const countriesData = {
+    India: {
+        isd: "+91",
+        states: [
+            "Andhra Pradesh",
+            "Arunachal Pradesh",
+            "Assam",
+            "Bihar",
+            "Chhattisgarh",
+            "Delhi",
+            "Goa",
+            "Gujarat",
+            "Haryana",
+            "Himachal Pradesh",
+            "Jharkhand",
+            "Karnataka",
+            "Kerala",
+            "Madhya Pradesh",
+            "Maharashtra",
+            "Manipur",
+            "Meghalaya",
+            "Mizoram",
+            "Nagaland",
+            "Odisha",
+            "Punjab",
+            "Rajasthan",
+            "Sikkim",
+            "Tamil Nadu",
+            "Telangana",
+            "Tripura",
+            "Uttar Pradesh",
+            "Uttarakhand",
+            "West Bengal",
+        ],
+    },
+    Nepal: {
+        isd: "+977",
+        states: [
+            "Koshi Province",
+            "Madhesh Province",
+            "Bagmati Province",
+            "Gandaki Province",
+            "Lumbini Province",
+            "Karnali Province",
+            "Sudurpashchim Province",
+        ],
+    },
+    "Sri Lanka": {
+        isd: "+94",
+        states: [
+            "Central Province",
+            "Eastern Province",
+            "Northern Province",
+            "North Central Province",
+            "North Western Province",
+            "Sabaragamuwa Province",
+            "Southern Province",
+            "Uva Province",
+            "Western Province",
+        ],
+    },
+}
+
+const countries = Object.keys(countriesData) as (keyof typeof countriesData)[]
 
 const timeSlots = [
     "10AM - 11AM",
@@ -165,6 +198,8 @@ export function EnquiryForm({ trigger }: EnquiryFormProps) {
     const [selectedTime, setSelectedTime] = useState("11AM - 12PM")
     const [selectedCategory, setSelectedCategory] = useState("")
     const [selectedCourse, setSelectedCourse] = useState("")
+    const [selectedCountry, setSelectedCountry] = useState<keyof typeof countriesData>("India")
+    const [selectedState, setSelectedState] = useState("")
     const [open, setOpen] = useState(false)
 
     // Get courses based on selected category
@@ -172,10 +207,20 @@ export function EnquiryForm({ trigger }: EnquiryFormProps) {
         ? categoriesWithCourses.find(cat => cat.name === selectedCategory)?.courses || []
         : []
 
+    // Get states and ISD code based on selected country
+    const availableStates = countriesData[selectedCountry]?.states || []
+    const isdCode = countriesData[selectedCountry]?.isd || "+91"
+
     // Reset course when category changes
     const handleCategoryChange = (value: string) => {
         setSelectedCategory(value)
         setSelectedCourse("") // Reset course when category changes
+    }
+
+    // Reset state when country changes
+    const handleCountryChange = (value: string) => {
+        setSelectedCountry(value as keyof typeof countriesData)
+        setSelectedState("") // Reset state when country changes
     }
 
     const handleSubmit = (e: React.FormEvent) => {
@@ -250,17 +295,43 @@ export function EnquiryForm({ trigger }: EnquiryFormProps) {
                                     </div>
                                 </div>
 
-                                {/* Contact & Qualification Row */}
+                                {/* Country & Contact Row */}
                                 <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+                                    <div>
+                                        <label className="block text-sm font-medium text-[#252641] mb-1.5">
+                                            Select Country
+                                        </label>
+                                        <Select value={selectedCountry} onValueChange={handleCountryChange}>
+                                            <SelectTrigger className="!h-11 w-full shadow-none rounded-lg border-[rgba(0,0,0,0.25)] bg-white">
+                                                <SelectValue placeholder="Select Country" />
+                                            </SelectTrigger>
+                                            <SelectContent>
+                                                {countries.map((country) => (
+                                                    <SelectItem key={country} value={country}>
+                                                        {country}
+                                                    </SelectItem>
+                                                ))}
+                                            </SelectContent>
+                                        </Select>
+                                    </div>
                                     <div>
                                         <label className="block text-sm font-medium text-[#252641] mb-1.5">
                                             Contact Number
                                         </label>
-                                        <Input
-                                            placeholder="+91 2356415"
-                                            className="h-11 rounded-lg border-[rgba(0,0,0,0.25)] bg-white"
-                                        />
+                                        <div className="flex">
+                                            <div className="flex items-center justify-center px-3 h-11 bg-gray-100 border border-r-0 border-[rgba(0,0,0,0.25)] rounded-l-lg text-sm font-medium text-[#252641] min-w-[60px]">
+                                                {isdCode}
+                                            </div>
+                                            <Input
+                                                placeholder="9876543210"
+                                                className="h-11 rounded-l-none rounded-r-lg border-[rgba(0,0,0,0.25)] bg-white flex-1"
+                                            />
+                                        </div>
                                     </div>
+                                </div>
+
+                                {/* Qualification & State Row */}
+                                <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
                                     <div>
                                         <label className="block text-sm font-medium text-[#252641] mb-1.5">
                                             Highest Qualification
@@ -273,6 +344,23 @@ export function EnquiryForm({ trigger }: EnquiryFormProps) {
                                                 {qualifications.map((qualification) => (
                                                     <SelectItem key={qualification} value={qualification.toLowerCase()}>
                                                         {qualification}
+                                                    </SelectItem>
+                                                ))}
+                                            </SelectContent>
+                                        </Select>
+                                    </div>
+                                    <div>
+                                        <label className="block text-sm font-medium text-[#252641] mb-1.5">
+                                            Select State/Province
+                                        </label>
+                                        <Select value={selectedState} onValueChange={setSelectedState}>
+                                            <SelectTrigger className="!h-11 w-full shadow-none rounded-lg border-[rgba(0,0,0,0.25)] bg-white">
+                                                <SelectValue placeholder="Select State" />
+                                            </SelectTrigger>
+                                            <SelectContent>
+                                                {availableStates.map((state) => (
+                                                    <SelectItem key={state} value={state.toLowerCase()}>
+                                                        {state}
                                                     </SelectItem>
                                                 ))}
                                             </SelectContent>
@@ -320,25 +408,6 @@ export function EnquiryForm({ trigger }: EnquiryFormProps) {
                                             </SelectContent>
                                         </Select>
                                     </div>
-                                </div>
-
-                                {/* State Row */}
-                                <div className="md:w-1/2 md:pr-2.5">
-                                    <label className="block text-sm font-medium text-[#252641] mb-1.5">
-                                        Select State
-                                    </label>
-                                    <Select>
-                                        <SelectTrigger className="!h-11 w-full shadow-none rounded-lg border-[rgba(0,0,0,0.25)] bg-white">
-                                            <SelectValue placeholder="Odisha" />
-                                        </SelectTrigger>
-                                        <SelectContent>
-                                            {states.map((state) => (
-                                                <SelectItem key={state} value={state.toLowerCase()}>
-                                                    {state}
-                                                </SelectItem>
-                                            ))}
-                                        </SelectContent>
-                                    </Select>
                                 </div>
 
                                 {/* Time Slots */}
