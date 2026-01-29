@@ -2,6 +2,8 @@
 
 import { ChevronLeft, ChevronRight, Landmark } from "lucide-react"
 import { useRef } from "react"
+import Image from "next/image"
+import { Button } from "@/components/ui/button"
 
 const destinations = [
   { name: "Odisha", image: "/destinations/odisha.png" },
@@ -33,76 +35,78 @@ export function StudyPlace() {
   }
 
   return (
-    <section className="py-16 bg-background">
+    <section
+      className="py-16"
+      style={{
+      background: "linear-gradient(to right, var(--deep-blue), white, var(--deep-blue))"
+      }}
+    >
       <div className="container max-w-screen-xl mx-auto px-4 text-center">
-        <h2 className="font-heading text-foreground">
-          Choose Your Favourite Destination!
-        </h2>
-        <p className="text-muted-foreground text-lg mb-12">
-          Trending Colleges & Universities
-        </p>
+      <h2 className="font-heading text-foreground">
+        Choose Your Favourite Destination!
+      </h2>
+      <p className="text-muted-foreground text-lg mb-12">
+        Trending Colleges & Universities
+      </p>
 
-        {/* SLIDER */}
-        <div className="relative">
+      {/* SLIDER */}
+      <div className="relative">
+        <div
+        ref={sliderRef}
+        className="flex gap-6 overflow-x-auto scroll-smooth no-scrollbar snap-x snap-mandatory"
+        >
+        {destinations.map((item, index) => (
           <div
-            ref={sliderRef}
-            className="
-              flex gap-6 overflow-x-auto scroll-smooth no-scrollbar
-              snap-x snap-mandatory
-            "
+          key={index}
+          data-slide
+          className="snap-start flex-shrink-0 w-full sm:w-1/2 lg:w-1/4 h-[200px] rounded-xl overflow-hidden relative group cursor-pointer"
           >
-            {destinations.map((item, index) => (
-              <div
-                key={index}
-                data-slide
-                className="
-                  snap-start flex-shrink-0
-                  w-full              /* MOBILE: 1 image */
-                  sm:w-1/2
-                  lg:w-1/4             /* DESKTOP: 4 images */
-                  h-[200px]
-                  rounded-xl overflow-hidden relative group cursor-pointer
-                "
-              >
-                <img
-                  src={item.image}
-                  alt={item.name}
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-                />
+          {/* Optimized Image using Next.js Image */}
+          <Image
+            src={item.image}
+            alt={item.name}
+            fill
+            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+            className="object-cover group-hover:scale-110 transition-transform duration-500"
+          />
 
-                {/* Overlay - using dark-blue with opacity */}
-                <div className="absolute inset-0 bg-[var(--dark-blue)]/60" />
+          {/* Overlay - using CSS variable */}
+          <div className="absolute inset-0 bg-overlay-dark/60" />
 
-                {/* Content */}
-                <div className="absolute bottom-4 left-4 flex flex-col items-start gap-3 text-white z-10">
-                  <div className="w-10 h-10 rounded-full bg-primary flex items-center justify-center border-[3px] border-white/15">
-                    <Landmark className="w-5 h-5" />
-                  </div>
-                  <span className="text-lg font-medium">{item.name}</span>
-                </div>
-              </div>
-            ))}
+          {/* Content */}
+          <div className="absolute bottom-4 left-4 flex flex-col items-start gap-3 text-primary-foreground z-10">
+            <div className="w-10 h-10 rounded-full bg-primary flex items-center justify-center border-[3px] border-white/15">
+            <Landmark className="w-5 h-5" />
+            </div>
+            <span className="text-lg font-medium">{item.name}</span>
           </div>
-
-          {/* ARROWS */}
-          <div className="flex justify-center gap-2 mt-10">
-            <button
-              role="button"
-              onClick={() => scroll("left")}
-              className="cursor-pointer w-12 h-12 rounded-full bg-primary/40 text-white flex items-center justify-center hover:bg-primary transition"
-            >
-              <ChevronLeft />
-            </button>
-
-            <button
-              role="button"
-              onClick={() => scroll("right")}
-              className="cursor-pointer w-12 h-12 rounded-full bg-primary text-white flex items-center justify-center hover:scale-105 transition"
-            >
-              <ChevronRight />
-            </button>
           </div>
+        ))}
         </div>
+
+        {/* ARROWS - Using Button component */}
+        <div className="flex justify-center gap-2 mt-10">
+        <Button
+          variant="ghost"
+          size="icon"
+          onClick={() => scroll("left")}
+          className="w-12 h-12 rounded-full bg-primary/40 text-primary-foreground hover:bg-primary hover:text-primary-foreground"
+          aria-label="Previous destination"
+        >
+          <ChevronLeft className="h-5 w-5" />
+        </Button>
+
+        <Button
+          variant="default"
+          size="icon"
+          onClick={() => scroll("right")}
+          className="w-12 h-12 rounded-full"
+          aria-label="Next destination"
+        >
+          <ChevronRight className="h-5 w-5" />
+        </Button>
+        </div>
+      </div>
       </div>
     </section>
   )
