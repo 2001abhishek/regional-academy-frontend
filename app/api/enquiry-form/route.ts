@@ -48,23 +48,23 @@ export async function POST(req: Request) {
               <td style="padding: 10px; border: 1px solid #ddd;">${phone}</td>
             </tr>
             <tr>
-              <td style="padding: 10px; border: 1px solid #ddd; font-weight: bold;">Country</td>
+              <td style="padding: 10px; border: 1px solid #ddd; font-weight: bold;">Country From</td>
               <td style="padding: 10px; border: 1px solid #ddd;">${country || 'N/A'}</td>
             </tr>
             <tr style="background-color: #f8f9fa;">
-              <td style="padding: 10px; border: 1px solid #ddd; font-weight: bold;">State/Province</td>
+              <td style="padding: 10px; border: 1px solid #ddd; font-weight: bold;">State/Province From</td>
               <td style="padding: 10px; border: 1px solid #ddd;">${state || 'N/A'}</td>
             </tr>
             <tr>
-              <td style="padding: 10px; border: 1px solid #ddd; font-weight: bold;">Qualification</td>
+              <td style="padding: 10px; border: 1px solid #ddd; font-weight: bold;">Highest Qualification</td>
               <td style="padding: 10px; border: 1px solid #ddd;">${qualification || 'N/A'}</td>
             </tr>
             <tr style="background-color: #f8f9fa;">
-              <td style="padding: 10px; border: 1px solid #ddd; font-weight: bold;">Category</td>
+              <td style="padding: 10px; border: 1px solid #ddd; font-weight: bold;">Category of Interest</td>
               <td style="padding: 10px; border: 1px solid #ddd;">${category || 'N/A'}</td>
             </tr>
             <tr>
-              <td style="padding: 10px; border: 1px solid #ddd; font-weight: bold;">Course</td>
+              <td style="padding: 10px; border: 1px solid #ddd; font-weight: bold;">Course of Interest</td>
               <td style="padding: 10px; border: 1px solid #ddd;">${course || 'N/A'}</td>
             </tr>
             <tr style="background-color: #f8f9fa;">
