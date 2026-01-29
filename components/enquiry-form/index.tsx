@@ -246,8 +246,17 @@ export function EnquiryForm({ trigger }: EnquiryFormProps) {
 
                 <div className="flex flex-col lg:flex-row h-full">
                     {/* Left Side - Image Section */}
-                    <div className="hidden lg:flex flex-col justify-end w-[35%] bg-[#eef1ff] relative overflow-hidden">
+                    <div className="hidden lg:flex flex-col justify-between w-[35%] bg-[#eef1ff] relative overflow-hidden">
                         <div className="absolute top-0 left-0 w-full h-full opacity-10 bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-blue-400 to-transparent"></div>
+                        {/* Logo at top */}
+                        <div className="pt-12 flex justify-center relative z-10">
+                            <img
+                                src="/REGIONAL-ACADEMY-LOGO.svg"
+                                alt="Regional Academy"
+                                className="h-20"
+                            />
+                        </div>
+                        {/* Student image at bottom */}
                         <img
                             src="/subscribe-image-2.svg"
                             alt="Student"
@@ -258,10 +267,11 @@ export function EnquiryForm({ trigger }: EnquiryFormProps) {
                     {/* Right Side - Form Section */}
                     <div className="flex-1 bg-white overflow-y-auto max-h-[90vh]">
                         <div className="flex flex-col items-center mb-2 pt-6 px-8">
+                            {/* Logo for mobile only (since left side is hidden on mobile) */}
                             <img
                                 src="/REGIONAL-ACADEMY-LOGO.svg"
                                 alt="Regional Academy"
-                                className="h-12 mb-3"
+                                className="h-12 mb-3 lg:hidden"
                             />
                             <h2 className="text-xl font-semibold text-[#252641]">
                                 Let&apos;s Help You CHOOSE the{" "}
