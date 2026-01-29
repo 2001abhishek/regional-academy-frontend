@@ -1,6 +1,5 @@
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
-
 export function AdmissionGuide() {
   const steps = [
     {
@@ -41,12 +40,10 @@ export function AdmissionGuide() {
       href: "/counselling",
     },
   ]
-
   return (
     <section className="relative pt-24 pb-36 bg-gradient-to-b from-[#eef2ff] via-white to-white overflow-hidden">
       {/* soft background glow */}
       <div className="absolute -top-40 left-1/2 -translate-x-1/2 w-[1200px] h-[450px] bg-primary/10 blur-[180px]" />
-
       <div className="relative max-w-[1400px] mx-auto px-6">
         {/* Header */}
         <div className="text-center mb-20">
@@ -57,7 +54,6 @@ export function AdmissionGuide() {
             Your step-by-step journey to securing admission in top colleges
           </p>
         </div>
-
         {/* Steps */}
         <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-16">
           {steps.map((step, index) => (
@@ -93,18 +89,15 @@ export function AdmissionGuide() {
                   {step.number}
                 </div>
               </div>
-
               {/* Content */}
               <div>
                 <h3 className="text-[22px] font-semibold mb-5 leading-snug">
                   {step.title}
                 </h3>
-
                 <p className="text-muted-foreground text-[16px] leading-relaxed max-w-[95%]">
                   {step.description}
                 </p>
               </div>
-
               {/* CTA */}
               <Link href={step.href} className="mt-10">
                 <Button
