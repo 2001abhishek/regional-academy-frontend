@@ -2,11 +2,12 @@
 
 import { useState } from "react"
 import Link from "next/link"
-import { User, Menu, X, ChevronDown } from "lucide-react"
+import { Menu, X, ChevronDown } from "lucide-react"
 import { ExamsMegaMenu } from "./header-items/exams/exams-mega-menu"
-import { CareersMenu } from "./header-items/careers/careers-menu"
 import { CoursesMenu } from "./header-items/courses/courses-menu"
 import { MobileMenu } from "./header-items/exams/mobile-menu"
+import { EnquiryForm } from "../enquiry-form"
+import { Button } from "../ui/button"
 
 // Navigation items - can be moved to a constants file later
 const navItems = [
@@ -14,7 +15,6 @@ const navItems = [
   { label: "Exams", href: "/exams", hasMegaMenu: true },
   { label: "Courses", href: "/courses", hasMegaMenu: true },
   { label: "Categories", href: "/categories" },
-  { label: "Careers", href: "/careers", hasMegaMenu: true },
   { label: "Blog", href: "/blog" },
   { label: "About Us", href: "/about" },
 ]
@@ -27,8 +27,6 @@ export function Header() {
     switch (label) {
       case "Exams":
         return <ExamsMegaMenu />
-      case "Careers":
-        return <CareersMenu />
       case "Courses":
         return <CoursesMenu />
       default:
@@ -93,22 +91,17 @@ export function Header() {
           ))}
         </nav>
 
-        {/* Right side: Auth Buttons + Menu Icon */}
-        <div className="flex items-center gap-2 md:gap-5">
-          <Link
-            href="#"
-            className="hidden sm:flex items-center gap-1 md:gap-2 text-foreground hover-theme-primary text-sm md:text-base font-medium transition-colors"
-          >
-            <User className="h-4 w-4 md:h-5 md:w-5" />
-            <span>Sign Up</span>
-          </Link>
-
-          <Link
-            href="#"
-            className="hidden sm:block bg-theme-primary text-white font-medium text-sm md:text-base px-4 md:px-7 py-1.5 md:py-2.5 rounded-full transition-all hover:opacity-90"
-          >
-            Login
-          </Link>
+        {/* Right side: CTA + Menu Icon */}
+        <div className="flex items-center gap-2 md:gap-4">
+          <EnquiryForm
+            trigger={
+              <Button
+                className="hidden sm:flex rounded-full bg-theme-gradient-left text-white font-semibold text-sm md:text-base px-6 md:px-8 h-10 md:h-12 shadow-md hover:shadow-lg hover:scale-105 transition-all duration-300"
+              >
+                Get Free Counselling
+              </Button>
+            }
+          />
 
           {/* Mobile Menu Button */}
           <button

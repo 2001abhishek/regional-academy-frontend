@@ -2,8 +2,10 @@
 
 import { useState } from "react"
 import Link from "next/link"
-import { User, X, ChevronDown } from "lucide-react"
+import { X, ChevronDown } from "lucide-react"
 import { examCategories, popularExams } from "./exams-mega-menu"
+import { EnquiryForm } from "@/components/enquiry-form"
+import { Button } from "@/components/ui/button"
 
 interface MobileMenuProps {
     isOpen: boolean
@@ -102,15 +104,15 @@ export function MobileMenu({ isOpen, onClose, navItems }: MobileMenuProps) {
                         ))}
                     </nav>
 
-                    {/* Mobile Auth buttons */}
-                    <div className="mt-8 pt-6 border-t border-gray-200 flex flex-col gap-4 sm:hidden">
-                        <Link href="#" className="flex items-center gap-2 text-[#252641] text-base font-medium">
-                            <User className="h-5 w-5" />
-                            Sign Up
-                        </Link>
-                        <Link href="#" className="btn-primary text-center">
-                            Login
-                        </Link>
+                    {/* Mobile CTA Button */}
+                    <div className="mt-8 pt-6 border-t border-gray-200 sm:hidden">
+                        <EnquiryForm
+                            trigger={
+                                <Button className="w-full rounded-full bg-theme-gradient-left text-white font-semibold text-base py-6 shadow-md">
+                                    Get Free Counselling
+                                </Button>
+                            }
+                        />
                     </div>
                 </div>
             </div>
