@@ -1,35 +1,46 @@
 import { NextResponse } from 'next/server';
 import { Resend } from 'resend';
 
-const resend = new Resend(process.env.RESEND_API_KEY);
-const TO_EMAIL = process.env.TO_EMAIL;
-
 export async function POST(req: Request) {
-    try {
-        const body = await req.json();
-        const { name, email, phone, country, state, qualification, category, course, timeSlot } = body;
+  try {
+    // Initialize Resend inside the function (runtime only, not build time)
+    const apiKey = process.env.RESEND_API_KEY;
+    const TO_EMAIL = process.env.TO_EMAIL;
 
-        // Validate required fields
-        if (!name || !email || !phone) {
-            return NextResponse.json(
-                { error: 'Missing required fields' },
-                { status: 400 }
-            );
-        }
+    if (!apiKey) {
+      console.error('RESEND_API_KEY environment variable is not set');
+      return NextResponse.json(
+        { error: 'Server configuration error' },
+        { status: 500 }
+      );
+    }
 
-        if (!TO_EMAIL) {
-            console.error('TO_EMAIL environment variable is not set');
-            return NextResponse.json(
-                { error: 'Server configuration error' },
-                { status: 500 }
-            );
-        }
+    if (!TO_EMAIL) {
+      console.error('TO_EMAIL environment variable is not set');
+      return NextResponse.json(
+        { error: 'Server configuration error' },
+        { status: 500 }
+      );
+    }
 
-        const { data, error } = await resend.emails.send({
-            from: 'Regional Academy Enquiry <onboarding@resend.dev>',
-            to: [TO_EMAIL],
-            subject: `New Admission Enquiry from ${name}`,
-            html: `
+    const resend = new Resend(apiKey);
+
+    const body = await req.json();
+    const { name, email, phone, country, state, qualification, category, course, timeSlot } = body;
+
+    // Validate required fields
+    if (!name || !email || !phone) {
+      return NextResponse.json(
+        { error: 'Missing required fields' },
+        { status: 400 }
+      );
+    }
+
+    const { data, error } = await resend.emails.send({
+      from: 'Regional Academy Enquiry <onboarding@resend.dev>',
+      to: [TO_EMAIL],
+      subject: `New Admission Enquiry from ${name}`,
+      html: `
         <div style="font-family: sans-serif; max-width: 600px; margin: 0 auto;">
           <h2 style="color: #5b72ee;">New Student Enquiry</h2>
           <p>You have received a new enquiry from the Regional Academy website.</p>
@@ -76,16 +87,16 @@ export async function POST(req: Request) {
           <p style="margin-top: 20px; color: #888; font-size: 12px;">This email was sent from the Regional Academy Enquiry Form.</p>
         </div>
       `,
-        });
+    });
 
-        if (error) {
-            console.error('Resend Error:', error);
-            return NextResponse.json({ error: error.message }, { status: 400 });
-        }
-
-        return NextResponse.json({ message: 'Enquiry submitted successfully', data });
-    } catch (error: any) {
-        console.error('Server Error:', error);
-        return NextResponse.json({ error: error.message || 'Internal Server Error' }, { status: 500 });
+    if (error) {
+      console.error('Resend Error:', error);
+      return NextResponse.json({ error: error.message }, { status: 400 });
     }
+
+    return NextResponse.json({ message: 'Enquiry submitted successfully', data });
+  } catch (error: any) {
+    console.error('Server Error:', error);
+    return NextResponse.json({ error: error.message || 'Internal Server Error' }, { status: 500 });
+  }
 }
