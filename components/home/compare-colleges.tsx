@@ -42,20 +42,20 @@ export default function CompareColleges() {
       {/* Background glow */}
       <div className="absolute -top-40 left-1/2 -translate-x-1/2 w-[600px] md:w-[900px] h-[300px] md:h-[420px] bg-primary/10 blur-[120px] md:blur-[160px]" />
 
-      <div className="relative max-w-7xl mx-auto px-4 md:px-6">
+      <div className="relative max-w-screen-xl mx-auto px-4 md:px-6">
         {/* Header */}
-        <div className="text-center mb-12 md:mb-16 lg:mb-20">
+        <div className="text-left mb-12 md:mb-16 lg:mb-20">
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight text-foreground font-heading">
             Compare Colleges
           </h2>
-          <p className="mt-3 md:mt-4 text-base md:text-lg lg:text-xl text-muted-foreground font-poppins">
+          <p className="mt-3 md:mt-4 text-base md:text-lg lg:text-xl text-muted-foreground font-poppins max-w-2xl">
             Select two colleges and a course to compare
           </p>
         </div>
 
         {/* Selection Card */}
         <Card
-          className="relative z-10 mx-auto max-w-6xl bg-card/90 backdrop-blur-xl rounded-[24px] md:rounded-[40px] border-0 p-6 md:p-8 lg:p-12 mb-12 md:mb-16 lg:mb-20"
+          className="relative z-10  w-full bg-card/90 backdrop-blur-xl rounded-[24px] md:rounded-[40px] border-0 p-6 md:p-8 lg:p-12 mb-12 md:mb-16 lg:mb-20"
           style={{ boxShadow: "var(--shadow-card-highlight)" }}
         >
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
