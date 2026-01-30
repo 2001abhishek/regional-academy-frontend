@@ -3,23 +3,38 @@
 import { useState } from "react"
 import Link from "next/link"
 import { User, Menu, X, ChevronDown } from "lucide-react"
-import { ExamsMegaMenu } from "../header-items/exams/exams-mega-menu"
-import { MobileMenu } from "../header-items/exams/mobile-menu"
+import { ExamsMegaMenu } from "./header-items/exams/exams-mega-menu"
+import { CareersMenu } from "./header-items/careers/careers-menu"
+import { CoursesMenu } from "./header-items/courses/courses-menu"
+import { MobileMenu } from "./header-items/exams/mobile-menu"
 
 // Navigation items - can be moved to a constants file later
 const navItems = [
   { label: "Home", href: "/home", active: true },
   { label: "Exams", href: "/exams", hasMegaMenu: true },
-  { label: "Courses", href: "/courses" },
+  { label: "Courses", href: "/courses", hasMegaMenu: true },
   { label: "Categories", href: "/categories" },
-  { label: "Careers", href: "/careers" },
+  { label: "Careers", href: "/careers", hasMegaMenu: true },
   { label: "Blog", href: "/blog" },
   { label: "About Us", href: "/about" },
 ]
 
 export function Header() {
   const [isOpen, setIsOpen] = useState(false)
-  const [isExamsOpen, setIsExamsOpen] = useState(false)
+  const [activeMenu, setActiveMenu] = useState<string | null>(null)
+
+  const getMegaMenu = (label: string) => {
+    switch (label) {
+      case "Exams":
+        return <ExamsMegaMenu />
+      case "Careers":
+        return <CareersMenu />
+      case "Courses":
+        return <CoursesMenu />
+      default:
+        return null
+    }
+  }
 
   return (
     <header className="bg-background border-b border-border sticky top-0 z-50">
@@ -40,29 +55,29 @@ export function Header() {
               {item.hasMegaMenu ? (
                 <div
                   className="relative"
-                  onMouseEnter={() => setIsExamsOpen(true)}
-                  onMouseLeave={() => setIsExamsOpen(false)}
+                  onMouseEnter={() => setActiveMenu(item.label)}
+                  onMouseLeave={() => setActiveMenu(null)}
                 >
                   <button
-                    className={`text-base font-poppins transition-colors py-4 flex items-center gap-1 text-foreground hover-theme-primary ${isExamsOpen ? "text-theme-primary" : ""
+                    className={`text-base font-poppins transition-colors py-4 flex items-center gap-1 text-foreground hover-theme-primary ${activeMenu === item.label ? "text-theme-primary" : ""
                       }`}
-                    aria-expanded={isExamsOpen}
+                    aria-expanded={activeMenu === item.label}
                     aria-haspopup="true"
                   >
                     {item.label}
                     <ChevronDown
-                      className={`h-4 w-4 transition-transform ${isExamsOpen ? "rotate-180" : ""}`}
+                      className={`h-4 w-4 transition-transform ${activeMenu === item.label ? "rotate-180" : ""}`}
                     />
                   </button>
 
                   {/* Mega Menu Dropdown */}
                   <div
-                    className={`absolute top-full left-1/2 -translate-x-1/2 pt-2 transition-all duration-200 ${isExamsOpen
-                        ? "opacity-100 visible translate-y-0"
-                        : "opacity-0 invisible -translate-y-2"
+                    className={`absolute top-full left-1/2 -translate-x-1/2 pt-2 transition-all duration-200 ${activeMenu === item.label
+                      ? "opacity-100 visible translate-y-0"
+                      : "opacity-0 invisible -translate-y-2"
                       }`}
                   >
-                    <ExamsMegaMenu />
+                    {getMegaMenu(item.label)}
                   </div>
                 </div>
               ) : (

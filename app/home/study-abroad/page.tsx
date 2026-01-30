@@ -9,8 +9,7 @@ import { Subscribe } from "@/components/home/subscribe"
 import { AdmissionGuide } from "@/components/home/admission-guide"
 import { NewsBlogs } from "@/components/home/news-blogs"
 import { CareerPlacements } from "@/components/home/career-placements"
-import { CompareColleges } from "@/components/home/compare-colleges"
-
+import CompareColleges from "@/components/home/compare-colleges"
 export default function StudyAbroad() {
     
     return (
