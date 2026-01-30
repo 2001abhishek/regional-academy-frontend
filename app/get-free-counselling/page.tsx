@@ -87,87 +87,89 @@ export default function GetFreeCounsellingPage() {
                         <EnquiryFormContent />
                     </div>
 
-                    <Select value={selectedLocId} onValueChange={setSelectedLocId}>
-                        <SelectTrigger className="w-[180px] bg-background border-border shadow-sm">
-                            <SelectValue placeholder="Select Location" />
-                        </SelectTrigger>
-                        <SelectContent>
-                            {OFFICE_LOCATIONS.map((loc) => (
-                                <SelectItem key={loc.id} value={loc.id}>
-                                    {loc.label}
-                                </SelectItem>
-                            ))}
-                        </SelectContent>
-                    </Select>
+                    <div className="space-y-4">
+                        <Select value={selectedLocId} onValueChange={setSelectedLocId}>
+                            <SelectTrigger className="w-full sm:w-[280px] bg-background border-border shadow-sm font-medium">
+                                <SelectValue placeholder="Select Location" />
+                            </SelectTrigger>
+                            <SelectContent>
+                                {OFFICE_LOCATIONS.map((loc) => (
+                                    <SelectItem key={loc.id} value={loc.id}>
+                                        {loc.label}
+                                    </SelectItem>
+                                ))}
+                            </SelectContent>
+                        </Select>
 
-                    {/* Bottom Section - Office Details */}
-                    <div className="w-full grid md:grid-cols-2 gap-8 items-start">
-                        {/* Office Location Card */}
-                        <div className="bg-white p-8 rounded-2xl shadow-card border border-border hover:shadow-card-highlight transition-shadow duration-300 h-full">
-                            <div className="flex items-center justify-between mb-6">
-                                <h3 className="text-2xl font-bold text-foreground font-heading flex items-center gap-2">
-                                    <MapPin className="text-primary h-6 w-6" />
-                                    Our Office
-                                </h3>
+                        {/* Bottom Section - Office Details */}
+                        <div className="w-full grid md:grid-cols-2 gap-8 items-start">
+                            {/* Office Location Card */}
+                            <div className="bg-white p-8 rounded-2xl shadow-card border border-border hover:shadow-card-highlight transition-shadow duration-300 h-full">
+                                <div className="flex items-center justify-between mb-6">
+                                    <h3 className="text-2xl font-bold text-foreground font-heading flex items-center gap-2">
+                                        <MapPin className="text-primary h-6 w-6" />
+                                        Our Office
+                                    </h3>
+                                </div>
+
+                                <div className="space-y-6">
+                                    <div className="flex items-start gap-4">
+                                        <div className="bg-primary/10 p-3 rounded-full shrink-0">
+                                            <MapPin className="text-primary h-5 w-5" />
+                                        </div>
+                                        <div>
+                                            <p className="font-semibold text-foreground mb-1">{currentLocation.name}</p>
+                                            <p className="text-muted-foreground leading-relaxed">
+                                                {currentLocation.address}
+                                            </p>
+                                        </div>
+                                    </div>
+
+                                    <div className="flex items-start gap-4">
+                                        <div className="bg-primary/10 p-3 rounded-full shrink-0">
+                                            <Phone className="text-primary h-5 w-5" />
+                                        </div>
+                                        <div>
+                                            <p className="font-semibold text-foreground mb-1">Phone</p>
+                                            <p className="text-muted-foreground">{currentLocation.phone}</p>
+                                            <p className="text-muted-foreground">{currentLocation.altPhone}</p>
+                                        </div>
+                                    </div>
+
+                                    <div className="flex items-start gap-4">
+                                        <div className="bg-primary/10 p-3 rounded-full shrink-0">
+                                            <Mail className="text-primary h-5 w-5" />
+                                        </div>
+                                        <div>
+                                            <p className="font-semibold text-foreground mb-1">Email</p>
+                                            <p className="text-muted-foreground">{currentLocation.email}</p>
+                                            <p className="text-muted-foreground">support@regionalacademy.com</p>
+                                        </div>
+                                    </div>
+
+                                    <div className="flex items-start gap-4">
+                                        <div className="bg-primary/10 p-3 rounded-full shrink-0">
+                                            <Clock className="text-primary h-5 w-5" />
+                                        </div>
+                                        <div>
+                                            <p className="font-semibold text-foreground mb-1">Working Hours</p>
+                                            <p className="text-muted-foreground">Mon - Sat: 9:00 AM - 6:00 PM</p>
+                                            <p className="text-muted-foreground">Sunday: Closed</p>
+                                        </div>
+                                    </div>
+                                </div>
                             </div>
 
-                            <div className="space-y-6">
-                                <div className="flex items-start gap-4">
-                                    <div className="bg-primary/10 p-3 rounded-full shrink-0">
-                                        <MapPin className="text-primary h-5 w-5" />
-                                    </div>
-                                    <div>
-                                        <p className="font-semibold text-foreground mb-1">{currentLocation.name}</p>
-                                        <p className="text-muted-foreground leading-relaxed">
-                                            {currentLocation.address}
-                                        </p>
-                                    </div>
-                                </div>
-
-                                <div className="flex items-start gap-4">
-                                    <div className="bg-primary/10 p-3 rounded-full shrink-0">
-                                        <Phone className="text-primary h-5 w-5" />
-                                    </div>
-                                    <div>
-                                        <p className="font-semibold text-foreground mb-1">Phone</p>
-                                        <p className="text-muted-foreground">{currentLocation.phone}</p>
-                                        <p className="text-muted-foreground">{currentLocation.altPhone}</p>
-                                    </div>
-                                </div>
-
-                                <div className="flex items-start gap-4">
-                                    <div className="bg-primary/10 p-3 rounded-full shrink-0">
-                                        <Mail className="text-primary h-5 w-5" />
-                                    </div>
-                                    <div>
-                                        <p className="font-semibold text-foreground mb-1">Email</p>
-                                        <p className="text-muted-foreground">{currentLocation.email}</p>
-                                        <p className="text-muted-foreground">support@regionalacademy.com</p>
-                                    </div>
-                                </div>
-
-                                <div className="flex items-start gap-4">
-                                    <div className="bg-primary/10 p-3 rounded-full shrink-0">
-                                        <Clock className="text-primary h-5 w-5" />
-                                    </div>
-                                    <div>
-                                        <p className="font-semibold text-foreground mb-1">Working Hours</p>
-                                        <p className="text-muted-foreground">Mon - Sat: 9:00 AM - 6:00 PM</p>
-                                        <p className="text-muted-foreground">Sunday: Closed</p>
-                                    </div>
-                                </div>
+                            {/* Map or Image Placeholder */}
+                            <div className="rounded-2xl overflow-hidden shadow-card border border-border h-[400px] md:h-full min-h-[400px] relative bg-gray-100 flex items-center justify-center group">
+                                {/* You can replace this with an actual Google Maps iframe */}
+                                <iframe
+                                    title="Office Location"
+                                    src={currentLocation.mapSrc}
+                                    className="absolute inset-0 w-full h-full border-0 opacity-80 hover:opacity-100 transition-opacity"
+                                    loading="lazy"
+                                ></iframe>
                             </div>
-                        </div>
-
-                        {/* Map or Image Placeholder */}
-                        <div className="rounded-2xl overflow-hidden shadow-card border border-border h-[400px] md:h-full min-h-[400px] relative bg-gray-100 flex items-center justify-center group">
-                            {/* You can replace this with an actual Google Maps iframe */}
-                            <iframe
-                                title="Office Location"
-                                src={currentLocation.mapSrc}
-                                className="absolute inset-0 w-full h-full border-0 opacity-80 hover:opacity-100 transition-opacity"
-                                loading="lazy"
-                            ></iframe>
                         </div>
                     </div>
                 </div>
