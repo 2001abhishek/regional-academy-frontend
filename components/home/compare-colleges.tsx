@@ -24,7 +24,7 @@ const courseOptions = ["B.Tech", "M.Tech", "MBA", "BBA", "MCA"]
 
 // Common styles
 const labelClass = "text-base md:text-lg font-semibold text-muted-foreground font-poppins"
-const triggerClass = "h-12 md:h-14 rounded-xl md:rounded-2xl text-base md:text-lg px-4 md:px-5 w-full"
+const triggerClass = "!h-12 md:!h-14 rounded-xl md:rounded-2xl text-base md:text-lg px-4 md:px-5 w-full"
 
 export default function CompareColleges() {
   const [college1, setCollege1] = useState("")
@@ -76,7 +76,7 @@ export default function CompareColleges() {
                     <ChevronsUpDown className="ml-2 h-4 w-4 shrink-0 opacity-50" />
                   </Button>
                 </PopoverTrigger>
-                <PopoverContent className="w-full p-0" align="start">
+                <PopoverContent className="p-0" align="start" style={{ width: "var(--radix-popover-trigger-width)" }}>
                   <Command>
                     <CommandInput placeholder="Search college..." />
                     <CommandList>
@@ -119,7 +119,7 @@ export default function CompareColleges() {
                     <ChevronsUpDown className="ml-2 h-4 w-4 shrink-0 opacity-50" />
                   </Button>
                 </PopoverTrigger>
-                <PopoverContent className="w-full p-0" align="start">
+                <PopoverContent className="p-0" align="start" style={{ width: "var(--radix-popover-trigger-width)" }}>
                   <Command>
                     <CommandInput placeholder="Search college..." />
                     <CommandList>
