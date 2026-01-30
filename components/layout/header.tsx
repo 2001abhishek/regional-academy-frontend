@@ -4,7 +4,6 @@ import { useState } from "react"
 import Link from "next/link"
 import { User, Menu, X, ChevronDown } from "lucide-react"
 import { ExamsMegaMenu } from "./header-items/exams/exams-mega-menu"
-import { CareersMenu } from "./header-items/careers/careers-menu"
 import { CoursesMenu } from "./header-items/courses/courses-menu"
 import { MobileMenu } from "./header-items/exams/mobile-menu"
 
@@ -14,7 +13,6 @@ const navItems = [
   { label: "Exams", href: "/exams", hasMegaMenu: true },
   { label: "Courses", href: "/courses", hasMegaMenu: true },
   { label: "Categories", href: "/categories" },
-  { label: "Careers", href: "/careers", hasMegaMenu: true },
   { label: "Blog", href: "/blog" },
   { label: "About Us", href: "/about" },
 ]
@@ -27,8 +25,6 @@ export function Header() {
     switch (label) {
       case "Exams":
         return <ExamsMegaMenu />
-      case "Careers":
-        return <CareersMenu />
       case "Courses":
         return <CoursesMenu />
       default:
