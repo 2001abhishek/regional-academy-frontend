@@ -6,22 +6,14 @@ import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import { Card } from "@/components/ui/card"
-import {
-  Select,
-  SelectContent,
-  SelectItem,
-  SelectTrigger,
-  SelectValue,
-} from "@/components/ui/select"
+import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
 
-// Course options data
-const courseOptions = [
-  { value: "btech", label: "B.Tech" },
-  { value: "mtech", label: "M.Tech" },
-  { value: "mba", label: "MBA" },
-  { value: "bba", label: "BBA" },
-  { value: "mca", label: "MCA" },
-]
+// Data
+const courseOptions = ["B.Tech", "M.Tech", "MBA", "BBA", "MCA"]
+
+// Common styles
+const labelClass = "text-base md:text-lg font-semibold text-muted-foreground font-poppins"
+const inputClass = "h-12 md:h-16 rounded-xl md:rounded-2xl text-base md:text-lg px-4 md:px-5"
 
 export default function CompareColleges() {
   const [college1, setCollege1] = useState("")
@@ -54,77 +46,42 @@ export default function CompareColleges() {
           style={{ boxShadow: "var(--shadow-card-highlight)" }}
         >
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
-            {/* College 1 Input */}
-            <div className="space-y-2 md:space-y-3">
-              <Label className="text-base md:text-lg font-semibold text-muted-foreground font-poppins">
-                College 1
-              </Label>
-              <Input
-                value={college1}
-                onChange={(e) => setCollege1(e.target.value)}
-                placeholder="Enter college name"
-                className="h-12 md:h-16 rounded-xl md:rounded-2xl text-base md:text-lg px-4 md:px-5"
-              />
-            </div>
-
-            {/* College 2 Input */}
-            <div className="space-y-2 md:space-y-3">
-              <Label className="text-base md:text-lg font-semibold text-muted-foreground font-poppins">
-                College 2
-              </Label>
-              <Input
-                value={college2}
-                onChange={(e) => setCollege2(e.target.value)}
-                placeholder="Enter college name"
-                className="h-12 md:h-16 rounded-xl md:rounded-2xl text-base md:text-lg px-4 md:px-5"
-              />
-            </div>
+            <CollegeInput label="College 1" value={college1} onChange={setCollege1} />
+            <CollegeInput label="College 2" value={college2} onChange={setCollege2} />
 
             {/* Course Select */}
             <div className="space-y-2 md:space-y-3">
-              <Label className="text-base md:text-lg font-semibold text-muted-foreground font-poppins">
-                Select Course
-              </Label>
+              <Label className={labelClass}>Select Course</Label>
               <Select value={course} onValueChange={setCourse}>
-                <SelectTrigger className="h-12 md:h-16 w-full rounded-xl md:rounded-2xl text-base md:text-lg px-4 md:px-5">
+                <SelectTrigger className={`w-full ${inputClass}`}>
                   <SelectValue placeholder="Choose course" />
                 </SelectTrigger>
                 <SelectContent>
-                  {courseOptions.map((option) => (
-                    <SelectItem key={option.value} value={option.value}>
-                      {option.label}
-                    </SelectItem>
+                  {courseOptions.map((opt) => (
+                    <SelectItem key={opt} value={opt.toLowerCase()}>{opt}</SelectItem>
                   ))}
                 </SelectContent>
               </Select>
             </div>
           </div>
 
-          {/* Step Indicator */}
-          <div className="mt-6 text-center text-xs md:text-sm text-muted-foreground font-poppins">
+          <p className="mt-6 text-center text-xs md:text-sm text-muted-foreground font-poppins">
             Step 1: Select colleges → Step 2: Choose course → Step 3: Compare
-          </div>
+          </p>
         </Card>
 
         {/* College Cards Preview */}
         {(college1 || college2) && (
-          <div
-            className={`relative grid gap-8 md:gap-12 lg:gap-20 items-center mb-12 md:mb-16 lg:mb-20 ${college1 && college2
-                ? "md:grid-cols-[1fr_auto_1fr]"
-                : "grid-cols-1 place-items-center"
-              }`}
-          >
+          <div className={`relative grid gap-8 md:gap-12 lg:gap-20 items-center mb-12 md:mb-16 lg:mb-20 ${college1 && college2 ? "md:grid-cols-[1fr_auto_1fr]" : "grid-cols-1 place-items-center"
+            }`}>
             {college1 && <CollegeCard label="College 1" name={college1} />}
-
-            {/* VS Badge - Desktop only */}
             {college1 && college2 && (
               <div className="hidden md:flex items-center justify-center">
-                <div className="w-12 h-12 lg:w-14 lg:h-14 rounded-full bg-card shadow-xl flex items-center justify-center text-lg lg:text-xl font-bold text-primary font-heading">
+                <div className="size-12 lg:size-14 rounded-full bg-card shadow-xl flex items-center justify-center text-lg lg:text-xl font-bold text-primary font-heading">
                   VS
                 </div>
               </div>
             )}
-
             {college2 && <CollegeCard label="College 2" name={college2} />}
           </div>
         )}
@@ -134,21 +91,29 @@ export default function CompareColleges() {
           <Button
             disabled={!ready}
             size="lg"
-            className={`
-              h-12 md:h-14 lg:h-16 px-8 md:px-12 lg:px-20 
-              rounded-full text-base md:text-lg lg:text-xl font-semibold 
-              transition-all duration-300
-              ${ready
-                ? "bg-gradient-to-r from-primary to-secondary shadow-2xl hover:scale-[1.04]"
-                : "opacity-40 cursor-not-allowed"
-              }
-            `}
+            className={`h-12 md:h-14 lg:h-16 px-8 md:px-12 lg:px-20 rounded-full text-base md:text-lg lg:text-xl font-semibold transition-all duration-300 ${ready ? "bg-gradient-to-r from-primary to-secondary shadow-2xl hover:scale-[1.04]" : "opacity-40 cursor-not-allowed"
+              }`}
           >
             Compare Colleges →
           </Button>
         </div>
       </div>
     </section>
+  )
+}
+
+// Reusable College Input Component
+function CollegeInput({ label, value, onChange }: { label: string; value: string; onChange: (v: string) => void }) {
+  return (
+    <div className="space-y-2 md:space-y-3">
+      <Label className={labelClass}>{label}</Label>
+      <Input
+        value={value}
+        onChange={(e) => onChange(e.target.value)}
+        placeholder="Enter college name"
+        className={inputClass}
+      />
+    </div>
   )
 }
 
@@ -160,17 +125,9 @@ function CollegeCard({ label, name }: { label: string; name: string }) {
       style={{ boxShadow: "var(--shadow-card-highlight)" }}
     >
       <div className="relative h-48 sm:h-64 md:h-72 lg:h-80 w-full max-w-[520px]">
-        <Image
-          src="/law-college-building-with-columns.jpg"
-          alt="College campus"
-          fill
-          priority
-          className="object-cover"
-        />
+        <Image src="/law-college-building-with-columns.jpg" alt="College campus" fill priority className="object-cover" />
         <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent" />
       </div>
-
-      {/* College Info Badge */}
       <div className="absolute bottom-4 md:bottom-8 left-4 md:left-8 bg-card/90 backdrop-blur px-4 md:px-8 py-3 md:py-4 rounded-xl md:rounded-2xl shadow-xl">
         <p className="text-xs md:text-sm text-muted-foreground font-poppins">{label}</p>
         <p className="text-base md:text-xl font-semibold text-foreground font-heading truncate max-w-[200px] md:max-w-none">
