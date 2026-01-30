@@ -3,22 +3,35 @@
 import Image from "next/image"
 import { useState } from "react"
 import { Button } from "@/components/ui/button"
-import { Input } from "@/components/ui/input"
 import { Label } from "@/components/ui/label"
 import { Card } from "@/components/ui/card"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
+import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover"
+import { Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from "@/components/ui/command"
+import { Check, ChevronsUpDown } from "lucide-react"
+import { cn } from "@/lib/utils"
 
 // Data
+const colleges = [
+  { value: "iit-delhi", label: "IIT Delhi" },
+  { value: "iit-bombay", label: "IIT Bombay" },
+  { value: "bits-pilani", label: "BITS Pilani" },
+  { value: "nit-trichy", label: "NIT Trichy" },
+  { value: "vit-vellore", label: "VIT Vellore" },
+]
+
 const courseOptions = ["B.Tech", "M.Tech", "MBA", "BBA", "MCA"]
 
 // Common styles
 const labelClass = "text-base md:text-lg font-semibold text-muted-foreground font-poppins"
-const inputClass = "h-12 md:h-16 rounded-xl md:rounded-2xl text-base md:text-lg px-4 md:px-5"
+const triggerClass = "h-12 md:h-14 rounded-xl md:rounded-2xl text-base md:text-lg px-4 md:px-5 w-full"
 
 export default function CompareColleges() {
   const [college1, setCollege1] = useState("")
   const [college2, setCollege2] = useState("")
   const [course, setCourse] = useState("")
+  const [open1, setOpen1] = useState(false)
+  const [open2, setOpen2] = useState(false)
   const ready = college1 && college2 && course
 
   return (
@@ -46,14 +59,97 @@ export default function CompareColleges() {
           style={{ boxShadow: "var(--shadow-card-highlight)" }}
         >
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
-            <CollegeInput label="College 1" value={college1} onChange={setCollege1} />
-            <CollegeInput label="College 2" value={college2} onChange={setCollege2} />
+            {/* College 1 Combobox */}
+            <div className="space-y-2 md:space-y-3">
+              <Label className={labelClass}>College 1</Label>
+              <Popover open={open1} onOpenChange={setOpen1}>
+                <PopoverTrigger asChild>
+                  <Button
+                    variant="outline"
+                    role="combobox"
+                    aria-expanded={open1}
+                    className={cn(triggerClass, "justify-between font-normal border-input")}
+                  >
+                    <span className={college1 ? "text-foreground" : "text-muted-foreground"}>
+                      {college1 ? colleges.find((c) => c.value === college1)?.label : "Select college"}
+                    </span>
+                    <ChevronsUpDown className="ml-2 h-4 w-4 shrink-0 opacity-50" />
+                  </Button>
+                </PopoverTrigger>
+                <PopoverContent className="w-full p-0" align="start">
+                  <Command>
+                    <CommandInput placeholder="Search college..." />
+                    <CommandList>
+                      <CommandEmpty>No college found.</CommandEmpty>
+                      <CommandGroup>
+                        {colleges.map((c) => (
+                          <CommandItem
+                            key={c.value}
+                            value={c.value}
+                            onSelect={(value) => {
+                              setCollege1(value === college1 ? "" : value)
+                              setOpen1(false)
+                            }}
+                          >
+                            <Check className={cn("mr-2 h-4 w-4", college1 === c.value ? "opacity-100" : "opacity-0")} />
+                            {c.label}
+                          </CommandItem>
+                        ))}
+                      </CommandGroup>
+                    </CommandList>
+                  </Command>
+                </PopoverContent>
+              </Popover>
+            </div>
+
+            {/* College 2 Combobox */}
+            <div className="space-y-2 md:space-y-3">
+              <Label className={labelClass}>College 2</Label>
+              <Popover open={open2} onOpenChange={setOpen2}>
+                <PopoverTrigger asChild>
+                  <Button
+                    variant="outline"
+                    role="combobox"
+                    aria-expanded={open2}
+                    className={cn(triggerClass, "justify-between font-normal border-input")}
+                  >
+                    <span className={college2 ? "text-foreground" : "text-muted-foreground"}>
+                      {college2 ? colleges.find((c) => c.value === college2)?.label : "Select college"}
+                    </span>
+                    <ChevronsUpDown className="ml-2 h-4 w-4 shrink-0 opacity-50" />
+                  </Button>
+                </PopoverTrigger>
+                <PopoverContent className="w-full p-0" align="start">
+                  <Command>
+                    <CommandInput placeholder="Search college..." />
+                    <CommandList>
+                      <CommandEmpty>No college found.</CommandEmpty>
+                      <CommandGroup>
+                        {colleges.map((c) => (
+                          <CommandItem
+                            key={c.value}
+                            value={c.value}
+                            onSelect={(value) => {
+                              setCollege2(value === college2 ? "" : value)
+                              setOpen2(false)
+                            }}
+                          >
+                            <Check className={cn("mr-2 h-4 w-4", college2 === c.value ? "opacity-100" : "opacity-0")} />
+                            {c.label}
+                          </CommandItem>
+                        ))}
+                      </CommandGroup>
+                    </CommandList>
+                  </Command>
+                </PopoverContent>
+              </Popover>
+            </div>
 
             {/* Course Select */}
             <div className="space-y-2 md:space-y-3">
               <Label className={labelClass}>Select Course</Label>
               <Select value={course} onValueChange={setCourse}>
-                <SelectTrigger className={`w-full ${inputClass}`}>
+                <SelectTrigger className={triggerClass}>
                   <SelectValue placeholder="Choose course" />
                 </SelectTrigger>
                 <SelectContent>
@@ -74,7 +170,7 @@ export default function CompareColleges() {
         {(college1 || college2) && (
           <div className={`relative grid gap-8 md:gap-12 lg:gap-20 items-center mb-12 md:mb-16 lg:mb-20 ${college1 && college2 ? "md:grid-cols-[1fr_auto_1fr]" : "grid-cols-1 place-items-center"
             }`}>
-            {college1 && <CollegeCard label="College 1" name={college1} />}
+            {college1 && <CollegeCard label="College 1" name={colleges.find((c) => c.value === college1)?.label || ""} />}
             {college1 && college2 && (
               <div className="hidden md:flex items-center justify-center">
                 <div className="size-12 lg:size-14 rounded-full bg-card shadow-xl flex items-center justify-center text-lg lg:text-xl font-bold text-primary font-heading">
@@ -82,7 +178,7 @@ export default function CompareColleges() {
                 </div>
               </div>
             )}
-            {college2 && <CollegeCard label="College 2" name={college2} />}
+            {college2 && <CollegeCard label="College 2" name={colleges.find((c) => c.value === college2)?.label || ""} />}
           </div>
         )}
 
@@ -99,21 +195,6 @@ export default function CompareColleges() {
         </div>
       </div>
     </section>
-  )
-}
-
-// Reusable College Input Component
-function CollegeInput({ label, value, onChange }: { label: string; value: string; onChange: (v: string) => void }) {
-  return (
-    <div className="space-y-2 md:space-y-3">
-      <Label className={labelClass}>{label}</Label>
-      <Input
-        value={value}
-        onChange={(e) => onChange(e.target.value)}
-        placeholder="Enter college name"
-        className={inputClass}
-      />
-    </div>
   )
 }
 
