@@ -43,7 +43,7 @@ export function MegaMenu({
             )}
 
             {/* Right Content */}
-            <div className="flex-1 p-6 bg-white">
+            <div className="flex-1 p-6 bg-popover text-popover-foreground">
                 {contentTitle && (
                     <h3 className="mega-menu-section-title mb-4 text-foreground text-base">
                         {contentTitle}
@@ -54,7 +54,7 @@ export function MegaMenu({
 
                 {/* View All Link */}
                 {viewAllHref && viewAllLabel && (
-                    <div className="mt-6 pt-4 border-t border-gray-100">
+                    <div className="mt-6 pt-4 border-t border-border">
                         <Link
                             href={viewAllHref}
                             className="text-sm font-medium text-primary hover:text-primary/80 transition-colors"
