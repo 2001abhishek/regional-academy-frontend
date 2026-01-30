@@ -60,6 +60,11 @@
   --purple-gradient: #6b5ce7;
   --cyan-gradient: #25c3d4;
 
+  /* Shadow variables */
+  --shadow-card: 0 30px 90px -35px rgba(0, 0, 0, 0.22);
+  --shadow-card-highlight: 0 60px 160px -40px rgba(91, 114, 238, 0.55);
+  --shadow-card-hover: 0 40px 100px -30px rgba(0, 0, 0, 0.28);
+
   /* Study Abroad Theme Colors */
   --study-abroad-primary: #1440b8;
   --study-abroad-secondary: #06b6d4;
