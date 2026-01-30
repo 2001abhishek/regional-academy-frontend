@@ -6,7 +6,6 @@ import { Menu, X, ChevronDown } from "lucide-react"
 import { ExamsMegaMenu } from "./header-items/exams/exams-mega-menu"
 import { CoursesMenu } from "./header-items/courses/courses-menu"
 import { MobileMenu } from "./header-items/exams/mobile-menu"
-import { EnquiryForm } from "../enquiry-form"
 import { Button } from "../ui/button"
 
 // Navigation items - can be moved to a constants file later
@@ -93,15 +92,13 @@ export function Header() {
 
         {/* Right side: CTA + Menu Icon */}
         <div className="flex items-center gap-2 md:gap-4">
-          <EnquiryForm
-            trigger={
-              <Button
-                className="hidden sm:flex rounded-full bg-theme-gradient-left text-white font-semibold text-sm md:text-base px-6 md:px-8 h-10 md:h-12 shadow-md hover:shadow-lg hover:scale-105 transition-all duration-300"
-              >
-                Get Free Counselling
-              </Button>
-            }
-          />
+          <Link href="/get-free-counselling">
+            <Button
+              className="hidden sm:flex rounded-full bg-theme-gradient-left text-white font-semibold text-sm md:text-base px-6 md:px-8 h-10 md:h-12 shadow-md hover:shadow-lg hover:scale-105 transition-all duration-300"
+            >
+              Get Free Counselling
+            </Button>
+          </Link>
 
           {/* Mobile Menu Button */}
           <button

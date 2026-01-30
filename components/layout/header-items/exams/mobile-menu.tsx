@@ -4,7 +4,6 @@ import { useState } from "react"
 import Link from "next/link"
 import { X, ChevronDown } from "lucide-react"
 import { examCategories, popularExams } from "./exams-mega-menu"
-import { EnquiryForm } from "@/components/enquiry-form"
 import { Button } from "@/components/ui/button"
 
 interface MobileMenuProps {
@@ -106,13 +105,11 @@ export function MobileMenu({ isOpen, onClose, navItems }: MobileMenuProps) {
 
                     {/* Mobile CTA Button */}
                     <div className="mt-8 pt-6 border-t border-gray-200 sm:hidden">
-                        <EnquiryForm
-                            trigger={
-                                <Button className="w-full rounded-full bg-theme-gradient-left text-white font-semibold text-base py-6 shadow-md">
-                                    Get Free Counselling
-                                </Button>
-                            }
-                        />
+                        <Link href="/get-free-counselling">
+                            <Button className="w-full rounded-full bg-theme-gradient-left text-white font-semibold text-base py-6 shadow-md">
+                                Get Free Counselling
+                            </Button>
+                        </Link>
                     </div>
                 </div>
             </div>
