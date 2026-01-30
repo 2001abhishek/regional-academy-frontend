@@ -3,8 +3,8 @@
 import { useState } from "react"
 import Link from "next/link"
 import { User, Menu, X, ChevronDown } from "lucide-react"
-import { ExamsMegaMenu } from "../header-items/exams/exams-mega-menu"
-import { MobileMenu } from "../header-items/exams/mobile-menu"
+import { ExamsMegaMenu } from "./header-items/exams/exams-mega-menu"
+import { MobileMenu } from "./header-items/exams/mobile-menu"
 
 // Navigation items - can be moved to a constants file later
 const navItems = [
