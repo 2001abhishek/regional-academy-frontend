@@ -64,28 +64,40 @@ export default function AboutRegionalAcademy() {
                         </div>
 
                         {/* Text Side */}
-                        <div className="order-1 md:order-1 space-y-6">
-                            <div className="inline-block p-3 rounded-full bg-primary/10 mb-2">
-                                <Quote className="w-6 h-6 text-primary" />
+                        <div className="order-1 md:order-1 relative w-full flex justify-center md:block">
+                            {/* Letter Paper Container */}
+                            <div
+                                className="bg-[#fffdf5] w-full p-8 md:p-10 shadow-xl border border-stone-100 relative mx-auto md:mx-0 max-w-lg md:max-w-none rotate-1 md:rotate-2 hover:rotate-0 transition-transform duration-500 origin-center z-10"
+                                style={{ fontFamily: 'var(--font-dancing), cursive' }}
+                            >
+                                {/* Pin or Tape visual (Optional, keeping simple for now) */}
+
+                                <div className="text-stone-800 text-lg md:text-xl space-y-4 leading-relaxed">
+                                    <p className="font-bold text-2xl md:text-3xl text-primary/80 mb-4 not-italic">
+                                        Dear Future Student,
+                                    </p>
+                                    <p>
+                                        Before you set sail on your career journey, I urge you to once visit Regional Academy. Our doors are open, waiting to welcome you with personalized guidance and tailored solutions.
+                                    </p>
+                                    <p>
+                                        At Regional Academy, we don't just map out careers; we sculpt them. Our team of experts is dedicated to understanding your aspirations, charting your course, and steering you toward success.
+                                    </p>
+                                    <p>
+                                        So, before you take the plunge into the unknown, drop by Regional Academy. Let us be your compass in the sea of career possibilities.
+                                    </p>
+
+                                    <div className="pt-6 mt-4 border-t border-stone-200/50">
+                                        <p className="font-bold text-xl md:text-2xl">See you soon!</p>
+                                        <p className="text-stone-600">Warm regards,</p>
+                                        {/* Signature visual could go here if image available */}
+                                        <p className="mt-2 font-heading font-bold text-lg not-italic text-primary">Sanjay Kumar Sahoo</p>
+                                        <p className="text-sm font-sans text-muted-foreground not-italic">CEO, Regional Academy</p>
+                                    </div>
+                                </div>
                             </div>
-                            <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground">
-                                Dear Future Student
-                            </h2>
-                            <div className="text-muted-foreground space-y-4 text-lg leading-relaxed font-sans">
-                                <p>
-                                    Before you set sail on your career journey, I urge you to once visit Regional Academy. Our doors are open, waiting to welcome you with personalized guidance and tailored solutions.
-                                </p>
-                                <p>
-                                    At Regional Academy, we don't just map out careers; we sculpt them. Our team of experts is dedicated to understanding your aspirations, charting your course, and steering you toward success.
-                                </p>
-                                <p>
-                                    So, before you take the plunge into the unknown, drop by Regional Academy. Let us be your compass in the sea of career possibilities.
-                                </p>
-                            </div>
-                            <div className="pt-4">
-                                <p className="font-heading font-bold text-foreground text-xl">See you soon!</p>
-                                <p className="text-muted-foreground">Warm regards,</p>
-                            </div>
+
+                            {/* Backing paper effect for depth */}
+                            <div className="absolute top-0 left-0 w-full h-full bg-white border border-stone-200 shadow-sm -rotate-2 scale-[1.02] -z-10 rounded-sm" />
                         </div>
                     </div>
                 </div>
