@@ -5,8 +5,10 @@ import Link from "next/link"
 import { Menu, X, ChevronDown } from "lucide-react"
 import { ExamsMegaMenu } from "./header-items/exams/exams-mega-menu"
 import { CoursesMenu } from "./header-items/courses/courses-menu"
-import { MobileMenu } from "./header-items/exams/mobile-menu"
+import { MobileMenu } from "./header-items/mobile-menu"
 import { Button } from "../ui/button"
+
+import { LatestUpdatesMegaMenu } from "./header-items/latest-updates/latest-updates-exams-mega-menu"
 
 // Navigation items - can be moved to a constants file later
 const navItems = [
@@ -14,7 +16,7 @@ const navItems = [
   { label: "Exams", href: "/exams", hasMegaMenu: true },
   { label: "Courses", href: "/courses", hasMegaMenu: true },
   { label: "Categories", href: "/categories" },
-  { label: "Blog", href: "/blog" },
+  { label: "Latest updates", href: "/news-blogs", hasMegaMenu: true },
   { label: "About Us", href: "/about" },
 ]
 
@@ -28,6 +30,8 @@ export function Header() {
         return <ExamsMegaMenu />
       case "Courses":
         return <CoursesMenu />
+      case "Latest updates":
+        return <LatestUpdatesMegaMenu />
       default:
         return null
     }
