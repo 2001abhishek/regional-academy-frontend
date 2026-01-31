@@ -98,15 +98,7 @@ export function CollegesSection() {
                   className="w-full h-36 sm:h-40 md:h-48 object-cover transition-transform duration-500 ease-in-out group-hover:scale-110"
                 />
 
-                {/* Download Button - Using secondary color */}
-                <button
-                  role="button"
-                  className="absolute top-2 left-2 md:top-4 md:left-4 cursor-pointer flex items-center gap-2 md:gap-3 bg-secondary text-white text-xs md:text-sm lg:text-base font-medium px-2 md:px-3 py-1.5 md:py-2 rounded-md md:rounded-lg shadow-md hover:opacity-90 transition"
-                >
-                  <Download className="w-4 h-4 md:w-5 md:h-5" />
-                  <span className="hidden xs:inline sm:inline">Download Brochure</span>
-                  <span className="xs:hidden sm:hidden">Brochure</span>
-                </button>
+
 
                 {/* Optional Overlay */}
                 <div className="absolute inset-0 bg-black/10 opacity-0 group-hover:opacity-100 transition" />
@@ -129,14 +121,13 @@ export function CollegesSection() {
 
                 {/* Footer */}
                 <div className="flex items-center justify-between">
-                  <div className="flex gap-0.5 md:gap-1">
-                    {Array.from({ length: 5 }).map((_, i) => (
-                      <Star
-                        key={i}
-                        className="w-3 h-3 md:w-4 md:h-4 fill-primary text-primary"
-                      />
-                    ))}
-                  </div>
+                  {/* Download Button - Moved from Image */}
+                  <button
+                    className="flex items-center gap-2 bg-gradient-to-br from-gray-900 via-indigo-950 to-primary text-white text-[10px] sm:text-xs md:text-sm font-medium px-3 py-1.5 rounded-md shadow-md hover:opacity-90 transition"
+                  >
+                    <Download className="w-3 h-3 md:w-4 md:h-4" />
+                    <span>Download Brochure</span>
+                  </button>
 
                   <span className="text-xs md:text-sm font-medium text-foreground hover:text-primary transition-colors">
                     View More
