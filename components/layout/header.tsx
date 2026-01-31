@@ -5,9 +5,10 @@ import Link from "next/link"
 import { Menu, X, ChevronDown } from "lucide-react"
 import { ExamsMegaMenu } from "./header-items/exams/exams-mega-menu"
 import { CoursesMenu } from "./header-items/courses/courses-menu"
-import { MobileMenu } from "./header-items/exams/mobile-menu"
-import { EnquiryForm } from "../enquiry-form"
+import { MobileMenu } from "./header-items/mobile-menu"
 import { Button } from "../ui/button"
+
+import { LatestUpdatesMegaMenu } from "./header-items/latest-updates/latest-updates-exams-mega-menu"
 
 // Navigation items - can be moved to a constants file later
 const navItems = [
@@ -15,8 +16,8 @@ const navItems = [
   { label: "Exams", href: "/exams", hasMegaMenu: true },
   { label: "Courses", href: "/courses", hasMegaMenu: true },
   { label: "Categories", href: "/categories" },
-  { label: "Blog", href: "/blog" },
-  { label: "About Us", href: "/about" },
+  { label: "Latest updates", href: "/news-blogs", hasMegaMenu: true },
+  { label: "About Us", href: "/about-regional-academy" },
 ]
 
 export function Header() {
@@ -29,6 +30,8 @@ export function Header() {
         return <ExamsMegaMenu />
       case "Courses":
         return <CoursesMenu />
+      case "Latest updates":
+        return <LatestUpdatesMegaMenu />
       default:
         return null
     }
@@ -93,15 +96,13 @@ export function Header() {
 
         {/* Right side: CTA + Menu Icon */}
         <div className="flex items-center gap-2 md:gap-4">
-          <EnquiryForm
-            trigger={
-              <Button
-                className="hidden sm:flex rounded-full bg-theme-gradient-left text-white font-semibold text-sm md:text-base px-6 md:px-8 h-10 md:h-12 shadow-md hover:shadow-lg hover:scale-105 transition-all duration-300"
-              >
-                Get Free Counselling
-              </Button>
-            }
-          />
+          <Link href="/get-free-counselling">
+            <Button
+              className="hidden sm:flex rounded-full bg-theme-gradient-left text-white font-semibold text-sm md:text-base px-6 md:px-8 h-10 md:h-12 shadow-md hover:shadow-lg hover:scale-105 transition-all duration-300"
+            >
+              Get Free Counselling
+            </Button>
+          </Link>
 
           {/* Mobile Menu Button */}
           <button

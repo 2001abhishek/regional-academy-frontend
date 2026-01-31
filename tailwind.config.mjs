@@ -10,6 +10,7 @@ export default {
       fontFamily: {
         exo: ['var(--font-exo)'],
         poppins: ['var(--font-poppins)'],
+        cursive: ['var(--font-dancing)'],
       },
     },
   },

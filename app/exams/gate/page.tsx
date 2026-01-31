@@ -255,8 +255,9 @@ export default function GatePage() {
               <Button size="lg" variant="secondary">
                 Talk to GATE Mentor
               </Button>
-              <Button size="lg" variant="outline" className="border-white/40 text-white">
-                Download Preparation Plan
+              <Button size="lg" variant="outline" className="gap-2 bg-white/10 hover:bg-white/20 border-white/30 text-white">
+                <Download className="w-5 h-5" />
+                Download Study Plan
               </Button>
             </div>
           </CardContent>

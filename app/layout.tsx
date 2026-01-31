@@ -1,6 +1,6 @@
 import type React from "react"
 import type { Metadata } from "next"
-import { Exo, Poppins } from "next/font/google"
+import { Exo, Poppins, Dancing_Script } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
 import { TopBar } from "@/components/layout/top-bar"
 import { Header } from "@/components/layout/header"
@@ -24,6 +24,12 @@ const poppins = Poppins({
   display: 'swap',
 })
 
+const dancingScript = Dancing_Script({
+  subsets: ['latin'],
+  variable: '--font-dancing',
+  display: 'swap',
+})
+
 export const metadata: Metadata = {
   title: "Regional Academy - Your Gateway to Top Colleges",
   description: "Career counseling and admission guidance for top colleges in India & Abroad",
@@ -40,7 +46,7 @@ export default function RootLayout({
   return (
     <ThemeProvider>
       <html lang="en">
-        <body className={`${exo.variable} ${poppins.variable} font-sans antialiased`}>
+        <body className={`${exo.variable} ${poppins.variable} ${dancingScript.variable} font-sans antialiased`}>
           <TopBar />
           <Header />
           <main className="min-h-screen">
