@@ -49,7 +49,7 @@ export default function AboutRegionalAcademy() {
                             <div className="relative h-[500px] w-full rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
                                 {/* Provide a fallback if image is missing, but user said it exists */}
                                 <Image
-                                    src="/about/sanjay_kumar_sahoo.png"
+                                    src="/about/sanjay_kumar_sahoo.jpeg"
                                     alt="Sanjay Kumar Sahoo, CEO"
                                     fill
                                     className="object-cover object-top"
