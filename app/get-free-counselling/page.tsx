@@ -118,19 +118,24 @@ export default function GetFreeCounsellingPage() {
                         <EnquiryFormContent />
                     </div>
 
-                    <div className="space-y-4">
-                        <Select value={selectedLocId} onValueChange={setSelectedLocId}>
-                            <SelectTrigger className="w-full sm:w-[280px] bg-background border-border shadow-sm font-medium">
-                                <SelectValue placeholder="Select Location" />
-                            </SelectTrigger>
-                            <SelectContent>
-                                {OFFICE_LOCATIONS.map((loc) => (
-                                    <SelectItem key={loc.id} value={loc.id}>
-                                        {loc.label}
-                                    </SelectItem>
-                                ))}
-                            </SelectContent>
-                        </Select>
+                    <div className="space-y-6">
+                        <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                            <h2 className="text-2xl md:text-3xl font-bold font-heading text-foreground">
+                                <span className="text-primary">Or</span> choose your nearest office for visit
+                            </h2>
+                            <Select value={selectedLocId} onValueChange={setSelectedLocId}>
+                                <SelectTrigger className="w-full sm:w-[280px] bg-background border-border shadow-sm font-medium">
+                                    <SelectValue placeholder="Select Location" />
+                                </SelectTrigger>
+                                <SelectContent>
+                                    {OFFICE_LOCATIONS.map((loc) => (
+                                        <SelectItem key={loc.id} value={loc.id}>
+                                            {loc.label}
+                                        </SelectItem>
+                                    ))}
+                                </SelectContent>
+                            </Select>
+                        </div>
 
                         {/* Bottom Section - Office Details */}
                         <div className="w-full grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
