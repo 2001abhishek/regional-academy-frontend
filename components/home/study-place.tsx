@@ -1,9 +1,8 @@
 "use client"
 
-import { ChevronLeft, ChevronRight, Landmark } from "lucide-react"
+import { Landmark } from "lucide-react"
 import { useRef, useEffect } from "react"
 import Image from "next/image"
-import { Button } from "@/components/ui/button"
 
 const destinations = [
   { name: "Odisha", image: "/destinations/odisha.png" },
@@ -21,9 +20,6 @@ export function StudyPlace() {
   const animationRef = useRef<number | null>(null)
   const isPaused = useRef(false)
 
-  /* =========================
-     CONTINUOUS ROTATION
-  ========================= */
   useEffect(() => {
     const slider = sliderRef.current
     if (!slider) return
@@ -43,19 +39,9 @@ export function StudyPlace() {
     animationRef.current = requestAnimationFrame(animate)
 
     return () => {
-      if (animationRef.current) {
-        cancelAnimationFrame(animationRef.current)
-      }
+      if (animationRef.current) cancelAnimationFrame(animationRef.current)
     }
   }, [])
-
-  const scroll = (dir: "left" | "right") => {
-    if (!sliderRef.current) return
-    sliderRef.current.scrollBy({
-      left: dir === "left" ? -380 : 380,
-      behavior: "smooth",
-    })
-  }
 
   return (
     <section className="py-20 bg-white">
@@ -126,26 +112,6 @@ export function StudyPlace() {
                 </div>
               </div>
             ))}
-          </div>
-
-          {/* ARROWS */}
-          <div className="flex justify-center gap-2 mt-10">
-            <Button
-              variant="ghost"
-              size="icon"
-              onClick={() => scroll("left")}
-              className="w-12 h-12 rounded-full bg-primary/40 text-primary-foreground hover:bg-primary"
-            >
-              <ChevronLeft />
-            </Button>
-
-            <Button
-              size="icon"
-              onClick={() => scroll("right")}
-              className="w-12 h-12 rounded-full"
-            >
-              <ChevronRight />
-            </Button>
           </div>
         </div>
       </div>
