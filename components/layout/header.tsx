@@ -5,7 +5,7 @@ import Link from "next/link"
 import { Menu, X, ChevronDown } from "lucide-react"
 import { ExamsMegaMenu } from "./header-items/exams/exams-mega-menu"
 import { CoursesMenu } from "./header-items/courses/courses-menu"
-import { MobileMenu } from "./header-items/exams/mobile-menu"
+import { MobileMenu } from "./header-items/mobile-menu"
 import { Button } from "../ui/button"
 
 // Navigation items - can be moved to a constants file later

@@ -2,7 +2,7 @@ import Link from "next/link"
 import { MegaMenu } from "../mega-menu"
 
 // Course categories data (Sidebar)
-const courseCategories = [
+export const courseCategories = [
     { name: "Engineering", href: "/courses/engineering" },
     { name: "Management", href: "/courses/management" },
     { name: "Commerce & Banking", href: "/courses/commerce" },
@@ -22,7 +22,7 @@ const courseCategories = [
 
 // Popular courses data (Main Content)
 // Grouping by major streams for better display in the grid
-const popularCourses = [
+export const popularCourses = [
     {
         category: "Engineering",
         courses: [
