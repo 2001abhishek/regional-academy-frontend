@@ -14,7 +14,7 @@ const navItems = [
   { label: "Exams", href: "/exams", hasMegaMenu: true },
   { label: "Courses", href: "/courses", hasMegaMenu: true },
   { label: "Categories", href: "/categories" },
-  { label: "Blog", href: "/blog" },
+  { label: "Latest updates", href: "/news-blogs" },
   { label: "About Us", href: "/about" },
 ]
 
