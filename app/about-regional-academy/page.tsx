@@ -11,19 +11,28 @@ export default function AboutRegionalAcademy() {
         <div className="min-h-screen bg-background animate-fade-in">
 
             {/* ================= HERO SECTION ================= */}
-            <section className="relative py-20 md:py-32 bg-gradient-to-r from-primary/10 via-primary/5 to-background overflow-hidden border-b border-border">
-                {/* Decorative blobs */}
-                <div className="absolute top-0 right-0 w-96 h-96 bg-primary/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2" />
-                <div className="absolute bottom-0 left-0 w-64 h-64 bg-secondary/10 rounded-full blur-3xl translate-y-1/2 -translate-x-1/2" />
+            {/* ================= HERO SECTION ================= */}
+            <section className="relative py-20 md:py-32 overflow-hidden border-b border-border">
+                {/* Background Image & Overlay */}
+                <div className="absolute inset-0 z-0">
+                    <Image
+                        src="/about/about-section-banner.png"
+                        alt="About Regional Academy"
+                        fill
+                        className="object-cover blur-[2px]"
+                        priority
+                    />
+                    <div className="absolute inset-0 bg-black/60" />
+                </div>
 
-                <div className="container mx-auto px-4 relative z-10 text-center">
-                    <Badge className="mb-6 px-4 py-1.5 text-sm font-medium bg-primary/10 text-primary hover:bg-primary/20 transition-colors border-primary/20">
+                <div className="container mx-auto px-4 relative z-10 text-center text-white">
+                    <Badge className="mb-6 px-4 py-1.5 text-sm font-medium bg-white/10 text-white hover:bg-white/20 transition-colors border-white/20 backdrop-blur-sm">
                         Empowering Futures Since 2015
                     </Badge>
-                    <h1 className="text-4xl md:text-6xl font-bold font-heading text-foreground mb-6 leading-tight">
-                        About <span className="text-primary">Regional Academy</span>
+                    <h1 className="text-4xl md:text-6xl font-bold font-heading text-primary mb-6 leading-tight drop-shadow-md">
+                        About <span className="text-primary-foreground">Regional Academy</span>
                     </h1>
-                    <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
+                    <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto leading-relaxed drop-shadow-sm font-medium">
                         A trusted partner in shaping bright futures. We navigate your educational journey with personalized guidance and tailored solutions.
                     </p>
                 </div>
