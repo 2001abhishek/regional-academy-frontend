@@ -37,22 +37,19 @@ export default function CompareColleges() {
   return (
     <section
       className="relative py-16 md:py-24 lg:py-36 overflow-hidden"
-      style={{ background: "linear-gradient(to bottom, var(--muted), white, white)" }}
+     style={{ backgroundColor: "var(--light-lavender)" }}
     >
       {/* Background glow */}
       <div className="absolute -top-40 left-1/2 -translate-x-1/2 w-[600px] md:w-[900px] h-[300px] md:h-[420px] bg-primary/10 blur-[120px] md:blur-[160px]" />
 
       <div className="relative max-w-screen-xl mx-auto px-4 md:px-6">
-        {/* Header */}
-        <div className="text-left mb-12 md:mb-16 lg:mb-20">
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold tracking-tight text-foreground font-heading">
-            Compare Colleges
+         {/* ---------- HEADER ---------- */}
+        <div className="mb-12">
+          <h2 className="font-heading font-bold text-[32px] md:text-[44px] lg:text-[56px] tracking-[-0.02em]">
+            <span className="text-[var(--foreground)]">Compare</span>{" "}
+            <span className="text-[var(--primary)]">Colleges</span>
           </h2>
-          <p className="mt-3 md:mt-4 text-base md:text-lg lg:text-xl text-muted-foreground font-poppins max-w-2xl">
-            Select two colleges and a course to compare
-          </p>
         </div>
-
         {/* Selection Card */}
         <Card
           className="relative z-10  w-full bg-card/90 backdrop-blur-xl rounded-[24px] md:rounded-[40px] border-0 p-6 md:p-8 lg:p-12 mb-12 md:mb-16 lg:mb-20"
