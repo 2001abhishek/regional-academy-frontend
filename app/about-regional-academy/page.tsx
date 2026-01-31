@@ -5,6 +5,7 @@ import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { Target, Lightbulb, TrendingUp, Users, GraduationCap, Building2, Quote, Award, CheckCircle2 } from "lucide-react"
+import { WhyRegionalAcademy } from "@/components/home/WhyRegionalAcademy"
 
 export default function AboutRegionalAcademy() {
     return (
@@ -102,6 +103,9 @@ export default function AboutRegionalAcademy() {
                     </div>
                 </div>
             </section>
+
+                        <WhyRegionalAcademy/>        
+            
 
             {/* ================= GROWTH & TRACK RECORD ================= */}
             <section className="py-16 md:py-24 bg-muted/30">
