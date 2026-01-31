@@ -118,12 +118,12 @@ export default function GetFreeCounsellingPage() {
                         </Select>
 
                         {/* Bottom Section - Office Details */}
-                        <div className="w-full grid md:grid-cols-2 gap-8 items-start">
+                        <div className="w-full grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
                             {/* Office Location Card */}
-                            <div className="bg-white p-8 rounded-2xl shadow-card border border-border hover:shadow-card-highlight transition-shadow duration-300 h-full">
+                            <div className="bg-white p-6 md:p-8 rounded-2xl shadow-card border border-border hover:shadow-card-highlight transition-shadow duration-300 h-full">
                                 <div className="flex items-center justify-between mb-6">
-                                    <h3 className="text-2xl font-bold text-foreground font-heading flex items-center gap-2">
-                                        <MapPin className="text-primary h-6 w-6" />
+                                    <h3 className="text-xl md:text-2xl font-bold text-foreground font-heading flex items-center gap-2">
+                                        <MapPin className="text-primary h-5 w-5 md:h-6 md:w-6" />
                                         Our Office
                                     </h3>
                                 </div>
@@ -135,7 +135,7 @@ export default function GetFreeCounsellingPage() {
                                         </div>
                                         <div>
                                             <p className="font-semibold text-foreground mb-1">{currentLocation.name}</p>
-                                            <p className="text-muted-foreground leading-relaxed">
+                                            <p className="text-muted-foreground leading-relaxed text-sm md:text-base">
                                                 {currentLocation.address}
                                             </p>
                                         </div>
@@ -147,8 +147,8 @@ export default function GetFreeCounsellingPage() {
                                         </div>
                                         <div>
                                             <p className="font-semibold text-foreground mb-1">Phone</p>
-                                            <p className="text-muted-foreground">{currentLocation.phone}</p>
-                                            <p className="text-muted-foreground">{currentLocation.altPhone}</p>
+                                            <p className="text-muted-foreground text-sm md:text-base">{currentLocation.phone}</p>
+                                            <p className="text-muted-foreground text-sm md:text-base">{currentLocation.altPhone}</p>
                                         </div>
                                     </div>
 
@@ -158,8 +158,8 @@ export default function GetFreeCounsellingPage() {
                                         </div>
                                         <div>
                                             <p className="font-semibold text-foreground mb-1">Email</p>
-                                            <p className="text-muted-foreground">{currentLocation.email}</p>
-                                            <p className="text-muted-foreground">support@regionalacademy.com</p>
+                                            <p className="text-muted-foreground text-sm md:text-base">{currentLocation.email}</p>
+                                            <p className="text-muted-foreground text-sm md:text-base">support@regionalacademy.com</p>
                                         </div>
                                     </div>
 
@@ -169,8 +169,8 @@ export default function GetFreeCounsellingPage() {
                                         </div>
                                         <div>
                                             <p className="font-semibold text-foreground mb-1">Working Hours</p>
-                                            <p className="text-muted-foreground">Mon - Sat: 9:00 AM - 6:00 PM</p>
-                                            <p className="text-muted-foreground">Sunday: Closed</p>
+                                            <p className="text-muted-foreground text-sm md:text-base">Mon - Sat: 9:00 AM - 6:00 PM</p>
+                                            <p className="text-muted-foreground text-sm md:text-base">Sunday: Closed</p>
                                         </div>
                                     </div>
                                 </div>
