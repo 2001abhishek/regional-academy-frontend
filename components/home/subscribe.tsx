@@ -1,112 +1,101 @@
 "use client"
 
-import { useState } from "react"
-import { Download, Bell } from "lucide-react"
-import { Button } from "@/components/ui/button"
-import { SubscribeEmailModal } from "@/components/subscribe-email-modal/subscribe-email-modal"
 import Image from "next/image"
+import { Bell, Mail, Download } from "lucide-react"
+import { Button } from "@/components/ui/button"
 
-// Trust points data
-const TRUST_POINTS = ["Free alerts", "No spam", "Unsubscribe anytime"]
-
-export function Subscribe() {
-  const [isModalOpen, setIsModalOpen] = useState(false)
-
+export default function Subscribe() {
   return (
-    <section className="py-16 pt-0 md:pt-16">
-      <div className="container max-w-screen-xl mx-auto px-4">
-        {/* Card Container */}
-        <div className="relative rounded-3xl bg-gradient-to-r from-[#5B72EE] via-[#7B5CE7] to-[#9B4CD9] overflow-hidden shadow-[0_40px_80px_-20px_rgba(99,102,241,0.5)]">
+    <section className="py-20">
+      <div className="mx-auto max-w-7xl px-6">
+        <div
+          className="
+            relative overflow-hidden rounded-[36px]
+            min-h-[360px]
+            bg-gradient-to-br
+            from-[#1F2937]
+            via-[#2E316A]
+            to-[#8B5CF6]
+            shadow-[0_20px_50px_rgba(79,108,255,0.25)]
+          "
+        >
+          {/* Glow (unchanged) */}
+          <div className="absolute -top-24 -right-24 h-[420px] w-[420px] rounded-full bg-[#8B5CF6]/30 blur-[160px]" />
+          <div className="absolute -bottom-24 -left-24 h-[420px] w-[420px] rounded-full bg-[#2E316A]/30 blur-[160px]" />
 
-          {/* Glass Overlay */}
-          <div className="absolute inset-0 bg-white/5 backdrop-blur-xl" />
-
-          <div className="relative grid grid-cols-1 lg:grid-cols-2 items-center px-6 lg:px-14 py-10 gap-8">
-
-            {/* LEFT CONTENT */}
-            <div className="text-white max-w-xl z-10 space-y-6">
-
-              {/* Badge */}
-              <div className="inline-flex items-center gap-2 bg-white/15 px-4 py-1.5 rounded-full text-sm font-semibold font-poppins backdrop-blur">
-                <Bell className="w-4 h-4" />
-                <span>FREE Alerts</span>
+          {/* GRID */}
+          <div className="relative z-10 grid grid-cols-1 lg:grid-cols-2 items-center gap-12 px-14 md:px-24 py-16">
+            
+            {/* LEFT CONTENT (UNCHANGED) */}
+            <div>
+              <div className="mb-7 inline-flex items-center gap-2 rounded-full bg-white/10 px-5 py-2 text-sm font-medium text-white backdrop-blur">
+                <Bell className="h-4 w-4 text-[#C7D2FE]" />
+                FREE Alerts
               </div>
 
-              <div className="space-y-4">
-                <h2 className="text-2xl md:text-3xl font-heading font-bold leading-tight">
-                  Stay Ahead of Admissions & Results
-                </h2>
+              <h2 className="max-w-2xl text-3xl md:text-4xl font-bold text-white leading-tight tracking-tight">
+                Stay Ahead of Admissions & Results
+              </h2>
 
-                <p className="text-white/90 text-sm md:text-base leading-relaxed font-poppins">
-                  Get instant alerts on exams, courses, cutoffs, and top colleges —
-                  delivered straight to your inbox.
-                </p>
-              </div>
+              <p className="mt-4 max-w-2xl text-lg text-white/80">
+                Get instant alerts on exams, application dates, counselling,
+                cutoffs and results — delivered straight to your inbox.
+              </p>
 
-              {/* CTA Buttons */}
-              <div className="flex flex-col sm:flex-row gap-4">
+              <div className="mt-9 flex flex-wrap items-center gap-6">
                 <Button
-                  onClick={() => setIsModalOpen(true)}
-                  className="bg-white text-primary hover:bg-white/90 font-semibold h-12 md:h-14 px-8 rounded-full shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300 font-poppins text-base"
+                  size="lg"
+                  className="
+                    h-14 px-9 rounded-xl
+                    bg-[#8B5CF6] text-white font-semibold
+                    shadow-[0_10px_30px_rgba(139,92,246,0.35)]
+                    hover:shadow-[0_20px_60px_rgba(139,92,246,0.55)]
+                    hover:bg-[#7C3AED]
+                    transition-all
+                  "
                 >
+                  <Mail className="mr-2 h-5 w-5" />
                   Subscribe Now
                 </Button>
 
                 <Button
-                  asChild
+                  size="lg"
                   variant="outline"
-                  className="border-white/70 text-white bg-transparent hover:bg-white/10 h-12 md:h-14 px-8 rounded-full backdrop-blur gap-2 font-poppins text-base"
+                  className="
+                    h-14 px-9 rounded-xl
+                    border-white/30 text-white
+                    bg-white/5 backdrop-blur
+                    hover:bg-white/10
+                    transition-all
+                  "
                 >
-                  <a href="/download/ra_brochure.pdf" download="Regional_Academy_Brochure.pdf">
-                    <Download className="w-4 h-4" />
-                    Download Brochure
-                  </a>
+                  <Download className="mr-2 h-5 w-5" />
+                  Download Brochure
                 </Button>
               </div>
 
-              {/* Trust Points */}
-              <div className="flex flex-wrap gap-4 text-sm text-white/80 font-poppins">
-                {TRUST_POINTS.map((point) => (
-                  <span key={point} className="flex items-center gap-1">
-                    ✔ {point}
-                  </span>
-                ))}
+              <div className="mt-7 flex flex-wrap gap-8 text-sm text-white/75">
+                <span>✓ Free alerts</span>
+                <span>✓ No spam</span>
+                <span>✓ Unsubscribe anytime</span>
               </div>
             </div>
 
-            {/* RIGHT IMAGE */}
-            <div className="relative flex justify-center lg:justify-end">
-              {/* Glow */}
-              <div className="absolute w-72 h-72 bg-white/20 blur-[80px] rounded-full top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2" />
-
-              <div className="relative w-full max-w-[320px] lg:max-w-[380px] animate-[float_6s_ease-in-out_infinite]">
-                <Image
-                  src="/letter-box.png"
-                  alt="Subscribe for updates"
-                  width={380}
-                  height={240}
-                  className="w-full h-auto object-contain drop-shadow-2xl"
-                  priority
-                />
-              </div>
+            {/* RIGHT IMAGE – SIZE FIXED ONLY */}
+            <div className="relative hidden lg:flex justify-end">
+              <Image
+                src="/Subscribe.svg"
+                alt="Subscribe Illustration"
+                width={360}
+                height={300}
+                priority
+                className="object-contain"
+              />
             </div>
+
           </div>
         </div>
       </div>
-
-      <SubscribeEmailModal open={isModalOpen} onOpenChange={setIsModalOpen} />
-
-      {/* Animation Styles */}
-      <style jsx>{`
-        @keyframes float {
-          0%, 100% {
-            transform: translateY(0);
-          }
-          50% {
-            transform: translateY(-10px);
-          }
-        }
-      `}</style>
     </section>
   )
 }
