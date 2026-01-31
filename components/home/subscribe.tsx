@@ -19,56 +19,51 @@ export default function Subscribe() {
             relative overflow-hidden rounded-[36px]
             min-h-[360px]
             bg-gradient-to-br
-            from-[#1F2937]
-            via-[#2E316A]
-            to-[#8B5CF6]
-            shadow-[0_20px_50px_rgba(79,108,255,0.25)]
+            from-gray-900
+            via-indigo-950
+            to-primary
+            shadow-2xl
           ">
             {/* GLOWS */}
-            <div className="absolute -top-24 -right-24 h-[420px] w-[420px] rounded-full bg-[#8B5CF6]/30 blur-[160px]" />
-            <div className="absolute -bottom-24 -left-24 h-[420px] w-[420px] rounded-full bg-[#2E316A]/30 blur-[160px]" />
+            <div className="absolute -top-24 -right-24 h-[420px] w-[420px] rounded-full bg-primary/30 blur-[160px]" />
+            <div className="absolute -bottom-24 -left-24 h-[420px] w-[420px] rounded-full bg-indigo-900/40 blur-[160px]" />
 
             {/* GRID */}
-            <div className="relative z-10 grid grid-cols-1 lg:grid-cols-2 items-center gap-12 px-14 md:px-24 py-16">
-              
+            <div className="relative z-10 grid grid-cols-1 lg:grid-cols-2 items-center gap-10 lg:gap-12 px-6 py-10 md:px-12 lg:px-24 md:py-16">
+
               {/* LEFT */}
-              <div>
-                <div className="mb-7 inline-flex items-center gap-2 rounded-full bg-white/10 px-5 py-2 text-sm font-medium text-white backdrop-blur">
-                  <Bell className="h-4 w-4 text-[#C7D2FE]" />
+              <div className="flex flex-col items-center text-center lg:items-start lg:text-left">
+                <div className="mb-6 lg:mb-7 inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-1.5 lg:px-5 lg:py-2 text-sm font-medium text-white backdrop-blur border border-white/10">
+                  <Bell className="h-4 w-4 text-indigo-200" />
                   FREE Alerts
                 </div>
 
-                <h2 className="max-w-2xl text-3xl md:text-4xl font-heading font-bold text-white">
+                <h2 className="max-w-2xl text-2xl sm:text-3xl md:text-4xl font-heading font-bold text-white leading-tight">
                   Stay Ahead of Admissions & Results
                 </h2>
 
-                <p className="mt-4 max-w-2xl text-lg text-white/80">
-                 Get instant alerts on exams, application dates, counselling, cutoffs and results - delivered straight to your inbox.
+                <p className="mt-4 max-w-xl text-base sm:text-lg text-white/80 leading-relaxed">
+                  Get instant alerts on exams, application dates, counselling, cutoffs and results - delivered straight to your inbox.
                 </p>
 
-                <div className="mt-9 flex flex-wrap items-center gap-6">
-                  
-                  {/* ✅ SUBSCRIBE BUTTON (opens modal) */}
+                <div className="mt-8 lg:mt-9 flex flex-col sm:flex-row w-full sm:w-auto items-center gap-4">
+
+                  {/* ✅ SUBSCRIBE BUTTON (opens modal) - Full width on mobile */}
                   <Button
                     size="lg"
                     onClick={() => setOpen(true)}
-                    className="
-                      h-14 px-9 rounded-xl
-                      bg-[#8B5CF6] text-white font-semibold
-                      shadow-[0_10px_30px_rgba(139,92,246,0.35)]
-                      hover:bg-[#7C3AED]
-                    "
+                    className="w-full sm:w-auto h-12 sm:h-14 px-8 rounded-xl font-semibold shadow-lg shadow-primary/25"
                   >
                     <Mail className="mr-2 h-5 w-5" />
                     Subscribe Now
                   </Button>
 
-                  {/* ✅ DOWNLOAD BROCHURE (restored) */}
+                  {/* ✅ DOWNLOAD BROCHURE (restored) - Full width on mobile */}
                   <Button
                     asChild
                     size="lg"
                     variant="outline"
-                    className="h-14 px-9 rounded-xl border-white/30 text-white bg-white/5"
+                    className="w-full sm:w-auto h-12 sm:h-14 px-8 rounded-xl border-white/20 text-white bg-white/5 hover:bg-white/10 hover:text-white"
                   >
                     <a
                       href="/download/ra_brochure.pdf"
@@ -80,22 +75,25 @@ export default function Subscribe() {
                   </Button>
                 </div>
 
-                <div className="mt-7 flex gap-8 text-sm text-white/75">
-                  <span>✓ Free alerts</span>
-                  <span>✓ No spam</span>
-                  <span>✓ Unsubscribe anytime</span>
+                <div className="mt-8 flex flex-col sm:flex-row gap-y-3 gap-x-6 lg:gap-x-8 text-sm text-white/70 font-medium">
+                  <span className="flex items-center justify-center gap-1">✓ Free alerts</span>
+                  <span className="flex items-center justify-center gap-1">✓ No spam</span>
+                  <span className="flex items-center justify-center gap-1">✓ Unsubscribe anytime</span>
                 </div>
               </div>
 
               {/* RIGHT IMAGE */}
-              <div className="relative hidden lg:flex justify-end">
-                <Image
-                  src="/Subscribe.svg"
-                  alt="Subscribe Illustration"
-                  width={360}
-                  height={300}
-                  priority
-                />
+              <div className="relative hidden lg:flex justify-end items-center">
+                {/* Using a relative container for better image control */}
+                <div className="relative w-[360px] h-[300px]">
+                  <Image
+                    src="/Subscribe.svg"
+                    alt="Subscribe Illustration"
+                    fill
+                    className="object-contain"
+                    priority
+                  />
+                </div>
               </div>
             </div>
           </div>
