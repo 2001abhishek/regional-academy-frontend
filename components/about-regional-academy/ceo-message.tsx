@@ -66,36 +66,15 @@ export function CeoMessage() {
             </button>
 
             <div className="w-full">
-                {/* 
-                   Logic for centering centered slide:
-                   Screen Center = 50vw
-                   Slide Center = 50% of slide width
-                   We want Active Slide Center to align with Screen Center.
-                   
-                   Using a simplified approach:
-                   Item Width: 85vw (mobile) -> 80vw (desktop)
-                   Gap: 32px (2rem)
-                   
-                   Base Offset to center the first item: (100vw - ItemWidth) / 2
-                   Shift per index: -(ItemWidth + Gap)
-                */}
-                {/* Media query adjustment for desktop in style prop is tricky, 
-                    so we'll use a CSS variable or consistent sizing that works well. 
-                    Let's use a dynamic logic via standard tailwind classes where possible, 
-                    but transform requires precise calc. 
-                    
-                    Better approach for responsiveness:
-                    Use a CSS variable for Slide Width `--slide-w`.
-                    Mobile: 90vw. Desktop: 70vw (max-w-6xl approx).
-                */}
                 <style jsx>{`
                     .carousel-track {
-                        --slide-w: 90vw;
-                        --gap: 2rem;
+                        --slide-w: 92vw;
+                        --gap: 1rem;
                     }
                     @media (min-width: 768px) {
                         .carousel-track {
                             --slide-w: 80vw;
+                            --gap: 2rem;
                         }
                     }
                     @media (min-width: 1280px) {
@@ -106,7 +85,7 @@ export function CeoMessage() {
                 `}</style>
 
                 <div
-                    className="flex gap-8 carousel-track transition-transform duration-700 ease-[cubic-bezier(0.25,1,0.5,1)]"
+                    className="flex gap-4 md:gap-8 carousel-track transition-transform duration-700 ease-[cubic-bezier(0.25,1,0.5,1)]"
                     style={{
                         transform: `translateX(calc((100% - var(--slide-w)) / 2 - ${currentIndex} * (var(--slide-w) + var(--gap))))`
                     }}
@@ -117,15 +96,15 @@ export function CeoMessage() {
                             <div
                                 key={index}
                                 className={`
-                                    shrink-0 w-[90vw] md:w-[80vw] xl:w-[70vw] 
+                                    shrink-0 w-[92vw] md:w-[80vw] xl:w-[70vw] 
                                     transition-all duration-700
                                     ${isActive ? "scale-100 opacity-100 blur-0" : "scale-95 opacity-40 blur-[1px]"}
                                 `}
                             >
-                                <div className="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
-                                    {/* Image Side */}
+                                <div className="grid grid-cols-2 gap-3 md:gap-12 items-center">
+                                    {/* Image Side - Desktop: Right, Mobile: Right (Order 2) */}
                                     <div className="relative order-2 md:order-2 group">
-                                        <div className="relative h-[400px] md:h-[500px] w-full rounded-2xl overflow-hidden shadow-2xl border-4 border-white transition-all duration-500">
+                                        <div className="relative h-[240px] md:h-[500px] w-full rounded-xl md:rounded-2xl overflow-hidden shadow-lg md:shadow-2xl border-2 md:border-4 border-white transition-all duration-500">
                                             <Image
                                                 src={message.image}
                                                 alt={message.name}
@@ -133,43 +112,44 @@ export function CeoMessage() {
                                                 className="object-cover object-top"
                                                 priority={isActive}
                                             />
-                                            <div className="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6 pt-20">
-                                                <p className="text-white font-bold text-xl">{message.name}</p>
-                                                <p className="text-white/80 text-sm">{message.title}</p>
+                                            <div className="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-3 md:p-6 pt-10 md:pt-20">
+                                                <p className="text-white font-bold text-xs md:text-xl line-clamp-1">{message.name}</p>
+                                                <p className="text-white/80 text-[10px] md:text-sm line-clamp-1">{message.title}</p>
                                             </div>
                                         </div>
-                                        {/* Decorative Element - only on active */}
-                                        <div className={`absolute -z-10 top-10 -right-10 w-full h-full border-2 border-primary/20 rounded-2xl hidden md:block transition-opacity duration-500 ${isActive ? 'opacity-100' : 'opacity-0'}`} />
                                     </div>
 
-                                    {/* Text Side */}
-                                    <div className="order-1 md:order-1 relative w-full flex justify-center md:block">
-                                        {/* Letter Paper Container */}
+                                    {/* Text Side - Desktop: Left, Mobile: Left (Order 1) */}
+                                    <div className="order-1 md:order-1 relative w-full block">
+                                        {/* Letter Paper */}
                                         <div
                                             className={`
-                                                bg-[#fffdf5] w-full p-8 md:p-10 shadow-xl border border-stone-100 
-                                                relative mx-auto md:mx-0 max-w-lg md:max-w-none 
+                                                bg-[#fffdf5] w-full p-4 md:p-10 shadow-lg md:shadow-xl border border-stone-100 
+                                                relative mx-auto 
                                                 transition-transform duration-700 origin-center z-10
                                                 ${isActive ? 'rotate-1 md:rotate-2 hover:rotate-0' : 'rotate-0'}
                                             `}
                                             style={{ fontFamily: 'var(--font-dancing), cursive' }}
                                         >
-                                            <div className="text-stone-800 text-lg md:text-xl space-y-4 leading-relaxed">
-                                                <p className="font-bold text-2xl md:text-3xl text-primary/80 mb-4 not-italic">
+                                            <div className="text-stone-800 text-[10px] sm:text-xs md:text-xl space-y-2 md:space-y-4 leading-tight md:leading-relaxed">
+                                                <p className="font-bold text-sm md:text-3xl text-primary/80 mb-2 md:mb-4 not-italic">
                                                     {message.greeting}
                                                 </p>
 
                                                 {message.content.map((paragraph, idx) => (
-                                                    <p key={idx}>{paragraph}</p>
+                                                    <p key={idx} className="line-clamp-4 md:line-clamp-none">{paragraph}</p>
                                                 ))}
 
-                                                <div className="pt-6 mt-4 border-t border-stone-200/50">
+                                                <div className="pt-2 md:pt-6 mt-2 md:mt-4 border-t border-stone-200/50">
                                                     {message.closing && (
-                                                        <p className="font-bold text-xl md:text-2xl">{message.closing}</p>
+                                                        <p className="font-bold text-xs md:text-2xl">{message.closing}</p>
                                                     )}
                                                     <p className="text-stone-600">{message.signoff}</p>
-                                                    <p className="mt-2 font-heading font-bold text-lg not-italic text-primary">{message.name}</p>
-                                                    <p className="text-sm font-sans text-muted-foreground not-italic">{message.title}</p>
+                                                    {/* Scale signatures down */}
+                                                    <div className="mt-1 md:mt-2">
+                                                        <p className="font-heading font-bold text-xs md:text-lg not-italic text-primary">{message.name}</p>
+                                                        <p className="text-[9px] md:text-sm font-sans text-muted-foreground not-italic">{message.title}</p>
+                                                    </div>
                                                 </div>
                                             </div>
                                         </div>
