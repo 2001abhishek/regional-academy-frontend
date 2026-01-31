@@ -1,6 +1,6 @@
 "use client"
 
-import { Download, Star } from "lucide-react"
+import { Download, Briefcase } from "lucide-react"
 import Link from "next/link"
 import { getInstitutionsList } from "@/app/api/institutions"
 
@@ -14,7 +14,7 @@ export function CollegesSection() {
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6 md:mb-8">
           <div>
             <h2 className="font-heading text-xl md:text-2xl lg:text-3xl text-foreground">
-              Colleges & University's
+              Colleges & Universities
             </h2>
             <p className="text-sm md:text-base text-muted-foreground mt-1">
               Explore our Popular Colleges
@@ -33,7 +33,6 @@ export function CollegesSection() {
         {/* Grid - Responsive: 1 col mobile, 2 cols tablet, 3 cols desktop */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
           {colleges.map((item, index) => {
-            // Create link URL if slug exists
             const linkUrl = item.slug
               ? `/${item.country}/${item.type}/${item.slug}`
               : "#"
@@ -54,19 +53,18 @@ export function CollegesSection() {
                     className="w-full h-36 sm:h-40 md:h-48 object-cover transition-transform duration-500 ease-in-out group-hover:scale-110"
                   />
 
-                  {/* Download Button */}
+                  {/* Download Button - Gradient styling */}
                   <button
                     role="button"
                     onClick={(e) => {
                       e.preventDefault()
                       e.stopPropagation()
-                      // Add download logic here
                     }}
-                    className="absolute top-2 left-2 md:top-4 md:left-4 cursor-pointer flex items-center gap-2 md:gap-3 bg-secondary text-white text-xs md:text-sm lg:text-base font-medium px-2 md:px-3 py-1.5 md:py-2 rounded-md md:rounded-lg shadow-md hover:opacity-90 transition"
+                    className="absolute top-2 left-2 md:top-4 md:left-4 cursor-pointer flex items-center gap-2 md:gap-3 bg-gradient-to-br from-gray-900 via-indigo-950 to-primary text-white text-xs md:text-sm lg:text-base font-medium px-2 md:px-3 py-1.5 md:py-2 rounded-md md:rounded-lg shadow-md hover:opacity-90 transition"
                   >
                     <Download className="w-4 h-4 md:w-5 md:h-5" />
-                    <span className="hidden xs:inline sm:inline">Download Brochure</span>
-                    <span className="xs:hidden sm:hidden">Brochure</span>
+                    <span className="hidden sm:inline">Download Brochure</span>
+                    <span className="sm:hidden">Brochure</span>
                   </button>
 
                   {/* Overlay */}
@@ -97,21 +95,9 @@ export function CollegesSection() {
 
                   {/* Footer */}
                   <div className="flex items-center justify-between">
-                    <div className="flex items-center gap-1">
-                      <div className="flex gap-0.5">
-                        {Array.from({ length: 5 }).map((_, i) => (
-                          <Star
-                            key={i}
-                            className={`w-3 h-3 md:w-4 md:h-4 ${i < Math.floor(item.rating)
-                              ? "fill-primary text-primary"
-                              : "fill-muted text-muted"
-                              }`}
-                          />
-                        ))}
-                      </div>
-                      <span className="text-xs text-muted-foreground ml-1">
-                        {item.rating}
-                      </span>
+                    <div className="flex items-center gap-1.5 text-xs md:text-sm font-medium text-emerald-600 bg-emerald-50 px-2 py-1 rounded-full">
+                      <Briefcase className="w-3.5 h-3.5 md:w-4 md:h-4" />
+                      {item.salary}
                     </div>
 
                     <span className="text-xs md:text-sm font-medium text-primary hover:underline transition-colors">
