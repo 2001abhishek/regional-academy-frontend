@@ -7,7 +7,7 @@
             "students": "30,000+ Students",
             "image": "/popular-colleges/KIIT-UNIVERSITY.png",
             "slug": "kiit-university-bhubaneswar",
-            "rating": 4.3,
+            "salary": "Avg. 6-8 LPA",
             "country": "india",
             "type": "university"
         },
@@ -18,7 +18,7 @@
             "students": "25,000+ Students",
             "image": "/popular-colleges/SOA-UNIVERSITY.png",
             "slug": "soa-university-bhubaneswar",
-            "rating": 4.2,
+            "salary": "Avg. 4-6 LPA",
             "country": "india",
             "type": "university"
         },
@@ -29,7 +29,7 @@
             "students": "5,000+ Students",
             "image": "/popular-colleges/BIRLA-GLOBAL-UNIVERSITY.png",
             "slug": "",
-            "rating": 4.0,
+            "salary": "Avg. 5-7 LPA",
             "country": "india",
             "type": "university"
         },
@@ -40,7 +40,7 @@
             "students": "10,000+ Students",
             "image": "/popular-colleges/C-V-RAMANA-GLOBAL-UNIVERSITY.png",
             "slug": "",
-            "rating": 3.9,
+            "salary": "Avg. 4.5-6.5 LPA",
             "country": "india",
             "type": "university"
         },
@@ -51,7 +51,7 @@
             "students": "8,000+ Students",
             "image": "/popular-colleges/SILICON-UNIVERSITY.png",
             "slug": "",
-            "rating": 4.1,
+            "salary": "Avg. 5-8 LPA",
             "country": "india",
             "type": "university"
         },
@@ -62,7 +62,7 @@
             "students": "5,000+ Students",
             "image": "/popular-colleges/DRIMS-UNIVERSITY.png",
             "slug": "",
-            "rating": 3.8,
+            "salary": "Avg. 3.5-5 LPA",
             "country": "india",
             "type": "university"
         }
