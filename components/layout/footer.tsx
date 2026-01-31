@@ -15,13 +15,13 @@ export function Footer() {
 
           {/* About & Socials */}
           <div className="space-y-6">
-            <div className="mb-6">
+            <div className="mb-2">
               <Image
-                src="/trademarks/regional_academy_png.png"
+                src="/trademarks/regional_academy_illustrator.svg"
                 alt="Regional Academy Trademark"
                 width={150}
                 height={50}
-                className="h-10 w-auto object-contain"
+                className="h-40 w-auto object-contain"
               />
             </div>
 
