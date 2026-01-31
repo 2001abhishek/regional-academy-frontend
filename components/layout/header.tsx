@@ -17,7 +17,7 @@ const navItems = [
   { label: "Courses", href: "/courses", hasMegaMenu: true },
   { label: "Categories", href: "/categories" },
   { label: "Latest updates", href: "/news-blogs", hasMegaMenu: true },
-  { label: "About Us", href: "/about" },
+  { label: "About Us", href: "/about-regional-academy" },
 ]
 
 export function Header() {
