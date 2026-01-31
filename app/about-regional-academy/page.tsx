@@ -296,22 +296,6 @@ export default function AboutRegionalAcademy() {
             </section>
 
             {/* ================= CTA ================= */}
-            <section className="py-20 bg-primary text-primary-foreground text-center">
-                <div className="container mx-auto px-4">
-                    <h2 className="text-3xl md:text-4xl font-heading font-bold mb-6">Ready to start your journey?</h2>
-                    <p className="text-xl opacity-90 mb-8 max-w-2xl mx-auto">
-                        Let us effectively guide you towards your dream college and career.
-                    </p>
-                    <div className="flex justify-center gap-4">
-                        <Button size="lg" variant="secondary" className="shadow-lg hover:shadow-xl transition-shadow text-primary font-bold">
-                            Contact Us
-                        </Button>
-                        <Button size="lg" variant="outline" className="border-white text-white hover:bg-white/10">
-                            Explore Courses
-                        </Button>
-                    </div>
-                </div>
-            </section>
 
         </div>
     )
