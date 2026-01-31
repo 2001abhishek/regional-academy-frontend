@@ -1,4 +1,6 @@
 import Link from "next/link"
+import Image from "next/image"
+import { MapPin, Shield, FileText, Scale, HelpCircle } from "lucide-react"
 
 export function Footer() {
   return (
@@ -13,10 +15,23 @@ export function Footer() {
 
           {/* About & Socials */}
           <div className="space-y-6">
-            <h3 className="font-heading font-semibold text-xl mb-4 text-primary-foreground">About Regional Academy</h3>
-            <p className="text-white/70 text-sm leading-relaxed">
-              Regional Academy, Jagamara Road, Near Royal Enfield Showroom, Bhubaneswar, Odisha - 751030
-            </p>
+            <div className="mb-6">
+              <Image
+                src="/trademarks/regional_academy_png.png"
+                alt="Regional Academy Trademark"
+                width={150}
+                height={50}
+                className="h-10 w-auto object-contain"
+              />
+            </div>
+
+            <h3 className="font-heading font-semibold text-xl mb-4 text-primary-foreground">Main headquarters</h3>
+            <div className="flex gap-3 text-white/70 text-sm leading-relaxed">
+              <MapPin className="w-5 h-5 shrink-0 text-primary mt-1" />
+              <p>
+                Regional Academy, Jagamara Road, Near Royal Enfield Showroom, Bhubaneswar, Odisha - 751030
+              </p>
+            </div>
             <div className="flex items-center gap-3">
               {[
                 {
@@ -61,7 +76,9 @@ export function Footer() {
 
           {/* India Locations */}
           <div>
-            <h3 className="font-heading font-semibold text-xl mb-4 text-primary-foreground">India</h3>
+            <h3 className="font-heading font-semibold text-xl mb-4 text-primary-foreground flex items-center gap-2">
+              India <span>🇮🇳</span>
+            </h3>
             <div className="space-y-4 text-sm text-white/70">
               <div className="space-y-1">
                 <p className="font-bold text-white">Bengaluru</p>
@@ -84,7 +101,9 @@ export function Footer() {
 
           {/* Saudi Arabia Locations */}
           <div>
-            <h3 className="font-heading font-semibold text-xl mb-4 text-primary-foreground">Saudi Arabia</h3>
+            <h3 className="font-heading font-semibold text-xl mb-4 text-primary-foreground flex items-center gap-2">
+              Saudi Arabia <span>🇸🇦</span>
+            </h3>
             <div className="space-y-4 text-sm text-white/70">
               <div className="space-y-1">
                 <p className="font-bold text-white">Riyadh</p>
@@ -101,11 +120,16 @@ export function Footer() {
           <div>
             <h3 className="font-heading font-semibold text-xl mb-4 text-primary-foreground">Information</h3>
             <ul className="space-y-3 text-sm text-white/70">
-              {["Privacy policy", "Terms & conditions", "Legal", "FAQ's"].map((item) => (
-                <li key={item}>
+              {[
+                { name: "Privacy policy", icon: Shield },
+                { name: "Terms & conditions", icon: FileText },
+                { name: "Legal", icon: Scale },
+                { name: "FAQ's", icon: HelpCircle },
+              ].map((item) => (
+                <li key={item.name}>
                   <Link href="#" className="hover:text-primary transition-colors flex items-center gap-2">
-                    <span className="w-1.5 h-1.5 rounded-full bg-white/20"></span>
-                    {item}
+                    <item.icon className="w-4 h-4 text-white/50" />
+                    {item.name}
                   </Link>
                 </li>
               ))}
