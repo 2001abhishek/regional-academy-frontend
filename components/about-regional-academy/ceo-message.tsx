@@ -1,0 +1,168 @@
+"use client"
+
+import { useState } from "react"
+import Image from "next/image"
+import { ChevronLeft, ChevronRight } from "lucide-react"
+import { Button } from "@/components/ui/button"
+
+const messages = [
+    {
+        name: "Sanjay Kumar Sahoo",
+        title: "CEO, Regional Academy",
+        image: "/about/sanjay_kumar_sahoo.jpeg",
+        content: [
+            "Before you set sail on your career journey, I urge you to once visit Regional Academy. Our doors are open, waiting to welcome you with personalized guidance and tailored solutions.",
+            "At Regional Academy, we don't just map out careers; we sculpt them. Our team of experts is dedicated to understanding your aspirations, charting your course, and steering you toward success.",
+            "So, before you take the plunge into the unknown, drop by Regional Academy. Let us be your compass in the sea of career possibilities."
+        ],
+        greeting: "Dear Future Student,",
+        closing: "See you soon!",
+        signoff: "Warm regards,"
+    },
+    {
+        name: "Ankita Singh",
+        title: "Managing Director, Regional Academy",
+        image: "/about/ankita_singh.jpeg",
+        content: [
+            "Your career is more than just a destination—it’s a journey shaped by the right decisions at the right time. At Regional Academy, we believe every student deserves clarity, confidence, and direction before taking the next big step.",
+            "I warmly invite you to visit Regional Academy and experience our student-first approach. We take the time to listen, understand your goals, and provide guidance that is practical, personalized, and future-ready.",
+            "Our mission is simple: to empower you with the right knowledge and mentorship so you can move forward with confidence. Before you make a life-changing choice, let us help you see the bigger picture.",
+            "We look forward to welcoming you soon."
+        ],
+        greeting: "Dear Future Student,",
+        closing: "",
+        signoff: "Warm regards,"
+    }
+]
+
+export function CeoMessage() {
+    const [currentIndex, setCurrentIndex] = useState(0)
+    const currentMessage = messages[currentIndex]
+
+    const nextMessage = () => {
+        setCurrentIndex((prev) => (prev + 1) % messages.length)
+    }
+
+    const prevMessage = () => {
+        setCurrentIndex((prev) => (prev - 1 + messages.length) % messages.length)
+    }
+
+    return (
+        <section className="py-16 md:py-24 bg-white relative overflow-hidden">
+            {/* Buttons Absolute Left/Right - Outside the slider */}
+            <button
+                onClick={prevMessage}
+                className="absolute left-2 md:left-8 top-1/2 -translate-y-1/2 z-30 w-12 h-12 flex items-center justify-center rounded-full bg-white/20 hover:bg-white/40 border border-black/10 backdrop-blur-md shadow-lg transition-all text-stone-800 hover:scale-110"
+                aria-label="Previous"
+            >
+                <ChevronLeft className="h-6 w-6" />
+            </button>
+            <button
+                onClick={nextMessage}
+                className="absolute right-2 md:right-8 top-1/2 -translate-y-1/2 z-30 w-12 h-12 flex items-center justify-center rounded-full bg-white/20 hover:bg-white/40 border border-black/10 backdrop-blur-md shadow-lg transition-all text-stone-800 hover:scale-110"
+                aria-label="Next"
+            >
+                <ChevronRight className="h-6 w-6" />
+            </button>
+
+            <div className="w-full">
+                <style jsx>{`
+                    .carousel-track {
+                        --slide-w: 92vw;
+                        --gap: 1rem;
+                    }
+                    @media (min-width: 768px) {
+                        .carousel-track {
+                            --slide-w: 80vw;
+                            --gap: 2rem;
+                        }
+                    }
+                    @media (min-width: 1280px) {
+                         .carousel-track {
+                            --slide-w: 70vw; 
+                         }
+                    }
+                `}</style>
+
+                <div
+                    className="flex gap-4 md:gap-8 carousel-track transition-transform duration-700 ease-[cubic-bezier(0.25,1,0.5,1)]"
+                    style={{
+                        transform: `translateX(calc((100% - var(--slide-w)) / 2 - ${currentIndex} * (var(--slide-w) + var(--gap))))`
+                    }}
+                >
+                    {messages.map((message, index) => {
+                        const isActive = index === currentIndex
+                        return (
+                            <div
+                                key={index}
+                                className={`
+                                    shrink-0 w-[92vw] md:w-[80vw] xl:w-[70vw] 
+                                    transition-all duration-700
+                                    ${isActive ? "scale-100 opacity-100 blur-0" : "scale-95 opacity-40 blur-[1px]"}
+                                `}
+                            >
+                                <div className="grid grid-cols-2 gap-3 md:gap-12 items-center">
+                                    {/* Image Side - Desktop: Right, Mobile: Right (Order 2) */}
+                                    <div className="relative order-2 md:order-2 group">
+                                        <div className="relative h-[240px] md:h-[500px] w-full rounded-xl md:rounded-2xl overflow-hidden shadow-lg md:shadow-2xl border-2 md:border-4 border-white transition-all duration-500">
+                                            <Image
+                                                src={message.image}
+                                                alt={message.name}
+                                                fill
+                                                className="object-cover object-top"
+                                                priority={isActive}
+                                            />
+                                            <div className="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-3 md:p-6 pt-10 md:pt-20">
+                                                <p className="text-white font-bold text-xs md:text-xl line-clamp-1">{message.name}</p>
+                                                <p className="text-white/80 text-[10px] md:text-sm line-clamp-1">{message.title}</p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    {/* Text Side - Desktop: Left, Mobile: Left (Order 1) */}
+                                    <div className="order-1 md:order-1 relative w-full block">
+                                        {/* Letter Paper */}
+                                        <div
+                                            className={`
+                                                bg-[#fffdf5] w-full p-4 md:p-10 shadow-lg md:shadow-xl border border-stone-100 
+                                                relative mx-auto 
+                                                transition-transform duration-700 origin-center z-10
+                                                ${isActive ? 'rotate-1 md:rotate-2 hover:rotate-0' : 'rotate-0'}
+                                            `}
+                                            style={{ fontFamily: 'var(--font-dancing), cursive' }}
+                                        >
+                                            <div className="text-stone-800 text-[10px] sm:text-xs md:text-xl space-y-2 md:space-y-4 leading-tight md:leading-relaxed">
+                                                <p className="font-bold text-sm md:text-3xl text-primary/80 mb-2 md:mb-4 not-italic">
+                                                    {message.greeting}
+                                                </p>
+
+                                                {message.content.map((paragraph, idx) => (
+                                                    <p key={idx} className="line-clamp-4 md:line-clamp-none">{paragraph}</p>
+                                                ))}
+
+                                                <div className="pt-2 md:pt-6 mt-2 md:mt-4 border-t border-stone-200/50">
+                                                    {message.closing && (
+                                                        <p className="font-bold text-xs md:text-2xl">{message.closing}</p>
+                                                    )}
+                                                    <p className="text-stone-600">{message.signoff}</p>
+                                                    {/* Scale signatures down */}
+                                                    <div className="mt-1 md:mt-2">
+                                                        <p className="font-heading font-bold text-xs md:text-lg not-italic text-primary">{message.name}</p>
+                                                        <p className="text-[9px] md:text-sm font-sans text-muted-foreground not-italic">{message.title}</p>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        {/* Backing paper effect */}
+                                        <div className={`absolute top-0 left-0 w-full h-full bg-white border border-stone-200 shadow-sm -rotate-2 scale-[1.02] -z-10 rounded-sm transition-opacity duration-500 ${isActive ? 'opacity-100' : 'opacity-0'}`} />
+                                    </div>
+                                </div>
+                            </div>
+                        )
+                    })}
+                </div>
+            </div>
+        </section>
+    )
+}

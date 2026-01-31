@@ -3,7 +3,6 @@ import { StatsSection } from "@/components/home/stats-section"
 import { CategoriesSection } from "@/components/home/categories-section"
 import { CollegesSection } from "@/components/home/Colleges-and-university"
 import { StudyPlace } from "@/components/home/study-place"
-import { WhyRegionalAcademy } from "@/components/home/WhyRegionalAcademy"
 import    Subscribe  from "@/components/home/subscribe"
 import { AdmissionGuide } from "@/components/home/admission-guide"
 import { NewsBlogs } from "@/components/home/news-blogs"
@@ -22,7 +21,6 @@ export default function HomePage() {
             <CompareColleges />
             <CareerPlacements />
             <Subscribe />
-            <WhyRegionalAcademy/>        
             <AdmissionGuide />
             <StudentsReview />
             <NewsBlogs />
