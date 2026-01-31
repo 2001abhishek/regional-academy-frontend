@@ -80,6 +80,21 @@ const LocationsMap = dynamic(() => import("@/components/locations-map/locations-
     ),
 })
 
+// Helper component for Office Details rows
+function ContactItem({ icon: Icon, title, children }: { icon: any, title: string, children: React.ReactNode }) {
+    return (
+        <div className="flex items-start gap-4">
+            <div className="bg-primary/10 p-3 rounded-full shrink-0">
+                <Icon className="text-primary h-5 w-5" />
+            </div>
+            <div>
+                <p className="font-semibold text-foreground mb-1">{title}</p>
+                {children}
+            </div>
+        </div>
+    )
+}
+
 export default function GetFreeCounsellingPage() {
     const [selectedLocId, setSelectedLocId] = useState("noida")
     const currentLocation = OFFICE_LOCATIONS.find(l => l.id === selectedLocId) || OFFICE_LOCATIONS[0]
@@ -118,61 +133,37 @@ export default function GetFreeCounsellingPage() {
                         </Select>
 
                         {/* Bottom Section - Office Details */}
-                        <div className="w-full grid md:grid-cols-2 gap-8 items-start">
+                        <div className="w-full grid grid-cols-1 md:grid-cols-2 gap-8 items-start">
                             {/* Office Location Card */}
-                            <div className="bg-white p-8 rounded-2xl shadow-card border border-border hover:shadow-card-highlight transition-shadow duration-300 h-full">
+                            <div className="bg-white p-6 md:p-8 rounded-2xl shadow-card border border-border hover:shadow-card-highlight transition-shadow duration-300 h-full">
                                 <div className="flex items-center justify-between mb-6">
-                                    <h3 className="text-2xl font-bold text-foreground font-heading flex items-center gap-2">
-                                        <MapPin className="text-primary h-6 w-6" />
+                                    <h3 className="text-xl md:text-2xl font-bold text-foreground font-heading flex items-center gap-2">
+                                        <MapPin className="text-primary h-5 w-5 md:h-6 md:w-6" />
                                         Our Office
                                     </h3>
                                 </div>
 
                                 <div className="space-y-6">
-                                    <div className="flex items-start gap-4">
-                                        <div className="bg-primary/10 p-3 rounded-full shrink-0">
-                                            <MapPin className="text-primary h-5 w-5" />
-                                        </div>
-                                        <div>
-                                            <p className="font-semibold text-foreground mb-1">{currentLocation.name}</p>
-                                            <p className="text-muted-foreground leading-relaxed">
-                                                {currentLocation.address}
-                                            </p>
-                                        </div>
-                                    </div>
+                                    <ContactItem icon={MapPin} title={currentLocation.name}>
+                                        <p className="text-muted-foreground leading-relaxed text-sm md:text-base">
+                                            {currentLocation.address}
+                                        </p>
+                                    </ContactItem>
 
-                                    <div className="flex items-start gap-4">
-                                        <div className="bg-primary/10 p-3 rounded-full shrink-0">
-                                            <Phone className="text-primary h-5 w-5" />
-                                        </div>
-                                        <div>
-                                            <p className="font-semibold text-foreground mb-1">Phone</p>
-                                            <p className="text-muted-foreground">{currentLocation.phone}</p>
-                                            <p className="text-muted-foreground">{currentLocation.altPhone}</p>
-                                        </div>
-                                    </div>
+                                    <ContactItem icon={Phone} title="Phone">
+                                        <p className="text-muted-foreground text-sm md:text-base">{currentLocation.phone}</p>
+                                        <p className="text-muted-foreground text-sm md:text-base">{currentLocation.altPhone}</p>
+                                    </ContactItem>
 
-                                    <div className="flex items-start gap-4">
-                                        <div className="bg-primary/10 p-3 rounded-full shrink-0">
-                                            <Mail className="text-primary h-5 w-5" />
-                                        </div>
-                                        <div>
-                                            <p className="font-semibold text-foreground mb-1">Email</p>
-                                            <p className="text-muted-foreground">{currentLocation.email}</p>
-                                            <p className="text-muted-foreground">support@regionalacademy.com</p>
-                                        </div>
-                                    </div>
+                                    <ContactItem icon={Mail} title="Email">
+                                        <p className="text-muted-foreground text-sm md:text-base">{currentLocation.email}</p>
+                                        <p className="text-muted-foreground text-sm md:text-base">support@regionalacademy.com</p>
+                                    </ContactItem>
 
-                                    <div className="flex items-start gap-4">
-                                        <div className="bg-primary/10 p-3 rounded-full shrink-0">
-                                            <Clock className="text-primary h-5 w-5" />
-                                        </div>
-                                        <div>
-                                            <p className="font-semibold text-foreground mb-1">Working Hours</p>
-                                            <p className="text-muted-foreground">Mon - Sat: 9:00 AM - 6:00 PM</p>
-                                            <p className="text-muted-foreground">Sunday: Closed</p>
-                                        </div>
-                                    </div>
+                                    <ContactItem icon={Clock} title="Working Hours">
+                                        <p className="text-muted-foreground text-sm md:text-base">Mon - Sat: 9:00 AM - 6:00 PM</p>
+                                        <p className="text-muted-foreground text-sm md:text-base">Sunday: Closed</p>
+                                    </ContactItem>
                                 </div>
                             </div>
 
