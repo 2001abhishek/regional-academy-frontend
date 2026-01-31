@@ -5,6 +5,7 @@ import Link from "next/link"
 import { X, ChevronDown } from "lucide-react"
 import { examCategories, popularExams } from "./exams/exams-mega-menu"
 import { courseCategories, popularCourses } from "./courses/courses-menu"
+import { latestUpdates } from "./latest-updates/latest-updates-exams-mega-menu"
 import { Button } from "@/components/ui/button"
 
 interface MobileMenuProps {
@@ -106,6 +107,32 @@ export function MobileMenu({ isOpen, onClose, navItems }: MobileMenuProps) {
         </div>
     )
 
+    const renderLatestUpdatesContent = () => (
+        <div className="pl-4 pb-4 space-y-4">
+            <h4 className="text-sm font-semibold text-[#252641] mb-2">Recent News</h4>
+            <div className="flex flex-col gap-3">
+                {latestUpdates.map((item, index) => (
+                    <Link
+                        key={index}
+                        href={item.link}
+                        onClick={onClose}
+                        className="block group bg-muted/30 p-3 rounded-lg border border-border/50 hover:bg-muted transition-colors"
+                    >
+                        <h5 className="font-semibold text-sm text-foreground mb-1 line-clamp-2 leading-tight">
+                            {item.title}
+                        </h5>
+                        <p className="text-xs text-muted-foreground line-clamp-1">
+                            {item.date} • {item.category}
+                        </p>
+                    </Link>
+                ))}
+            </div>
+            <Link href="/news" onClick={onClose} className="block text-sm font-medium text-primary hover:underline mt-2">
+                View All Updates
+            </Link>
+        </div>
+    )
+
     return (
         <>
             {/* Overlay */}
@@ -146,6 +173,7 @@ export function MobileMenu({ isOpen, onClose, navItems }: MobileMenuProps) {
                                             <>
                                                 {item.label === "Exams" && renderExamsContent()}
                                                 {item.label === "Courses" && renderCoursesContent()}
+                                                {item.label === "Latest updates" && renderLatestUpdatesContent()}
                                             </>
                                         )}
                                     </div>
