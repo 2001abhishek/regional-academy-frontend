@@ -8,7 +8,7 @@ import { Card } from "@/components/ui/card"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover"
 import { Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from "@/components/ui/command"
-import { Check, ChevronsUpDown, Download, Briefcase, MapPin, Clock, Users } from "lucide-react"
+import { Check, ChevronsUpDown, Briefcase, MapPin, Clock, Users } from "lucide-react"
 import { cn } from "@/lib/utils"
 
 // Data
@@ -100,7 +100,7 @@ export default function CompareColleges() {
           className="relative z-10 w-full bg-card/90 backdrop-blur-xl rounded-[24px] md:rounded-[40px] border-0 p-6 md:p-8 lg:p-12 mb-12 md:mb-16 lg:mb-20"
           style={{ boxShadow: "var(--shadow-card-highlight)" }}
         >
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8 items-end">
             {/* College 1 */}
             <div className="space-y-2 md:space-y-3">
               <Label className={labelClass}>College 1</Label>
@@ -137,16 +137,20 @@ export default function CompareColleges() {
                 </SelectContent>
               </Select>
             </div>
-          </div>
 
-          <p className="mt-6 text-center text-xs md:text-sm text-muted-foreground font-poppins">
-            Step 1: Select colleges → Step 2: Choose course → Step 3: Compare
-          </p>
+            {/* Compare Button */}
+            <Button
+              disabled={!ready}
+              className={`!h-12 md:!h-14 rounded-xl md:rounded-2xl w-full text-base md:text-lg font-semibold transition-all duration-300 ${ready ? "bg-gradient-to-r from-primary to-secondary shadow-lg hover:scale-[1.02]" : "opacity-40 cursor-not-allowed"}`}
+            >
+              Compare
+            </Button>
+          </div>
         </Card>
 
         {/* College Cards Preview */}
         {(college1 || college2) && (
-          <div className={`relative grid gap-8 md:gap-12 lg:gap-20 items-start mb-12 md:mb-16 lg:mb-20 ${college1 && college2 ? "md:grid-cols-[1fr_auto_1fr]" : "grid-cols-1 place-items-center"}`}>
+          <div className={`relative grid gap-8 md:gap-12 lg:gap-20 items-start ${college1 && college2 ? "md:grid-cols-[1fr_auto_1fr]" : "grid-cols-1 place-items-center"}`}>
             {college1 && <CollegeCard data={colleges.find(c => c.value === college1)!} />}
             {college1 && college2 && (
               <div className="hidden md:flex items-center justify-center mt-32">
@@ -158,17 +162,6 @@ export default function CompareColleges() {
             {college2 && <CollegeCard data={colleges.find(c => c.value === college2)!} />}
           </div>
         )}
-
-        {/* Compare Button */}
-        <div className="flex justify-center">
-          <Button
-            disabled={!ready}
-            size="lg"
-            className={`h-12 md:h-14 lg:h-16 px-8 md:px-12 lg:px-20 rounded-full text-base md:text-lg lg:text-xl font-semibold transition-all duration-300 ${ready ? "bg-gradient-to-r from-primary to-secondary shadow-2xl hover:scale-[1.04]" : "opacity-40 cursor-not-allowed"}`}
-          >
-            Compare Colleges →
-          </Button>
-        </div>
       </div>
     </section>
   )
@@ -232,12 +225,6 @@ function CollegeCard({ data }: { data: typeof colleges[0] }) {
             className="object-cover transition-transform duration-700 ease-in-out group-hover:scale-110"
           />
         </div>
-
-        {/* Download Brochure Button */}
-        <button className="absolute top-3 left-3 flex items-center gap-2 bg-gradient-to-br from-gray-900 via-indigo-950 to-primary text-white text-xs font-medium px-3 py-1.5 rounded-lg shadow-md hover:opacity-90 transition">
-          <Download className="w-3.5 h-3.5" />
-          <span>Brochure</span>
-        </button>
 
         <div className="absolute inset-0 bg-black/10 opacity-0 group-hover:opacity-100 transition duration-300" />
       </div>
