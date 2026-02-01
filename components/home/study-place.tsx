@@ -102,9 +102,9 @@ export function StudyPlace() {
                 <div className="absolute bottom-0 left-0 w-full h-[35%] bg-primary/60" />
 
                 {/* ICON + TEXT (LEFT) */}
-                <div className="absolute bottom-4 left-4 z-10 flex flex-col items-start gap-2 text-primary-foreground">
-                  <div className="w-11 h-11 rounded-full bg-primary flex items-center justify-center border-[3px] border-white/15">
-                    <Landmark className="w-5 h-5" />
+                <div className="absolute bottom-7 left-4 z-10 flex flex-col items-start gap-2 text-primary-foreground">
+                  <div className="w-12 h-12 rounded-full bg-primary flex items-center justify-center border-[3px] border-white/15">
+                    <Landmark className="w-6 h-6" />
                   </div>
                   <span className="text-lg font-medium">
                     {item.name}

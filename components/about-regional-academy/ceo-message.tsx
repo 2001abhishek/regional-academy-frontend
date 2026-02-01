@@ -8,28 +8,29 @@ import { Button } from "@/components/ui/button"
 const messages = [
     {
         name: "Sanjay Kumar Sahoo",
-        title: "CEO, Regional Academy",
+        title: "Managing Director, Regional Academy",
         image: "/about/sanjay_kumar_sahoo.jpeg",
         content: [
-            "Before you set sail on your career journey, I urge you to once visit Regional Academy. Our doors are open, waiting to welcome you with personalized guidance and tailored solutions.",
-            "At Regional Academy, we don't just map out careers; we sculpt them. Our team of experts is dedicated to understanding your aspirations, charting your course, and steering you toward success.",
-            "So, before you take the plunge into the unknown, drop by Regional Academy. Let us be your compass in the sea of career possibilities."
+            "Education is the foundation of every individual’s life and career. While courage and enthusiasm give us strength, it is knowledge that shapes our direction and leads us towards lasting success.",
+            "With over 15 years in the education field and since founding Regional Academy in 2015, my journey has been full of learning — through mistakes, challenges, and achievements. Every experience has taught me how to serve students better, with honesty, responsibility, and dedication.",
+            "I believe that with clear intentions, hard work, and strong faith, anything is possible. When your goals are true, the path always opens.",
+            "Our priority is always our students and their future. We work with respect, care, and commitment — for every learner, every family, and every dream."
         ],
-        greeting: "Dear Future Student,",
-        closing: "See you soon!",
+        greeting: "Message from the Managing Director:",
+        closing: "Together, let us build meaningful success.",
         signoff: "Warm regards,"
     },
     {
         name: "Ankita Singh",
-        title: "Managing Director, Regional Academy",
+        title: "Director, Regional Academy",
         image: "/about/ankita_singh.jpeg",
         content: [
-            "Your career is more than just a destination—it’s a journey shaped by the right decisions at the right time. At Regional Academy, we believe every student deserves clarity, confidence, and direction before taking the next big step.",
-            "I warmly invite you to visit Regional Academy and experience our student-first approach. We take the time to listen, understand your goals, and provide guidance that is practical, personalized, and future-ready.",
-            "Our mission is simple: to empower you with the right knowledge and mentorship so you can move forward with confidence. Before you make a life-changing choice, let us help you see the bigger picture.",
-            "We look forward to welcoming you soon."
+            "At Regional Academy, every student matters — not just as a learner, but as an individual with goals, challenges, and potential.",
+            "We understand how confusing and demanding academic and career decisions can be. That is why our institution is built on honesty, responsibility, and genuine guidance. We strongly believe that no student should ever be misled or left without the right support.",
+            "Our focus goes beyond admissions. We work to build confidence, clarity, and strong foundations for long-term success. Watching students overcome doubts and grow into capable individuals is what truly motivates our work.",
+            "As Director, I remain personally involved in maintaining our standards, values, and ethics. My commitment is simple — to guide every student with transparency, sincerity, and their best interest at heart."
         ],
-        greeting: "Dear Future Student,",
+        greeting: "Message from the Director:",
         closing: "",
         signoff: "Warm regards,"
     }
