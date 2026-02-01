@@ -5,11 +5,11 @@ import { ForeignUniversities } from "@/components/home/study-abroad/foreign-univ
 // Shared components from home
 import { StatsSection } from "@/components/home/stats-section"
 import { CategoriesSection } from "@/components/home/categories-section"
-import { Subscribe } from "@/components/home/subscribe"
+import Subscribe from "@/components/home/subscribe"
 import { AdmissionGuide } from "@/components/home/admission-guide"
 import { NewsBlogs } from "@/components/home/news-blogs"
 import { CareerPlacements } from "@/components/home/career-placements"
-import CompareColleges from "@/components/home/compare-colleges"
+
 export default function StudyAbroad() {
     
     return (
@@ -24,7 +24,6 @@ export default function StudyAbroad() {
             <CareerPlacements />
             <Subscribe />
             <AdmissionGuide />
-            <CompareColleges />
             <NewsBlogs />
         </>
     )
