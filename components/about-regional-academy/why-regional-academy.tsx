@@ -6,7 +6,7 @@ const items = [
     title: "Expert Counselors",
     desc: "Get one-on-one guidance from experienced professionals who understand your goals and map out the perfect career path for you.",
     icon: GraduationCap,
-    image: "/about/Coach-cuate.svg",
+    image: "/about/Experts-pana.svg",
     color: "bg-blue-50 dark:bg-blue-900/10",
     borderColor: "border-blue-100 dark:border-blue-800"
   },
@@ -22,7 +22,7 @@ const items = [
     title: "End-to-End Support",
     desc: "From initial counselling to admission confirmation and beyond — we handle every step of the process so you can focus on learning.",
     icon: RefreshCcw,
-    image: "/about/Experts-pana.svg",
+    image: "/about/Coach-cuate.svg",
     color: "bg-teal-50 dark:bg-teal-900/10",
     borderColor: "border-teal-100 dark:border-teal-800"
   },
