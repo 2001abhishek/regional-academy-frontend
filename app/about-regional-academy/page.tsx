@@ -4,7 +4,7 @@ import { AboutHero } from "@/components/about-regional-academy/about-hero"
 import { CeoMessage } from "@/components/about-regional-academy/ceo-message"
 import { GrowthTrackRecord } from "@/components/about-regional-academy/growth-track-record"
 import { MissionVision } from "@/components/about-regional-academy/mission-vision"
-import { Partners } from "@/components/about-regional-academy/partners"
+import Partners from "@/components/about-regional-academy/partners"
 import { CoreValues } from "@/components/about-regional-academy/core-values"
 import { WhyRegionalAcademy } from "@/components/about-regional-academy/why-regional-academy"
 
