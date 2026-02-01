@@ -1,32 +1,34 @@
 "use client"
 
 import Image from "next/image"
-import { Badge } from "@/components/ui/badge"
 
 export function AboutHero() {
     return (
-        <section className="relative py-20 md:py-32 overflow-hidden border-b border-border">
+        <section className="relative h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden border-b border-white/10">
             {/* Background Image & Overlay */}
             <div className="absolute inset-0 z-0">
                 <Image
                     src="/about/about-section-banner.png"
                     alt="About Regional Academy"
                     fill
-                    className="object-cover blur-[2px]"
+                    className="object-cover"
                     priority
                 />
-                <div className="absolute inset-0 bg-black/60" />
+                {/* Gradient Overlay for better text readability and premium feel */}
+                <div className="absolute inset-0 bg-gradient-to-b  via-slate-900/70 to-slate-900/90" />
             </div>
 
-            <div className="container mx-auto px-4 relative z-10 text-center text-white">
-                <Badge className="mb-6 px-4 py-1.5 text-sm font-medium bg-white/10 text-white hover:bg-white/20 transition-colors border-white/20 backdrop-blur-sm">
-                    Empowering Futures Since 2015
-                </Badge>
-                <h1 className="text-4xl md:text-6xl font-bold font-heading text-primary mb-6 leading-tight drop-shadow-md">
-                    About <span className="text-primary-foreground">Regional Academy</span>
+            <div className="container mx-auto px-4 relative z-10 text-center">
+              
+
+                {/* Main Heading */}
+                <h1 className="text-5xl md:text-7xl font-bold font-heading text-white mb-6 leading-tight tracking-tight drop-shadow-xl">
+                    About <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-blue-400">Regional Academy</span>
                 </h1>
-                <p className="text-lg md:text-xl text-white/90 max-w-3xl mx-auto leading-relaxed drop-shadow-sm font-medium">
-                    A trusted partner in shaping bright futures. We navigate your educational journey with personalized guidance and tailored solutions.
+
+                {/* Description */}
+                <p className="text-lg md:text-xl text-slate-300 max-w-3xl mx-auto leading-relaxed font-light">
+                    A trusted partner in shaping bright futures. We navigate your educational journey with <span className="text-white font-medium">personalized guidance</span> and <span className="text-white font-medium">tailored solutions</span>.
                 </p>
             </div>
         </section>
