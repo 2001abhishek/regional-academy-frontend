@@ -1,5 +1,7 @@
 import { ArrowUpRight } from "lucide-react"
 
+import Link from "next/link"
+
 export function CategoriesSection() {
   const categories = [
     { name: "Management", colleges: 42, image: "/management-img.png" },
@@ -21,7 +23,7 @@ export function CategoriesSection() {
             <p className="text-muted-foreground mt-1">Explore our Popular Categories</p>
           </div>
           <button role="button" type="button" className="heading-button border-foreground hover:border-primary text-foreground hover:text-white transition-colors">
-            All Categories
+            <Link href="/categories">All Categories</Link>
           </button>
         </div>
 

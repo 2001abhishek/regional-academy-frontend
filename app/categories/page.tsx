@@ -4,15 +4,22 @@ import { ArrowUpRight } from "lucide-react"
 import Link from "next/link"
 
 const categoriesWithCourses = [
-    { name: "Engineering", image: "/engineering-img.png", count: "50+" },
-    { name: "Law", image: "/law-img.png", count: "30+" },
-    { name: "Agriculture", image: "/agriculture-img.png", count: "25+" },
-    { name: "Medical", image: "/medical-img.png", count: "40+" },
-    { name: "Design", image: "/humanities-img.png", count: "20+" }, // Fallback image
-    { name: "Mass Communication & Media", image: "/mass-communication-img.png", count: "35+" },
-    { name: "Management", image: "/management-img.png", count: "60+" },
-    { name: "Architecture", image: "/engineering-img.png", count: "15+" }, // Fallback image
-    { name: "Vocational & Skill-Based", image: "/hospitality-img.png", count: "45+" }, // Fallback image
+    { name: "Engineering", image: "/engineering-img.png", count: "1200+" },
+    { name: "Management", image: "/management-img.png", count: "1500+" },
+    { name: "Medical", image: "/medical-img.png", count: "600+" },
+    { name: "Law", image: "/law-img.png", count: "400+" },
+    { name: "Computer Applications", image: "/engineering-img.png", count: "800+" },
+    { name: "Pharmacy", image: "/medical-img.png", count: "350+" },
+    { name: "Agriculture", image: "/agriculture-img.png", count: "200+" },
+    { name: "Mass Communication", image: "/mass-communication-img.png", count: "150+" },
+    { name: "Hospitality & Travel", image: "/hospitality-img.png", count: "250+" },
+    { name: "Humanities & Social Sciences", image: "/humanities-img.png", count: "500+" },
+    { name: "Commerce & Banking", image: "/management-img.png", count: "900+" },
+    { name: "Architecture", image: "/engineering-img.png", count: "100+" },
+    { name: "Design", image: "/humanities-img.png", count: "180+" },
+    { name: "Education & Teaching", image: "/humanities-img.png", count: "450+" },
+    { name: "Paramedical", image: "/medical-img.png", count: "300+" },
+    { name: "Vocational Courses", image: "/hospitality-img.png", count: "120+" },
 ]
 
 export default function CategoriesPage() {
