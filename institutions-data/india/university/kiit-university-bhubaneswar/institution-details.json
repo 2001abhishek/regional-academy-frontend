@@ -1,0 +1,160 @@
+{
+    "slug": "kiit-university-bhubaneswar",
+    "country": "india",
+    "type": "university",
+    "name": "KIIT University",
+    "fullTitle": "KIIT University Bhubaneswar Admission 2026: Dates, Courses, Applications Process & Fees",
+    "logo": "/institutions/kiit-logo.png",
+    "rating": 4.3,
+    "totalReviews": 2850,
+    "location": "Bhubaneswar, Odisha",
+    "established": "1992",
+    "totalStudents": "30000+ Students",
+    "affiliation": "UGC, NAAC A++ Accredited",
+    "nirf_rank": "36 (Overall)",
+    "description": "KIIT (Kalinga Institute of Industrial Technology) is a deemed university located in Bhubaneswar, Odisha. Established in 1992, KIIT has grown to become one of India's leading universities offering quality education across engineering, management, medical sciences, law, and various other disciplines.",
+    "highlights": [
+        "NAAC A++ Accredited University",
+        "NIRF Ranking 36 (Overall 2023)",
+        "30,000+ Students from 65+ Countries",
+        "Excellent Placement Record - Average Package 6.5 LPA",
+        "500+ Global Partner Universities",
+        "100% Placement Assistance"
+    ],
+    "courses": [
+        {
+            "name": "B.Tech",
+            "duration": "4 Years",
+            "seats": "5000+",
+            "fee": "₹3,15,000/year",
+            "specializations": [
+                "Computer Science & Engineering",
+                "Electronics & Communication Engineering",
+                "Mechanical Engineering",
+                "Civil Engineering",
+                "Information Technology",
+                "Electrical Engineering"
+            ]
+        },
+        {
+            "name": "MBA",
+            "duration": "2 Years",
+            "seats": "360",
+            "fee": "₹4,80,000/year",
+            "specializations": [
+                "Marketing",
+                "Finance",
+                "Human Resource",
+                "Operations",
+                "Business Analytics"
+            ]
+        },
+        {
+            "name": "BBA",
+            "duration": "3 Years",
+            "seats": "240",
+            "fee": "₹1,95,000/year",
+            "specializations": []
+        },
+        {
+            "name": "M.Tech",
+            "duration": "2 Years",
+            "seats": "500+",
+            "fee": "₹1,80,000/year",
+            "specializations": [
+                "Computer Science",
+                "VLSI Design",
+                "Thermal Engineering",
+                "Structural Engineering"
+            ]
+        }
+    ],
+    "admissions": {
+        "process": [
+            {
+                "step": 1,
+                "title": "Online Application",
+                "description": "Fill the KIITEE application form online at kiit.ac.in"
+            },
+            {
+                "step": 2,
+                "title": "Entrance Exam",
+                "description": "Appear for KIITEE (KIIT Entrance Examination) or JEE Main"
+            },
+            {
+                "step": 3,
+                "title": "Counseling",
+                "description": "Attend online counseling based on rank"
+            },
+            {
+                "step": 4,
+                "title": "Document Verification",
+                "description": "Submit all required documents for verification"
+            },
+            {
+                "step": 5,
+                "title": "Fee Payment",
+                "description": "Pay the admission fee to confirm your seat"
+            }
+        ],
+        "importantDates": [
+            {
+                "event": "Application Start",
+                "date": "December 2025"
+            },
+            {
+                "event": "Application Deadline",
+                "date": "April 2026"
+            },
+            {
+                "event": "KIITEE Exam",
+                "date": "April-May 2026"
+            },
+            {
+                "event": "Result Declaration",
+                "date": "May 2026"
+            },
+            {
+                "event": "Counseling",
+                "date": "June 2026"
+            }
+        ]
+    },
+    "placements": {
+        "year": "2023-24",
+        "stats": {
+            "averagePackage": "6.5 LPA",
+            "highestPackage": "64 LPA",
+            "placementRate": "95%",
+            "totalOffers": "8500+"
+        },
+        "topRecruiters": [
+            "TCS",
+            "Wipro",
+            "Infosys",
+            "Cognizant",
+            "Accenture",
+            "Amazon",
+            "Microsoft",
+            "Google",
+            "Deloitte",
+            "EY"
+        ]
+    },
+    "facilities": [
+        "Central Library with 1 Lakh+ Books",
+        "High-Speed Wi-Fi Campus",
+        "24/7 Medical Facilities",
+        "Sports Complex with Olympic-size Swimming Pool",
+        "Separate Hostels for Boys & Girls",
+        "Cafeterias & Food Courts",
+        "Innovation & Incubation Center",
+        "Research Labs & Centers of Excellence"
+    ],
+    "contact": {
+        "website": "https://kiit.ac.in",
+        "email": "admission@kiit.ac.in",
+        "phone": "+91-674-272-5113",
+        "address": "KIIT Road, Patia, Bhubaneswar, Odisha - 751024"
+    }
+}
