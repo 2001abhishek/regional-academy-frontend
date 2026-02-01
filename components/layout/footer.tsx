@@ -17,11 +17,11 @@ export function Footer() {
           <div className="space-y-6">
             <div className="mb-2">
               <Image
-                src="/trademarks/regional_academy_illustrator.svg"
-                alt="Regional Academy Trademark"
-                width={150}
-                height={50}
-                className="h-40 w-auto object-contain"
+              src="/trademarks/regional_academy_illustrator.svg"
+              alt="Regional Academy Trademark"
+              width={150}
+              height={50}
+              className="h-40 w-auto object-contain brightness-0 invert"
               />
             </div>
 
