@@ -36,18 +36,17 @@ export default function CompareColleges() {
 
   return (
     <section
-      className="relative py-16 md:py-24 lg:py-36 overflow-hidden"
-     style={{ backgroundColor: "var(--light-lavender)" }}
+      className="relative py-16 md:py-24 lg:py-36 overflow-hidden bg-[var(--light-lavender)]"
     >
       {/* Background glow */}
       <div className="absolute -top-40 left-1/2 -translate-x-1/2 w-[600px] md:w-[900px] h-[300px] md:h-[420px] bg-primary/10 blur-[120px] md:blur-[160px]" />
 
       <div className="relative max-w-screen-xl mx-auto px-4 md:px-6">
-         {/* ---------- HEADER ---------- */}
+        {/* ---------- HEADER ---------- */}
         <div className="mb-12">
           <h2 className="font-heading font-bold text-[32px] md:text-[44px] lg:text-[56px] tracking-[-0.02em]">
-            <span className="text-[var(--foreground)]">Compare</span>{" "}
-            <span className="text-[var(--primary)]">Colleges</span>
+            <span className="text-foreground">Compare</span>{" "}
+            <span className="text-primary">Colleges</span>
           </h2>
         </div>
         {/* Selection Card */}
