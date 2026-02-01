@@ -2,7 +2,7 @@ import type React from "react"
 import type { Metadata } from "next"
 import { Exo, Poppins, Dancing_Script } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
-import { TopBar } from "@/components/layout/top-bar"
+import { AnnouncementBar} from "@/components/layout/AnnouncementBar"
 import { Header } from "@/components/layout/header"
 import { Footer } from "@/components/layout/footer"
 import { CareerAssistant } from "@/components/career-assistant"
@@ -47,7 +47,7 @@ export default function RootLayout({
     <ThemeProvider>
       <html lang="en">
         <body className={`${exo.variable} ${poppins.variable} ${dancingScript.variable} font-sans antialiased`}>
-          <TopBar />
+          <AnnouncementBar />
           <Header />
           <main className="min-h-screen">
             {children}
