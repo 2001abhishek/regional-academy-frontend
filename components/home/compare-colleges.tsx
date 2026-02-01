@@ -81,6 +81,7 @@ export default function CompareColleges() {
 
   return (
     <section
+      id="compare-colleges"
       className="relative py-16 md:py-24 lg:py-18 overflow-hidden bg-[var(--light-lavender)]"
     >
       {/* Background glow */}

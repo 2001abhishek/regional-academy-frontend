@@ -6,6 +6,8 @@ import { Card, CardContent, CardFooter } from "@/components/ui/card"
 import { motion, useScroll, useTransform } from "framer-motion"
 import { useRef } from "react"
 
+import { EnquiryForm } from "@/components/enquiry-form"
+
 /* ---------------- DATA ---------------- */
 
 const steps = [
@@ -25,7 +27,7 @@ const steps = [
       "Compare colleges intelligently using rankings, placements, fees, and infrastructure insights.",
     buttonText: "Compare Colleges",
     buttonVariant: "default" as const,
-    href: "/compare-colleges",
+    href: "#compare-colleges",
     highlight: true,
   },
   {
@@ -35,7 +37,7 @@ const steps = [
       "Submit applications, upload documents, and monitor your admission status from a unified dashboard.",
     buttonText: "Start Application",
     buttonVariant: "outline" as const,
-      href: "/enquiry-form",
+    href: "/enquiry-form", // Kept for reference, but handled specifically in render
   },
   {
     number: "04",
@@ -106,14 +108,27 @@ export function AdmissionGuide() {
             </p>
 
             <CardFooter className="p-0 mt-3">
-              <Link href={step.href} className="w-full">
-                <Button
-                  variant={step.buttonVariant}
-                  className="w-full h-10 rounded-full text-[13.5px] font-semibold"
-                >
-                  {step.buttonText}
-                </Button>
-              </Link>
+              {step.number === "03" ? (
+                <EnquiryForm
+                  trigger={
+                    <Button
+                      variant={step.buttonVariant}
+                      className="w-full h-10 rounded-full text-[13.5px] font-semibold"
+                    >
+                      {step.buttonText}
+                    </Button>
+                  }
+                />
+              ) : (
+                <Link href={step.href} className="w-full">
+                  <Button
+                    variant={step.buttonVariant}
+                    className="w-full h-10 rounded-full text-[13.5px] font-semibold"
+                  >
+                    {step.buttonText}
+                  </Button>
+                </Link>
+              )}
             </CardFooter>
           </Card>
         ))}
@@ -154,10 +169,9 @@ export function AdmissionGuide() {
                   <CardContent className="p-0 mb-4">
                     <div
                       className={`w-11 h-11 rounded-xl flex flex-col items-center justify-center
-                        ${
-                          step.highlight
-                            ? "bg-primary text-primary-foreground"
-                            : "bg-primary/10 text-primary"
+                        ${step.highlight
+                          ? "bg-primary text-primary-foreground"
+                          : "bg-primary/10 text-primary"
                         }`}
                     >
                       <span className="text-[9px] tracking-widest font-poppins">
@@ -179,14 +193,27 @@ export function AdmissionGuide() {
                   </div>
 
                   <CardFooter className="p-0 mt-4">
-                    <Link href={step.href} className="w-full">
-                      <Button
-                        variant={step.buttonVariant}
-                        className="w-full h-11 rounded-full font-semibold text-sm"
-                      >
-                        {step.buttonText}
-                      </Button>
-                    </Link>
+                    {step.number === "03" ? (
+                      <EnquiryForm
+                        trigger={
+                          <Button
+                            variant={step.buttonVariant}
+                            className="w-full h-11 rounded-full font-semibold text-sm"
+                          >
+                            {step.buttonText}
+                          </Button>
+                        }
+                      />
+                    ) : (
+                      <Link href={step.href} className="w-full">
+                        <Button
+                          variant={step.buttonVariant}
+                          className="w-full h-11 rounded-full font-semibold text-sm"
+                        >
+                          {step.buttonText}
+                        </Button>
+                      </Link>
+                    )}
                   </CardFooter>
                 </Card>
               </motion.div>
