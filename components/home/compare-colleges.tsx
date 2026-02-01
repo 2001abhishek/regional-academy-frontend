@@ -8,16 +8,61 @@ import { Card } from "@/components/ui/card"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
 import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover"
 import { Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from "@/components/ui/command"
-import { Check, ChevronsUpDown } from "lucide-react"
+import { Check, ChevronsUpDown, Download, Briefcase, MapPin, Clock, Users } from "lucide-react"
 import { cn } from "@/lib/utils"
 
 // Data
 const colleges = [
-  { value: "iit-delhi", label: "IIT Delhi" },
-  { value: "iit-bombay", label: "IIT Bombay" },
-  { value: "bits-pilani", label: "BITS Pilani" },
-  { value: "nit-trichy", label: "NIT Trichy" },
-  { value: "vit-vellore", label: "VIT Vellore" },
+  {
+    value: "iit-delhi",
+    label: "IIT Delhi",
+    location: "New Delhi, Delhi | NIRF #2",
+    duration: "4 Years",
+    students: "10,000+ Students",
+    placement: "Avg. 20.5 LPA",
+    fee: "₹ 2.54 Lakhs",
+    img: "/law-college-building-with-columns.jpg"
+  },
+  {
+    value: "iit-bombay",
+    label: "IIT Bombay",
+    location: "Mumbai, Maharashtra | NIRF #3",
+    duration: "4 Years",
+    students: "12,000+ Students",
+    placement: "Avg. 22.8 LPA",
+    fee: "₹ 2.30 Lakhs",
+    img: "/law-college-building-with-columns.jpg"
+  },
+  {
+    value: "bits-pilani",
+    label: "BITS Pilani",
+    location: "Pilani, Rajasthan | NAAC A++",
+    duration: "4 Years",
+    students: "15,000+ Students",
+    placement: "Avg. 18.2 LPA",
+    fee: "₹ 19.5 Lakhs",
+    img: "/law-college-building-with-columns.jpg"
+  },
+  {
+    value: "nit-trichy",
+    label: "NIT Trichy",
+    location: "Tiruchirappalli, TN | NIRF #9",
+    duration: "4 Years",
+    students: "6,000+ Students",
+    placement: "Avg. 12.5 LPA",
+    fee: "₹ 5.5 Lakhs",
+    img: "/law-college-building-with-columns.jpg"
+  },
+  {
+    value: "vit-vellore",
+    label: "VIT Vellore",
+    location: "Vellore, TN | NAAC A++",
+    duration: "4 Years",
+    students: "25,000+ Students",
+    placement: "Avg. 8.5 LPA",
+    fee: "₹ 7.8 Lakhs",
+    img: "/law-college-building-with-columns.jpg"
+  },
 ]
 
 const courseOptions = ["B.Tech", "M.Tech", "MBA", "BBA", "MCA"]
@@ -36,7 +81,7 @@ export default function CompareColleges() {
 
   return (
     <section
-      className="relative py-16 md:py-24 lg:py-36 overflow-hidden bg-[var(--light-lavender)]"
+      className="relative py-16 md:py-24 lg:py-18 overflow-hidden bg-[var(--light-lavender)]"
     >
       {/* Background glow */}
       <div className="absolute -top-40 left-1/2 -translate-x-1/2 w-[600px] md:w-[900px] h-[300px] md:h-[420px] bg-primary/10 blur-[120px] md:blur-[160px]" />
@@ -49,96 +94,33 @@ export default function CompareColleges() {
             <span className="text-primary">Colleges</span>
           </h2>
         </div>
+
         {/* Selection Card */}
         <Card
-          className="relative z-10  w-full bg-card/90 backdrop-blur-xl rounded-[24px] md:rounded-[40px] border-0 p-6 md:p-8 lg:p-12 mb-12 md:mb-16 lg:mb-20"
+          className="relative z-10 w-full bg-card/90 backdrop-blur-xl rounded-[24px] md:rounded-[40px] border-0 p-6 md:p-8 lg:p-12 mb-12 md:mb-16 lg:mb-20"
           style={{ boxShadow: "var(--shadow-card-highlight)" }}
         >
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8">
-            {/* College 1 Combobox */}
+            {/* College 1 */}
             <div className="space-y-2 md:space-y-3">
               <Label className={labelClass}>College 1</Label>
-              <Popover open={open1} onOpenChange={setOpen1}>
-                <PopoverTrigger asChild>
-                  <Button
-                    variant="outline"
-                    role="combobox"
-                    aria-expanded={open1}
-                    className={cn(triggerClass, "justify-between font-normal border-input")}
-                  >
-                    <span className={college1 ? "text-foreground" : "text-muted-foreground"}>
-                      {college1 ? colleges.find((c) => c.value === college1)?.label : "Select college"}
-                    </span>
-                    <ChevronsUpDown className="ml-2 h-4 w-4 shrink-0 opacity-50" />
-                  </Button>
-                </PopoverTrigger>
-                <PopoverContent className="p-0" align="start" style={{ width: "var(--radix-popover-trigger-width)" }}>
-                  <Command>
-                    <CommandInput placeholder="Search college..." />
-                    <CommandList>
-                      <CommandEmpty>No college found.</CommandEmpty>
-                      <CommandGroup>
-                        {colleges.map((c) => (
-                          <CommandItem
-                            key={c.value}
-                            value={c.value}
-                            onSelect={(value) => {
-                              setCollege1(value === college1 ? "" : value)
-                              setOpen1(false)
-                            }}
-                          >
-                            <Check className={cn("mr-2 h-4 w-4", college1 === c.value ? "opacity-100" : "opacity-0")} />
-                            {c.label}
-                          </CommandItem>
-                        ))}
-                      </CommandGroup>
-                    </CommandList>
-                  </Command>
-                </PopoverContent>
-              </Popover>
+              <CollegeSelector
+                value={college1}
+                setValue={setCollege1}
+                open={open1}
+                setOpen={setOpen1}
+              />
             </div>
 
-            {/* College 2 Combobox */}
+            {/* College 2 */}
             <div className="space-y-2 md:space-y-3">
               <Label className={labelClass}>College 2</Label>
-              <Popover open={open2} onOpenChange={setOpen2}>
-                <PopoverTrigger asChild>
-                  <Button
-                    variant="outline"
-                    role="combobox"
-                    aria-expanded={open2}
-                    className={cn(triggerClass, "justify-between font-normal border-input")}
-                  >
-                    <span className={college2 ? "text-foreground" : "text-muted-foreground"}>
-                      {college2 ? colleges.find((c) => c.value === college2)?.label : "Select college"}
-                    </span>
-                    <ChevronsUpDown className="ml-2 h-4 w-4 shrink-0 opacity-50" />
-                  </Button>
-                </PopoverTrigger>
-                <PopoverContent className="p-0" align="start" style={{ width: "var(--radix-popover-trigger-width)" }}>
-                  <Command>
-                    <CommandInput placeholder="Search college..." />
-                    <CommandList>
-                      <CommandEmpty>No college found.</CommandEmpty>
-                      <CommandGroup>
-                        {colleges.map((c) => (
-                          <CommandItem
-                            key={c.value}
-                            value={c.value}
-                            onSelect={(value) => {
-                              setCollege2(value === college2 ? "" : value)
-                              setOpen2(false)
-                            }}
-                          >
-                            <Check className={cn("mr-2 h-4 w-4", college2 === c.value ? "opacity-100" : "opacity-0")} />
-                            {c.label}
-                          </CommandItem>
-                        ))}
-                      </CommandGroup>
-                    </CommandList>
-                  </Command>
-                </PopoverContent>
-              </Popover>
+              <CollegeSelector
+                value={college2}
+                setValue={setCollege2}
+                open={open2}
+                setOpen={setOpen2}
+              />
             </div>
 
             {/* Course Select */}
@@ -164,17 +146,16 @@ export default function CompareColleges() {
 
         {/* College Cards Preview */}
         {(college1 || college2) && (
-          <div className={`relative grid gap-8 md:gap-12 lg:gap-20 items-center mb-12 md:mb-16 lg:mb-20 ${college1 && college2 ? "md:grid-cols-[1fr_auto_1fr]" : "grid-cols-1 place-items-center"
-            }`}>
-            {college1 && <CollegeCard label="College 1" name={colleges.find((c) => c.value === college1)?.label || ""} />}
+          <div className={`relative grid gap-8 md:gap-12 lg:gap-20 items-start mb-12 md:mb-16 lg:mb-20 ${college1 && college2 ? "md:grid-cols-[1fr_auto_1fr]" : "grid-cols-1 place-items-center"}`}>
+            {college1 && <CollegeCard data={colleges.find(c => c.value === college1)!} />}
             {college1 && college2 && (
-              <div className="hidden md:flex items-center justify-center">
-                <div className="size-12 lg:size-14 rounded-full bg-card shadow-xl flex items-center justify-center text-lg lg:text-xl font-bold text-primary font-heading">
+              <div className="hidden md:flex items-center justify-center mt-32">
+                <div className="size-12 lg:size-14 rounded-full bg-card shadow-xl flex items-center justify-center text-lg lg:text-xl font-bold text-primary font-heading z-20">
                   VS
                 </div>
               </div>
             )}
-            {college2 && <CollegeCard label="College 2" name={colleges.find((c) => c.value === college2)?.label || ""} />}
+            {college2 && <CollegeCard data={colleges.find(c => c.value === college2)!} />}
           </div>
         )}
 
@@ -183,8 +164,7 @@ export default function CompareColleges() {
           <Button
             disabled={!ready}
             size="lg"
-            className={`h-12 md:h-14 lg:h-16 px-8 md:px-12 lg:px-20 rounded-full text-base md:text-lg lg:text-xl font-semibold transition-all duration-300 ${ready ? "bg-gradient-to-r from-primary to-secondary shadow-2xl hover:scale-[1.04]" : "opacity-40 cursor-not-allowed"
-              }`}
+            className={`h-12 md:h-14 lg:h-16 px-8 md:px-12 lg:px-20 rounded-full text-base md:text-lg lg:text-xl font-semibold transition-all duration-300 ${ready ? "bg-gradient-to-r from-primary to-secondary shadow-2xl hover:scale-[1.04]" : "opacity-40 cursor-not-allowed"}`}
           >
             Compare Colleges →
           </Button>
@@ -194,23 +174,104 @@ export default function CompareColleges() {
   )
 }
 
-// College Card Component
-function CollegeCard({ label, name }: { label: string; name: string }) {
+// Reusable Selector Component
+function CollegeSelector({ value, setValue, open, setOpen }: { value: string, setValue: (v: string) => void, open: boolean, setOpen: (v: boolean) => void }) {
   return (
-    <Card
-      className="relative rounded-[24px] md:rounded-[36px] overflow-hidden border-0 hover:scale-[1.015] transition-all duration-700 animate-in fade-in slide-in-from-bottom-6"
-      style={{ boxShadow: "var(--shadow-card-highlight)" }}
-    >
-      <div className="relative h-48 sm:h-64 md:h-72 lg:h-80 w-full max-w-[520px]">
-        <Image src="/law-college-building-with-columns.jpg" alt="College campus" fill priority className="object-cover" />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent" />
+    <Popover open={open} onOpenChange={setOpen}>
+      <PopoverTrigger asChild>
+        <Button
+          variant="outline"
+          role="combobox"
+          aria-expanded={open}
+          className={cn(triggerClass, "justify-between font-normal border-input")}
+        >
+          <span className={value ? "text-foreground" : "text-muted-foreground"}>
+            {value ? colleges.find((c) => c.value === value)?.label : "Select college"}
+          </span>
+          <ChevronsUpDown className="ml-2 h-4 w-4 shrink-0 opacity-50" />
+        </Button>
+      </PopoverTrigger>
+      <PopoverContent className="p-0" align="start" style={{ width: "var(--radix-popover-trigger-width)" }}>
+        <Command>
+          <CommandInput placeholder="Search college..." />
+          <CommandList>
+            <CommandEmpty>No college found.</CommandEmpty>
+            <CommandGroup>
+              {colleges.map((c) => (
+                <CommandItem
+                  key={c.value}
+                  value={c.value}
+                  onSelect={(currentValue) => {
+                    setValue(currentValue === value ? "" : currentValue)
+                    setOpen(false)
+                  }}
+                >
+                  <Check className={cn("mr-2 h-4 w-4", value === c.value ? "opacity-100" : "opacity-0")} />
+                  {c.label}
+                </CommandItem>
+              ))}
+            </CommandGroup>
+          </CommandList>
+        </Command>
+      </PopoverContent>
+    </Popover>
+  )
+}
+
+// Enhanced College Card Component
+function CollegeCard({ data }: { data: typeof colleges[0] }) {
+  return (
+    <div className="group bg-card relative overflow-hidden rounded-2xl border border-border shadow-md hover:shadow-xl transition-all duration-500 w-full max-w-md mx-auto animate-in fade-in slide-in-from-bottom-6">
+      {/* Image Wrapper */}
+      <div className="relative overflow-hidden">
+        <div className="relative h-48 sm:h-52 w-full">
+          <Image
+            src={data.img}
+            alt={data.label}
+            fill
+            className="object-cover transition-transform duration-700 ease-in-out group-hover:scale-110"
+          />
+        </div>
+
+        {/* Download Brochure Button */}
+        <button className="absolute top-3 left-3 flex items-center gap-2 bg-gradient-to-br from-gray-900 via-indigo-950 to-primary text-white text-xs font-medium px-3 py-1.5 rounded-lg shadow-md hover:opacity-90 transition">
+          <Download className="w-3.5 h-3.5" />
+          <span>Brochure</span>
+        </button>
+
+        <div className="absolute inset-0 bg-black/10 opacity-0 group-hover:opacity-100 transition duration-300" />
       </div>
-      <div className="absolute bottom-4 md:bottom-8 left-4 md:left-8 bg-card/90 backdrop-blur px-4 md:px-8 py-3 md:py-4 rounded-xl md:rounded-2xl shadow-xl">
-        <p className="text-xs md:text-sm text-muted-foreground font-poppins">{label}</p>
-        <p className="text-base md:text-xl font-semibold text-foreground font-heading truncate max-w-[200px] md:max-w-none">
-          {name || "Selected"}
-        </p>
+
+      {/* Content */}
+      <div className="p-5 space-y-4">
+        <div>
+          <div className="flex items-start justify-between gap-2 mb-1">
+            <p className="text-xs text-muted-foreground flex items-center gap-1">
+              <MapPin className="w-3 h-3" /> {data.location}
+            </p>
+          </div>
+          <h3 className="font-heading font-bold text-lg md:text-xl text-foreground line-clamp-2 leading-tight">
+            {data.label}
+          </h3>
+        </div>
+
+        <div className="flex items-center gap-4 text-xs text-muted-foreground border-b border-border pb-4">
+          <span className="flex items-center gap-1.5"><Clock className="w-3.5 h-3.5" /> {data.duration}</span>
+          <span className="flex items-center gap-1.5"><Users className="w-3.5 h-3.5" /> {data.students}</span>
+        </div>
+
+        {/* Footer */}
+        <div className="flex items-center justify-between pt-1">
+          <div className="flex items-center gap-1.5 text-xs font-semibold text-emerald-600 bg-emerald-50 px-2.5 py-1.5 rounded-full">
+            <Briefcase className="w-3.5 h-3.5" />
+            {data.placement}
+          </div>
+
+          <span className="text-sm font-medium text-foreground hover:text-primary transition-colors cursor-pointer">
+            View Details
+          </span>
+        </div>
       </div>
-    </Card>
+    </div>
   )
 }
