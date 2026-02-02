@@ -1,6 +1,6 @@
 "use client"
 
-import { useState } from "react"
+import { useState, useEffect } from "react"
 import Image from "next/image"
 import { ChevronLeft, ChevronRight } from "lucide-react"
 import { Button } from "@/components/ui/button"
@@ -11,14 +11,14 @@ const messages = [
         title: "Managing Director, Regional Academy",
         image: "/about/sanjay_kumar_sahoo.jpeg",
         content: [
-            "Education is the foundation of every individual’s life and career. While courage and enthusiasm give us strength, it is knowledge that shapes our direction and leads us towards lasting success.",
+            "Education is the foundation of every individual's life and career. While courage and enthusiasm give us strength, it is knowledge that shapes our direction and leads us towards lasting success.",
             "With over 15 years in the education field and since founding Regional Academy in 2015, my journey has been full of learning — through mistakes, challenges, and achievements. Every experience has taught me how to serve students better, with honesty, responsibility, and dedication.",
             "I believe that with clear intentions, hard work, and strong faith, anything is possible. When your goals are true, the path always opens.",
             "Our priority is always our students and their future. We work with respect, care, and commitment — for every learner, every family, and every dream."
         ],
         greeting: "Message from the Managing Director:",
         closing: "Together, let us build meaningful success.",
-        signoff: "Warm regards,"
+        signoff: "Warm regards,",
     },
     {
         name: "Ankita Singh",
@@ -32,25 +32,49 @@ const messages = [
         ],
         greeting: "Message from the Director:",
         closing: "",
-        signoff: "Warm regards,"
+        signoff: "Warm regards,",
     }
 ]
 
+// Create extended array with duplicates for infinite loop
+const extendedMessages = [messages[messages.length - 1], ...messages, messages[0]]
+
 export function CeoMessage() {
-    const [currentIndex, setCurrentIndex] = useState(0)
-    const currentMessage = messages[currentIndex]
+    const [currentIndex, setCurrentIndex] = useState(1) // Start at first real message (index 1)
+    const [isTransitioning, setIsTransitioning] = useState(true)
 
     const nextMessage = () => {
-        setCurrentIndex((prev) => (prev + 1) % messages.length)
+        setIsTransitioning(true)
+        setCurrentIndex((prev) => prev + 1)
     }
 
     const prevMessage = () => {
-        setCurrentIndex((prev) => (prev - 1 + messages.length) % messages.length)
+        setIsTransitioning(true)
+        setCurrentIndex((prev) => prev - 1)
     }
+
+    // Handle infinite loop by resetting position
+    useEffect(() => {
+        if (currentIndex === 0) {
+            // We're at the duplicate last slide, jump to real last slide
+            const timer = setTimeout(() => {
+                setIsTransitioning(false)
+                setCurrentIndex(messages.length)
+            }, 700) // Match transition duration
+            return () => clearTimeout(timer)
+        } else if (currentIndex === extendedMessages.length - 1) {
+            // We're at the duplicate first slide, jump to real first slide
+            const timer = setTimeout(() => {
+                setIsTransitioning(false)
+                setCurrentIndex(1)
+            }, 700) // Match transition duration
+            return () => clearTimeout(timer)
+        }
+    }, [currentIndex])
 
     return (
         <section className="py-16 md:py-24 bg-white relative overflow-hidden">
-            {/* Buttons Absolute Left/Right - Outside the slider */}
+            {/* Buttons Absolute Left/Right*/}
             <button
                 onClick={prevMessage}
                 className="absolute left-2 md:left-8 top-1/2 -translate-y-1/2 z-30 w-12 h-12 flex items-center justify-center rounded-full bg-white/20 hover:bg-white/40 border border-black/10 backdrop-blur-md shadow-lg transition-all text-stone-800 hover:scale-110"
@@ -86,16 +110,16 @@ export function CeoMessage() {
                 `}</style>
 
                 <div
-                    className="flex gap-4 md:gap-8 carousel-track transition-transform duration-700 ease-[cubic-bezier(0.25,1,0.5,1)]"
+                    className={`flex gap-4 md:gap-8 carousel-track ${isTransitioning ? 'transition-transform duration-700 ease-[cubic-bezier(0.25,1,0.5,1)]' : ''}`}
                     style={{
                         transform: `translateX(calc((100% - var(--slide-w)) / 2 - ${currentIndex} * (var(--slide-w) + var(--gap))))`
                     }}
                 >
-                    {messages.map((message, index) => {
+                    {extendedMessages.map((message, index) => {
                         const isActive = index === currentIndex
                         return (
                             <div
-                                key={index}
+                                key={`message-${index}`}
                                 className={`
                                     shrink-0 w-[92vw] md:w-[80vw] xl:w-[70vw] 
                                     transition-all duration-700

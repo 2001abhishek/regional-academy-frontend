@@ -9,11 +9,11 @@ import Link from "next/link"
 export function NewsBlogs() {
   const blogs = [
     {
-      title: "JEE Main 2026 Session 1: Exam Underway, Facial Biometric Auth Introduced",
+      title: "JEE Main 2026 Session 2: Registration Open from Feb 01 to Feb 25",
       category: "Exam Alerts",
-      date: "Jan 25, 2026",
+      date: "Feb 02, 2026",
       description:
-        "NTA has commenced JEE Main 2026 Session 1 exams. New facial biometric authentication measures are now in place for enhanced security.",
+        "NTA has opened online applications for JEE Main 2026 Session 2. Candidates can apply until February 25, 2026. Exams from April 02.",
       image: "/news/jee-main.png",
       link: "/news/jee-main-2026",
     },

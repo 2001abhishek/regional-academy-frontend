@@ -42,7 +42,7 @@ export default function JeeMainPage() {
               <div className="space-y-3">
                 <Badge className="bg-primary/10 text-primary hover:bg-primary/20 border-primary/20">
                   <Calendar className="w-3 h-3 mr-1" />
-                  Session 1: Jan 21-29, 2026
+                  Session 2: Apr 02-09, 2026
                 </Badge>
                 <h1 className="text-4xl md:text-5xl font-heading font-bold text-foreground">
                   JEE Main 2026
@@ -93,22 +93,22 @@ export default function JeeMainPage() {
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 text-[var(--success)] mt-0.5 flex-shrink-0" />
                   <div>
-                    <p className="font-medium text-sm">Admit Card Released</p>
-                    <p className="text-xs text-muted-foreground">For Jan 21-29 session</p>
+                    <p className="font-medium text-sm">Registration Open</p>
+                    <p className="text-xs text-muted-foreground">Apply till Feb 25</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
                   <CheckCircle2 className="w-5 h-5 text-[var(--success)] mt-0.5 flex-shrink-0" />
                   <div>
-                    <p className="font-medium text-sm">City Slip Available</p>
-                    <p className="text-xs text-muted-foreground">Check your exam city</p>
+                    <p className="font-medium text-sm">Exam: Apr 02-09</p>
+                    <p className="text-xs text-muted-foreground">Session 2 Schedule</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
                   <AlertCircle className="w-5 h-5 text-destructive mt-0.5 flex-shrink-0" />
                   <div>
-                    <p className="font-medium text-sm">Session 2 in April</p>
-                    <p className="text-xs text-muted-foreground">Registration opens soon</p>
+                    <p className="font-medium text-sm">Result: Apr 12</p>
+                    <p className="text-xs text-muted-foreground">Tentative Date</p>
                   </div>
                 </div>
               </CardContent>
@@ -463,12 +463,12 @@ export default function JeeMainPage() {
           <CardContent className="pt-6">
             <div className="space-y-4">
               <div className="grid md:grid-cols-2 gap-4">
-                <div className="p-4 bg-primary/5 rounded-lg border border-primary/20">
-                  <p className="text-sm font-semibold mb-2 text-primary">Session 1 (January)</p>
+                <div className="p-4 bg-muted/30 rounded-lg border border-border opacity-75">
+                  <p className="text-sm font-semibold mb-2">Session 1 (January)</p>
                   <div className="space-y-2 text-sm">
                     <div className="flex justify-between">
                       <span className="text-muted-foreground">Exam Dates:</span>
-                      <span className="font-medium">Jan 21-29, 2026</span>
+                      <span className="font-medium">Completed</span>
                     </div>
                     <div className="flex justify-between">
                       <span className="text-muted-foreground">Result:</span>
@@ -476,16 +476,16 @@ export default function JeeMainPage() {
                     </div>
                   </div>
                 </div>
-                <div className="p-4 bg-muted/30 rounded-lg border border-border">
-                  <p className="text-sm font-semibold mb-2">Session 2 (April)</p>
+                <div className="p-4 bg-primary/5 rounded-lg border border-primary/20">
+                  <p className="text-sm font-semibold mb-2 text-primary">Session 2 (April)</p>
                   <div className="space-y-2 text-sm">
                     <div className="flex justify-between">
                       <span className="text-muted-foreground">Exam Dates:</span>
-                      <span className="font-medium">April 2026 (TBA)</span>
+                      <span className="font-medium">Apr 02-09, 2026</span>
                     </div>
                     <div className="flex justify-between">
                       <span className="text-muted-foreground">Result:</span>
-                      <span className="font-medium">May 2026</span>
+                      <span className="font-medium">April 12, 2026</span>
                     </div>
                   </div>
                 </div>

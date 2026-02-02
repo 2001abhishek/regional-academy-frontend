@@ -1,6 +1,6 @@
 "use client"
 
-import { ChevronLeft, ChevronRight } from "lucide-react"
+import { ChevronLeft, ChevronRight, Volume2, VolumeX } from "lucide-react"
 import { useRef, useState, useEffect } from "react"
 
 const testimonials = [
@@ -40,6 +40,7 @@ const testimonials = [
 // Individual testimonial card component with video support
 function TestimonialCard({ item }: { item: typeof testimonials[0] }) {
   const [videoLoaded, setVideoLoaded] = useState(false)
+  const [isMuted, setIsMuted] = useState(true)
   const videoRef = useRef<HTMLVideoElement>(null)
 
   // Handle video ready to play
@@ -50,12 +51,17 @@ function TestimonialCard({ item }: { item: typeof testimonials[0] }) {
   // Check if video is already loaded (e.g., from cache) on mount
   useEffect(() => {
     if (videoRef.current && item.video) {
-      // If video is already ready to play (cached), trigger loaded state
       if (videoRef.current.readyState >= 3) {
         setVideoLoaded(true)
       }
     }
   }, [item.video])
+
+  const toggleMute = (e: React.MouseEvent) => {
+    e.stopPropagation()
+    e.preventDefault()
+    setIsMuted(!isMuted)
+  }
 
   return (
     <div className="min-w-[300px] md:min-w-[350px] lg:min-w-[400px] h-[450px] relative rounded-2xl overflow-hidden shadow-xl group select-none">
@@ -69,18 +75,31 @@ function TestimonialCard({ item }: { item: typeof testimonials[0] }) {
 
       {/* Video - shown after loading */}
       {item.video && (
-        <video
-          ref={videoRef}
-          src={item.video}
-          autoPlay
-          muted
-          loop
-          playsInline
-          onCanPlayThrough={handleVideoLoaded}
-          onLoadedData={handleVideoLoaded}
-          className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-500 ${videoLoaded ? 'opacity-100' : 'opacity-0'
-            }`}
-        />
+        <>
+          <video
+            ref={videoRef}
+            src={item.video}
+            autoPlay
+            muted={isMuted}
+            loop
+            playsInline
+            onCanPlayThrough={handleVideoLoaded}
+            onLoadedData={handleVideoLoaded}
+            className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-500 ${videoLoaded ? 'opacity-100' : 'opacity-0'
+              }`}
+          />
+
+          {/* Volume Control Button */}
+          {videoLoaded && (
+            <button
+              onClick={toggleMute}
+              className="absolute top-4 right-4 z-20 p-2.5 rounded-full bg-black/40 hover:bg-black/60 text-white backdrop-blur-md transition-all duration-300 hover:scale-110 active:scale-95 border border-white/10"
+              aria-label={isMuted ? "Unmute video" : "Mute video"}
+            >
+              {isMuted ? <VolumeX className="w-5 h-5" /> : <Volume2 className="w-5 h-5" />}
+            </button>
+          )}
+        </>
       )}
 
       {/* Gradient Overlay */}
