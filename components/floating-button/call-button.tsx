@@ -17,7 +17,7 @@ export function CallButton({ isVisible, onClose }: CallButtonProps) {
             className={`${floatingButtonStyles.container} ${getVisibilityClass(isVisible)}`}
         >
             <div className={`${floatingButtonStyles.button} bg-gradient-to-r from-[#A855F7] to-[#9333EA] hover:from-[#9333EA] hover:to-[#7E22CE]`}>
-                <Phone className={`${floatingButtonStyles.icon} text-white`} />
+                <Phone className={floatingButtonStyles.icon} />
                 <span className={floatingButtonStyles.text}>Call Us</span>
             </div>
         </a>

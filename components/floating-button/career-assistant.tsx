@@ -12,21 +12,22 @@ interface Message {
     timestamp: Date
 }
 
-const initialMessages: Message[] = [
-    {
-        id: 1,
-        text: "👋 Hi! I'm your Career Assistant. How can I help you today?",
-        sender: "bot",
-        timestamp: new Date(),
-    },
-]
+const INITIAL_MESSAGE: Message = {
+    id: 1,
+    text: "👋 Hi! I'm your Career Assistant. How can I help you today?",
+    sender: "bot",
+    timestamp: new Date(),
+}
 
-const quickReplies = [
-    "Find a college",
-    "Course information",
-    "Admission process",
-    "Talk to counselor",
-]
+const QUICK_REPLIES = ["Find a college", "Course information", "Admission process", "Talk to counselor"]
+
+const BOT_RESPONSES: Record<string, string> = {
+    college: "Great! I can help you find the perfect college. What course are you interested in? (e.g., Engineering, MBA, Medical)",
+    course: "We offer guidance for various courses including Engineering, MBA, Medical, Law, Design, and more. Which field interests you?",
+    admission: "Our admission process is simple: 1) Fill the enquiry form 2) Talk to a counselor 3) Get college recommendations 4) Apply with our support. Would you like to start now?",
+    counselor: "I'd be happy to connect you with a counselor! Please call us at +91 8018979222 or click the WhatsApp button to chat directly.",
+    default: "Thanks for your message! Our team will get back to you shortly. In the meantime, feel free to explore our courses or fill out the enquiry form for personalized guidance."
+}
 
 interface CareerAssistantButtonProps {
     isVisible: boolean
@@ -35,63 +36,45 @@ interface CareerAssistantButtonProps {
 
 export function CareerAssistantButton({ isVisible, onClose }: CareerAssistantButtonProps) {
     const [isChatOpen, setIsChatOpen] = useState(false)
-    const [messages, setMessages] = useState<Message[]>(initialMessages)
+    const [messages, setMessages] = useState<Message[]>([INITIAL_MESSAGE])
     const [inputValue, setInputValue] = useState("")
     const [isTyping, setIsTyping] = useState(false)
     const messagesEndRef = useRef<HTMLDivElement>(null)
 
-    const scrollToBottom = () => {
-        messagesEndRef.current?.scrollIntoView({ behavior: "smooth" })
-    }
-
     useEffect(() => {
-        scrollToBottom()
+        messagesEndRef.current?.scrollIntoView({ behavior: "smooth" })
     }, [messages])
+
+    const getBotResponse = (input: string): string => {
+        const lowerInput = input.toLowerCase()
+        if (lowerInput.includes("college") || lowerInput.includes("find")) return BOT_RESPONSES.college
+        if (lowerInput.includes("course") || lowerInput.includes("information")) return BOT_RESPONSES.course
+        if (lowerInput.includes("admission") || lowerInput.includes("process")) return BOT_RESPONSES.admission
+        if (lowerInput.includes("counselor") || lowerInput.includes("talk")) return BOT_RESPONSES.counselor
+        return BOT_RESPONSES.default
+    }
 
     const handleSendMessage = (text: string) => {
         if (!text.trim()) return
 
-        const userMessage: Message = {
-            id: messages.length + 1,
+        setMessages(prev => [...prev, {
+            id: prev.length + 1,
             text: text.trim(),
             sender: "user",
             timestamp: new Date(),
-        }
-        setMessages((prev) => [...prev, userMessage])
+        }])
         setInputValue("")
-
         setIsTyping(true)
+
         setTimeout(() => {
-            const botMessage: Message = {
-                id: messages.length + 2,
+            setMessages(prev => [...prev, {
+                id: prev.length + 1,
                 text: getBotResponse(text),
                 sender: "bot",
                 timestamp: new Date(),
-            }
-            setMessages((prev) => [...prev, botMessage])
+            }])
             setIsTyping(false)
         }, 1000)
-    }
-
-    const getBotResponse = (input: string): string => {
-        const lowerInput = input.toLowerCase()
-        if (lowerInput.includes("college") || lowerInput.includes("find")) {
-            return "Great! I can help you find the perfect college. What course are you interested in? (e.g., Engineering, MBA, Medical)"
-        }
-        if (lowerInput.includes("course") || lowerInput.includes("information")) {
-            return "We offer guidance for various courses including Engineering, MBA, Medical, Law, Design, and more. Which field interests you?"
-        }
-        if (lowerInput.includes("admission") || lowerInput.includes("process")) {
-            return "Our admission process is simple: 1) Fill the enquiry form 2) Talk to a counselor 3) Get college recommendations 4) Apply with our support. Would you like to start now?"
-        }
-        if (lowerInput.includes("counselor") || lowerInput.includes("talk")) {
-            return "I'd be happy to connect you with a counselor! Please call us at +91 8018979222 or click the WhatsApp button to chat directly."
-        }
-        return "Thanks for your message! Our team will get back to you shortly. In the meantime, feel free to explore our courses or fill out the enquiry form for personalized guidance."
-    }
-
-    const handleQuickReply = (reply: string) => {
-        handleSendMessage(reply)
     }
 
     const handleKeyPress = (e: React.KeyboardEvent) => {
@@ -103,7 +86,6 @@ export function CareerAssistantButton({ isVisible, onClose }: CareerAssistantBut
 
     return (
         <>
-            {/* Trigger Button */}
             <ChatButton
                 isVisible={isVisible}
                 onClick={() => {
@@ -112,11 +94,10 @@ export function CareerAssistantButton({ isVisible, onClose }: CareerAssistantBut
                 }}
             />
 
-            {/* Chat Modal */}
             {isChatOpen && (
-                <div className="fixed bottom-24 md:bottom-28 right-4 md:right-6 z-50 w-[calc(100%-2rem)] sm:w-[380px] bg-white rounded-2xl shadow-2xl border border-gray-200 overflow-hidden animate-in slide-in-from-bottom-5 fade-in duration-300">
+                <div className="fixed bottom-24 md:bottom-28 right-4 md:right-6 z-50 w-[calc(100%-2rem)] sm:w-[380px] bg-background rounded-2xl shadow-2xl border border-border overflow-hidden animate-in slide-in-from-bottom-5 fade-in duration-300">
                     {/* Header */}
-                    <div className="bg-gradient-to-r from-[#5B72EE] to-[#29B9E7] p-4 text-white">
+                    <div className="bg-gradient-to-r from-primary to-secondary p-4 text-primary-foreground">
                         <div className="flex items-center justify-between">
                             <div className="flex items-center gap-3">
                                 <div className="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center">
@@ -127,54 +108,54 @@ export function CareerAssistantButton({ isVisible, onClose }: CareerAssistantBut
                                     <p className="text-xs text-white/80">Online • Ready to help</p>
                                 </div>
                             </div>
-                            <button
+                            <Button
+                                variant="ghost"
+                                size="icon"
                                 onClick={() => setIsChatOpen(false)}
-                                className="w-8 h-8 rounded-full hover:bg-white/20 flex items-center justify-center transition-colors"
+                                className="w-8 h-8 rounded-full hover:bg-white/20 text-white"
                                 aria-label="Close chat"
                             >
                                 <X className="w-5 h-5" />
-                            </button>
+                            </Button>
                         </div>
                     </div>
 
                     {/* Messages */}
-                    <div className="h-[300px] md:h-[350px] overflow-y-auto p-4 space-y-4 bg-gray-50">
+                    <div className="h-[300px] md:h-[350px] overflow-y-auto p-4 space-y-4 bg-muted/30">
                         {messages.map((message) => (
-                            <div
-                                key={message.id}
-                                className={`flex gap-2 ${message.sender === "user" ? "justify-end" : "justify-start"
-                                    }`}
-                            >
+                            <div key={message.id} className={`flex gap-2 ${message.sender === "user" ? "justify-end" : "justify-start"}`}>
                                 {message.sender === "bot" && (
-                                    <div className="w-8 h-8 rounded-full bg-[#5B72EE] flex items-center justify-center flex-shrink-0">
-                                        <Bot className="w-4 h-4 text-white" />
+                                    <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center flex-shrink-0">
+                                        <Bot className="w-4 h-4 text-primary-foreground" />
                                     </div>
                                 )}
-                                <div
-                                    className={`max-w-[80%] px-4 py-2.5 rounded-2xl text-sm ${message.sender === "user"
-                                        ? "bg-[#5B72EE] text-white rounded-br-md"
-                                        : "bg-white text-[#252641] shadow-sm border border-gray-100 rounded-bl-md"
-                                        }`}
-                                >
+                                <div className={`max-w-[80%] px-4 py-2.5 rounded-2xl text-sm ${message.sender === "user"
+                                        ? "bg-primary text-primary-foreground rounded-br-md"
+                                        : "bg-background text-foreground shadow-sm border border-border rounded-bl-md"
+                                    }`}>
                                     {message.text}
                                 </div>
                                 {message.sender === "user" && (
-                                    <div className="w-8 h-8 rounded-full bg-gray-300 flex items-center justify-center flex-shrink-0">
-                                        <User className="w-4 h-4 text-gray-600" />
+                                    <div className="w-8 h-8 rounded-full bg-muted flex items-center justify-center flex-shrink-0">
+                                        <User className="w-4 h-4 text-muted-foreground" />
                                     </div>
                                 )}
                             </div>
                         ))}
                         {isTyping && (
                             <div className="flex gap-2 justify-start">
-                                <div className="w-8 h-8 rounded-full bg-[#5B72EE] flex items-center justify-center flex-shrink-0">
-                                    <Bot className="w-4 h-4 text-white" />
+                                <div className="w-8 h-8 rounded-full bg-primary flex items-center justify-center flex-shrink-0">
+                                    <Bot className="w-4 h-4 text-primary-foreground" />
                                 </div>
-                                <div className="bg-white px-4 py-3 rounded-2xl rounded-bl-md shadow-sm border border-gray-100">
+                                <div className="bg-background px-4 py-3 rounded-2xl rounded-bl-md shadow-sm border border-border">
                                     <div className="flex gap-1">
-                                        <span className="w-2 h-2 bg-gray-400 rounded-full animate-bounce" style={{ animationDelay: "0ms" }}></span>
-                                        <span className="w-2 h-2 bg-gray-400 rounded-full animate-bounce" style={{ animationDelay: "150ms" }}></span>
-                                        <span className="w-2 h-2 bg-gray-400 rounded-full animate-bounce" style={{ animationDelay: "300ms" }}></span>
+                                        {[0, 150, 300].map((delay) => (
+                                            <span
+                                                key={delay}
+                                                className="w-2 h-2 bg-muted-foreground rounded-full animate-bounce"
+                                                style={{ animationDelay: `${delay}ms` }}
+                                            />
+                                        ))}
                                     </div>
                                 </div>
                             </div>
@@ -183,20 +164,22 @@ export function CareerAssistantButton({ isVisible, onClose }: CareerAssistantBut
                     </div>
 
                     {/* Quick Replies */}
-                    <div className="px-4 py-2 bg-white border-t border-gray-100 flex gap-2 overflow-x-auto no-scrollbar">
-                        {quickReplies.map((reply) => (
-                            <button
+                    <div className="px-4 py-2 bg-background border-t border-border flex gap-2 overflow-x-auto no-scrollbar">
+                        {QUICK_REPLIES.map((reply) => (
+                            <Button
                                 key={reply}
-                                onClick={() => handleQuickReply(reply)}
-                                className="flex-shrink-0 px-3 py-1.5 text-xs font-medium text-[#5B72EE] bg-[#5B72EE]/10 rounded-full hover:bg-[#5B72EE]/20 transition-colors"
+                                variant="outline"
+                                size="sm"
+                                onClick={() => handleSendMessage(reply)}
+                                className="flex-shrink-0 text-xs border-primary/20 text-primary hover:bg-primary/10"
                             >
                                 {reply}
-                            </button>
+                            </Button>
                         ))}
                     </div>
 
                     {/* Input */}
-                    <div className="p-4 bg-white border-t border-gray-200">
+                    <div className="p-4 bg-background border-t border-border">
                         <div className="flex items-center gap-2">
                             <input
                                 type="text"
@@ -204,13 +187,13 @@ export function CareerAssistantButton({ isVisible, onClose }: CareerAssistantBut
                                 onChange={(e) => setInputValue(e.target.value)}
                                 onKeyPress={handleKeyPress}
                                 placeholder="Type your message..."
-                                className="flex-1 px-4 py-2.5 bg-gray-100 rounded-full text-sm focus:outline-none focus:ring-2 focus:ring-[#5B72EE]/30"
+                                className="flex-1 px-4 py-2.5 bg-muted rounded-full text-sm focus:outline-none focus:ring-2 focus:ring-primary/30"
                             />
                             <Button
                                 onClick={() => handleSendMessage(inputValue)}
                                 disabled={!inputValue.trim()}
                                 size="icon"
-                                className="w-10 h-10 rounded-full bg-[#5B72EE] hover:bg-[#4a61dd] disabled:opacity-50"
+                                className="w-10 h-10 rounded-full"
                             >
                                 <Send className="w-4 h-4" />
                             </Button>
