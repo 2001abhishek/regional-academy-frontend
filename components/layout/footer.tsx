@@ -5,12 +5,12 @@ import { MapPin, Shield, FileText, Scale, HelpCircle } from "lucide-react"
 export function Footer() {
   return (
     <footer
-      className="text-white min-h-[50vh] flex flex-col"
+      className="text-white flex flex-col"
       style={{
         background: "linear-gradient(180deg, var(--dark-blue) 0%, #000431 100%)",
       }}
     >
-      <div className="container max-w-screen-xl mx-auto px-4 py-12 md:py-16 lg:py-10 flex-1">
+      <div className="container max-w-screen-xl mx-auto px-4 py-10 md:py-12 lg:py-10 flex-1">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12 lg:gap-8 mb-8">
 
           {/* About & Socials */}
@@ -21,11 +21,11 @@ export function Footer() {
                 alt="Regional Academy Trademark"
                 width={150}
                 height={50}
-                className="h-40 w-auto object-contain brightness-0 invert"
+                className="h-30 w-auto object-contain brightness-0 invert"
               />
             </div>
 
-            <h3 className="font-heading font-semibold text-xl mb-4 text-primary-foreground">Main headquarters</h3>
+            <h3 className="font-heading font-semibold text-xl mb-4 text-primary-foreground hidden">Main headquarters</h3>
             <div className="flex gap-3 text-white/70 text-sm leading-relaxed">
               <MapPin className="w-5 h-5 shrink-0 text-primary mt-1" />
               <p>
@@ -107,8 +107,8 @@ export function Footer() {
 
           {/* Regional Centers Column 2 */}
           <div>
-            <h3 className="font-heading font-semibold text-xl mb-4 text-primary-foreground flex items-center gap-2">
-              &nbsp;
+            <h3 className="font-heading font-semibold text-xl mb-4 text-primary-foreground flex items-center gap-2 invisible select-none">
+              Regional Centers
             </h3>
             <div className="space-y-4 text-sm text-white/70">
               <div className="space-y-1">
