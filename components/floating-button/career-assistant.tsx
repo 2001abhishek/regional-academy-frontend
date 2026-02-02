@@ -1,8 +1,9 @@
 "use client"
 
 import { useState, useRef, useEffect } from "react"
-import { MessageCircle, Send, Bot, User, X } from "lucide-react"
+import { Send, Bot, User, X } from "lucide-react"
 import { Button } from "@/components/ui/button"
+import { ChatButton } from "./chat-button"
 
 interface Message {
     id: number
@@ -103,20 +104,13 @@ export function CareerAssistantButton({ isVisible, onClose }: CareerAssistantBut
     return (
         <>
             {/* Trigger Button */}
-            <button
+            <ChatButton
+                isVisible={isVisible}
                 onClick={() => {
                     setIsChatOpen(!isChatOpen)
                     onClose()
                 }}
-                aria-label="Career Assistant"
-                className={`transition-all duration-300 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4 pointer-events-none"
-                    }`}
-            >
-                <div className="flex items-center gap-3 bg-gradient-to-r from-[#5B72EE] to-[#29B9E7] hover:from-[#4a61dd] hover:to-[#1fa8d6] px-6 py-3 rounded-full shadow-2xl transition-all hover:scale-105 cursor-pointer">
-                    <MessageCircle className="w-5 h-5 text-white" />
-                    <span className="text-white font-medium text-sm">Chat Bot</span>
-                </div>
-            </button>
+            />
 
             {/* Chat Modal */}
             {isChatOpen && (
