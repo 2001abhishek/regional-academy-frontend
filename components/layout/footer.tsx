@@ -75,8 +75,8 @@ export function Footer() {
             </div>
             {/* Direct Contact Info */}
             <div className="space-y-1 text-sm text-white/60">
-              <p>📞 08044187303</p>
-              <p>✉️ hello@regionalacademy.com</p>
+              <p>📞 06743586108</p>
+              <p>✉️ regionalacademyedu@gmail.com</p>
             </div>
           </div>
 
