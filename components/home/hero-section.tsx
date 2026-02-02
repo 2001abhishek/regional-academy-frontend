@@ -100,28 +100,44 @@ export function HeroSection() {
           </div>
 
           {/* CTA Buttons - Responsive: Circular icons on mobile, Pill buttons on desktop */}
-   {/* CTA Buttons - under search bar */}
-<div className="flex gap-6 w-full justify-center lg:justify-start lg:ml-16 mt-6">
-
+         {/* CTA Buttons – Mobile Side by Side */}
+<div
+  className="
+    flex flex-row
+    gap-3
+    w-full
+    px-4
+    justify-center
+    lg:justify-start lg:ml-16
+    mt-6
+  "
+>
   {/* Enquire Now */}
   <EnquiryForm
     trigger={
       <button
         className="
           group flex items-center justify-between
-          w-[240px] px-7 py-4
+          w-1/2 sm:w-[200px] md:w-[220px] lg:w-[240px]
+          px-4 sm:px-6 lg:px-7
+          py-3 sm:py-3.5 lg:py-4
           rounded-full
           bg-gradient-to-r from-primary to-[var(--purple)]
-          border-[3px] border-white/30
+          border-[2px] lg:border-[3px] border-white/30
           text-white font-medium
+          text-xs sm:text-sm md:text-base
           shadow-lg hover:shadow-xl
+          active:scale-95
           transition-all
         "
       >
-        <span className="text-base">Enquire Now</span>
-
+        <span>Enquire Now</span>
         <ArrowUpRight
-          className="h-5 w-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform"
+          className="
+            h-4 w-4 sm:h-5 sm:w-5
+            group-hover:translate-x-1 group-hover:-translate-y-1
+            transition-transform
+          "
         />
       </button>
     }
@@ -132,26 +148,31 @@ export function HeroSection() {
     href="/home/study-abroad"
     className="
       group flex items-center justify-between
-      w-[240px] px-7 py-4
+      w-1/2 sm:w-[200px] md:w-[220px] lg:w-[240px]
+      px-4 sm:px-6 lg:px-7
+      py-3 sm:py-3.5 lg:py-4
       rounded-full
       bg-gradient-to-r
       from-[var(--study-abroad-primary)]
       to-[var(--study-abroad-secondary)]
-      border-[3px] border-white/30
+      border-[2px] lg:border-[3px] border-white/30
       text-white font-medium
+      text-xs sm:text-sm md:text-base
       shadow-lg hover:shadow-xl hover:opacity-90
+      active:scale-95
       transition-all
     "
   >
-    <span className="text-base">Study Abroad</span>
-
+    <span>Study Abroad</span>
     <ArrowUpRight
-      className="h-5 w-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform"
+      className="
+        h-4 w-4 sm:h-5 sm:w-5
+        group-hover:translate-x-1 group-hover:-translate-y-1
+        transition-transform
+      "
     />
   </a>
-
 </div>
-
         </div>
       </div>
 
