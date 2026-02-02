@@ -100,42 +100,58 @@ export function HeroSection() {
           </div>
 
           {/* CTA Buttons - Responsive: Circular icons on mobile, Pill buttons on desktop */}
-          {/* CTA Buttons - under search bar */}
-<div className="flex flex-row gap-6 md:gap-4 w-full justify-center lg:justify-start lg:ml-16 mt-6">
+   {/* CTA Buttons - under search bar */}
+<div className="flex gap-6 w-full justify-center lg:justify-start lg:ml-16 mt-6">
 
+  {/* Enquire Now */}
   <EnquiryForm
     trigger={
-      <button className="flex flex-col md:flex-row items-center md:justify-between gap-2 w-auto md:w-[240px] px-0 md:px-7 py-0 md:py-4 cursor-pointer group md:rounded-full md:bg-gradient-to-r md:from-primary md:to-[var(--purple)] md:border-[3px] md:border-white/30 md:hover:shadow-xl transition-all">
-        
-        <div className="w-14 h-14 md:w-auto md:h-auto rounded-full bg-gradient-to-r from-primary to-[var(--purple)] md:bg-none text-white shadow-lg flex items-center justify-center">
-          <span className="hidden md:inline">Enquire Now</span>
-        </div>
+      <button
+        className="
+          group flex items-center justify-between
+          w-[240px] px-7 py-4
+          rounded-full
+          bg-gradient-to-r from-primary to-[var(--purple)]
+          border-[3px] border-white/30
+          text-white font-medium
+          shadow-lg hover:shadow-xl
+          transition-all
+        "
+      >
+        <span className="text-base">Enquire Now</span>
 
-        <span className="text-white text-sm font-medium md:hidden">
-          Enquire Now
-        </span>
-
-        <ArrowUpRight className="hidden md:block h-5 w-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
+        <ArrowUpRight
+          className="h-5 w-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform"
+        />
       </button>
     }
   />
 
+  {/* Study Abroad */}
   <a
     href="/home/study-abroad"
-    className="flex flex-col md:flex-row items-center md:justify-between gap-2 w-auto md:w-[240px] px-0 md:px-7 py-0 md:py-4 cursor-pointer group md:rounded-full md:bg-gradient-to-r md:from-[var(--study-abroad-primary)] md:to-[var(--study-abroad-secondary)] md:border-[3px] md:border-white/30 md:hover:shadow-xl transition-all"
+    className="
+      group flex items-center justify-between
+      w-[240px] px-7 py-4
+      rounded-full
+      bg-gradient-to-r
+      from-[var(--study-abroad-primary)]
+      to-[var(--study-abroad-secondary)]
+      border-[3px] border-white/30
+      text-white font-medium
+      shadow-lg hover:shadow-xl hover:opacity-90
+      transition-all
+    "
   >
-    <div className="w-14 h-14 md:w-auto md:h-auto rounded-full bg-gradient-to-r from-[var(--study-abroad-primary)] to-[var(--study-abroad-secondary)] md:bg-none text-white shadow-lg flex items-center justify-center">
-      <span className="hidden md:inline">Study Abroad</span>
-    </div>
+    <span className="text-base">Study Abroad</span>
 
-    <span className="text-white text-sm font-medium md:hidden">
-      Study Abroad
-    </span>
-
-    <ArrowUpRight className="hidden md:block h-5 w-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
+    <ArrowUpRight
+      className="h-5 w-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform"
+    />
   </a>
 
 </div>
+
         </div>
       </div>
 
