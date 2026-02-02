@@ -1,7 +1,7 @@
 "use client"
 
 import { useState, useRef, useEffect } from "react"
-import { MessageCircle, X, Send, Bot, User } from "lucide-react"
+import { MessageCircle, Send, Bot, User } from "lucide-react"
 import { Button } from "@/components/ui/button"
 
 interface Message {
@@ -27,8 +27,13 @@ const quickReplies = [
     "Talk to counselor",
 ]
 
-export function CareerAssistant() {
-    const [isOpen, setIsOpen] = useState(false)
+interface CareerAssistantButtonProps {
+    isVisible: boolean
+    onToggle: () => void
+    isOpen: boolean
+}
+
+export function CareerAssistantButton({ isVisible, onToggle, isOpen }: CareerAssistantButtonProps) {
     const [messages, setMessages] = useState<Message[]>(initialMessages)
     const [inputValue, setInputValue] = useState("")
     const [isTyping, setIsTyping] = useState(false)
@@ -45,7 +50,6 @@ export function CareerAssistant() {
     const handleSendMessage = (text: string) => {
         if (!text.trim()) return
 
-        // Add user message
         const userMessage: Message = {
             id: messages.length + 1,
             text: text.trim(),
@@ -55,7 +59,6 @@ export function CareerAssistant() {
         setMessages((prev) => [...prev, userMessage])
         setInputValue("")
 
-        // Simulate bot typing
         setIsTyping(true)
         setTimeout(() => {
             const botMessage: Message = {
@@ -99,20 +102,16 @@ export function CareerAssistant() {
 
     return (
         <>
-            {/* Floating Chat Button */}
+            {/* Trigger Button */}
             <button
-                onClick={() => setIsOpen(!isOpen)}
-                className={`fixed bottom-6 right-6 z-50 w-14 h-14 md:w-16 md:h-16 rounded-full shadow-2xl flex items-center justify-center transition-all duration-300 hover:scale-110 ${isOpen
-                        ? "bg-red-500 hover:bg-red-600"
-                        : "bg-gradient-to-r from-[#5B72EE] to-[#29B9E7]"
+                onClick={onToggle}
+                className={`transition-all duration-300 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4 pointer-events-none"
                     }`}
-                aria-label={isOpen ? "Close chat" : "Open chat"}
             >
-                {isOpen ? (
-                    <X className="w-6 h-6 md:w-7 md:h-7 text-white" />
-                ) : (
-                    <MessageCircle className="w-6 h-6 md:w-7 md:h-7 text-white" />
-                )}
+                <div className="flex items-center gap-3 bg-gradient-to-r from-[#5B72EE] to-[#29B9E7] hover:from-[#4a61dd] hover:to-[#1fa8d6] px-4 py-3 rounded-full shadow-2xl transition-all hover:scale-105">
+                    <MessageCircle className="w-5 h-5 text-white" />
+                    <span className="text-white font-medium text-sm">Career Assistant</span>
+                </div>
             </button>
 
             {/* Chat Modal */}
@@ -177,7 +176,7 @@ export function CareerAssistant() {
                     </div>
 
                     {/* Quick Replies */}
-                    <div className="px-4 py-2 bg-white border-t border-gray-100 flex gap-2 overflow-x-auto">
+                    <div className="px-4 py-2 bg-white border-t border-gray-100 flex gap-2 overflow-x-auto no-scrollbar">
                         {quickReplies.map((reply) => (
                             <button
                                 key={reply}
