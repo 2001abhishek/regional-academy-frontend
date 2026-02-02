@@ -2,10 +2,10 @@ import type React from "react"
 import type { Metadata } from "next"
 import { Exo, Poppins, Dancing_Script } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
-import { AnnouncementBar} from "@/components/layout/announcement-bar"
+import { AnnouncementBar } from "@/components/layout/announcement-bar"
 import { Header } from "@/components/layout/header"
 import { Footer } from "@/components/layout/footer"
-import { CareerAssistant } from "@/components/career-assistant"
+import { SupportButton } from "@/components/support-button"
 import { Toaster } from "@/components/ui/toaster"
 import "./globals.css"
 import { ThemeProvider } from "@/contexts/theme-context"
@@ -53,7 +53,7 @@ export default function RootLayout({
             {children}
           </main>
           <Footer />
-          <CareerAssistant />
+          <SupportButton />
           <Analytics />
           <Toaster />
         </body>
