@@ -59,6 +59,8 @@
   --purple: #a855f7;
   --purple-gradient: #6b5ce7;
   --cyan-gradient: #25c3d4;
+  --whatsapp: #25D366;
+  --whatsapp-hover: #128C7E;
 
   /* Shadow variables */
   --shadow-card: 0 30px 90px -35px rgba(0, 0, 0, 0.22);
@@ -311,6 +313,7 @@
   0% {
     transform: translateX(0%);
   }
+
   100% {
     transform: translateX(-50%);
   }

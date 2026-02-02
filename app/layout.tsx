@@ -5,7 +5,7 @@ import { Analytics } from "@vercel/analytics/next"
 import { AnnouncementBar } from "@/components/layout/announcement-bar"
 import { Header } from "@/components/layout/header"
 import { Footer } from "@/components/layout/footer"
-import { SupportButton } from "@/components/support-button"
+import { FloatingButton } from "@/components/floating-button"
 import { Toaster } from "@/components/ui/toaster"
 import "./globals.css"
 import { ThemeProvider } from "@/contexts/theme-context"
@@ -53,7 +53,7 @@ export default function RootLayout({
             {children}
           </main>
           <Footer />
-          <SupportButton />
+          <FloatingButton />
           <Analytics />
           <Toaster />
         </body>
