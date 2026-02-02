@@ -1,7 +1,7 @@
 "use client"
 
 import { useState, useRef, useEffect } from "react"
-import { MessageCircle, Send, Bot, User } from "lucide-react"
+import { MessageCircle, Send, Bot, User, X } from "lucide-react"
 import { Button } from "@/components/ui/button"
 
 interface Message {
@@ -29,11 +29,11 @@ const quickReplies = [
 
 interface CareerAssistantButtonProps {
     isVisible: boolean
-    onToggle: () => void
-    isOpen: boolean
+    onClose: () => void
 }
 
-export function CareerAssistantButton({ isVisible, onToggle, isOpen }: CareerAssistantButtonProps) {
+export function CareerAssistantButton({ isVisible, onClose }: CareerAssistantButtonProps) {
+    const [isChatOpen, setIsChatOpen] = useState(false)
     const [messages, setMessages] = useState<Message[]>(initialMessages)
     const [inputValue, setInputValue] = useState("")
     const [isTyping, setIsTyping] = useState(false)
@@ -104,29 +104,42 @@ export function CareerAssistantButton({ isVisible, onToggle, isOpen }: CareerAss
         <>
             {/* Trigger Button */}
             <button
-                onClick={onToggle}
+                onClick={() => {
+                    setIsChatOpen(!isChatOpen)
+                    onClose()
+                }}
                 aria-label="Career Assistant"
                 className={`transition-all duration-300 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4 pointer-events-none"
                     }`}
             >
-                <div className="w-12 h-12 md:w-14 md:h-14 rounded-full bg-gradient-to-r from-[#5B72EE] to-[#29B9E7] hover:from-[#4a61dd] hover:to-[#1fa8d6] shadow-2xl transition-all hover:scale-110 flex items-center justify-center cursor-pointer">
-                    <MessageCircle className="w-6 h-6 md:w-7 md:h-7 text-white" />
+                <div className="flex items-center gap-3 bg-gradient-to-r from-[#5B72EE] to-[#29B9E7] hover:from-[#4a61dd] hover:to-[#1fa8d6] px-6 py-3 rounded-full shadow-2xl transition-all hover:scale-105 cursor-pointer">
+                    <MessageCircle className="w-5 h-5 text-white" />
+                    <span className="text-white font-medium text-sm">Chat Bot</span>
                 </div>
             </button>
 
             {/* Chat Modal */}
-            {isOpen && (
+            {isChatOpen && (
                 <div className="fixed bottom-24 md:bottom-28 right-4 md:right-6 z-50 w-[calc(100%-2rem)] sm:w-[380px] bg-white rounded-2xl shadow-2xl border border-gray-200 overflow-hidden animate-in slide-in-from-bottom-5 fade-in duration-300">
                     {/* Header */}
                     <div className="bg-gradient-to-r from-[#5B72EE] to-[#29B9E7] p-4 text-white">
-                        <div className="flex items-center gap-3">
-                            <div className="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center">
-                                <Bot className="w-6 h-6" />
+                        <div className="flex items-center justify-between">
+                            <div className="flex items-center gap-3">
+                                <div className="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center">
+                                    <Bot className="w-6 h-6" />
+                                </div>
+                                <div>
+                                    <h3 className="font-semibold text-lg">Career Assistant</h3>
+                                    <p className="text-xs text-white/80">Online • Ready to help</p>
+                                </div>
                             </div>
-                            <div>
-                                <h3 className="font-semibold text-lg">Career Assistant</h3>
-                                <p className="text-xs text-white/80">Online • Ready to help</p>
-                            </div>
+                            <button
+                                onClick={() => setIsChatOpen(false)}
+                                className="w-8 h-8 rounded-full hover:bg-white/20 flex items-center justify-center transition-colors"
+                                aria-label="Close chat"
+                            >
+                                <X className="w-5 h-5" />
+                            </button>
                         </div>
                     </div>
 
