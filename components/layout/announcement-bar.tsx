@@ -30,7 +30,7 @@ export function AnnouncementBar() {
           <Link
             key={index}
             href={item.href}
-            className="flex items-center gap-2 px-8 py-3 text-sm md:text-[15px] font-poppins hover:underline"
+            className="flex items-center gap-2 px-8 py-2 text-sm md:text-[15px] font-poppins hover:underline"
           >
             <Megaphone className="h-4 w-4" />
             <span className="font-medium">{item.text}</span>
