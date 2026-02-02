@@ -2,10 +2,24 @@
 
 import { Download, Briefcase } from "lucide-react"
 import Link from "next/link"
-import { getInstitutionsList } from "@/app/api/institutions"
 
-export function CollegesSection() {
-  const colleges = getInstitutionsList()
+interface College {
+  name: string
+  location: string
+  duration: string
+  students: string
+  image: string
+  slug: string
+  salary: string
+  country: string
+  type: string
+}
+
+interface CollegesSectionProps {
+  colleges: College[]
+}
+
+export function CollegesSection({ colleges }: CollegesSectionProps) {
 
   return (
     <section className="py-10 md:py-16 bg-[var(--section-bg)]">

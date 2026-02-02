@@ -9,14 +9,18 @@ import { NewsBlogs } from "@/components/home/news-blogs"
 import CompareColleges from "@/components/home/compare-colleges"
 import { StudentsReview } from "@/components/home/students-review"
 import { CareerPlacements } from "@/components/home/career-placements"
+import { getInstitutionsList } from "@/app/api/institutions"
 
 export default function HomePage() {
+    // Fetch data on the server
+    const colleges = getInstitutionsList()
+
     return (
         <>
             <HeroSection />
             <StatsSection />
             <CategoriesSection />
-            <CollegesSection />
+            <CollegesSection colleges={colleges} />
             <StudyPlace />
             <CompareColleges />
             <CareerPlacements />
