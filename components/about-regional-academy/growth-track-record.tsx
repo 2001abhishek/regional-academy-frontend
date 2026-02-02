@@ -1,95 +1,180 @@
 "use client"
 
-import { Card, CardContent } from "@/components/ui/card"
+import {
+  ResponsiveContainer,
+  ComposedChart,
+  Bar,
+  Line,
+  XAxis,
+  YAxis,
+  Tooltip,
+} from "recharts"
 import { Users, Building2, Award, TrendingUp } from "lucide-react"
+import { AnimatedCounter } from "@/components/ui/animated-counter"
 
-export function GrowthTrackRecord() {
-    return (
-        <section className="py-16 md:py-24 bg-muted/30">
-            <div className="container mx-auto px-4 max-w-6xl">
-                <div className="flex flex-col md:flex-row items-end justify-between mb-12 gap-6">
-                    <div>
-                        <h2 className="text-3xl font-heading font-bold text-foreground mb-4">Our Growth Story</h2>
-                        <p className="text-muted-foreground max-w-xl">
-                            From our inception in 2015 to becoming a beacon of guidance in 2025.
-                        </p>
-                    </div>
-                </div>
+const chartData = [
+  { year: "2015", bars: 20, growth: 25 },
+  { year: "2018", bars: 35, growth: 40 },
+  { year: "2021", bars: 55, growth: 30 },
+  { year: "2025", bars: 75, growth: 50 },
+]
 
-                {/* Animated Progress / Timeline */}
-                <div className="mb-16 bg-white p-8 rounded-2xl shadow-sm border border-border">
-                    <div className="relative pt-8 pb-4">
-                        {/* Timeline Line */}
-                        <div className="absolute top-1/2 left-0 w-full h-1 bg-gray-100 -translate-y-1/2 rounded-full overflow-hidden">
-                            <div className="h-full bg-gradient-to-r from-primary to-secondary w-full origin-left animate-[width_2s_ease-out]" />
-                        </div>
+const stats = [
+  {
+    icon: Users,
+    value: 10000,
+    suffix: "+",
+    label: "Successful Admissions",
+    bg: "from-blue-50 to-indigo-100",
+  },
+  {
+    icon: Building2,
+    value: 250,
+    suffix: "+",
+    label: "Partner Colleges",
+    bg: "from-sky-50 to-blue-100",
+  },
+  {
+    icon: Award,
+    value: 10,
+    suffix: "+",
+    label: "Years of Excellence",
+    bg: "from-pink-50 to-rose-100",
+  },
+  {
+    icon: TrendingUp,
+    value: 98,
+    suffix: "%",
+    label: "Student Satisfaction",
+    bg: "from-amber-50 to-orange-100",
+  },
+]
 
-                        {/* Points */}
-                        <div className="relative flex justify-between w-full">
-                            <div className="flex flex-col items-center gap-4">
-                                <div className="w-4 h-4 rounded-full bg-primary ring-4 ring-white shadow-md z-10" />
-                                <div className="text-center">
-                                    <span className="font-bold text-foreground block">2015</span>
-                                    <span className="text-xs text-muted-foreground">Inception</span>
-                                </div>
-                            </div>
-                            <div className="flex flex-col items-center gap-4">
-                                <div className="w-4 h-4 rounded-full bg-primary ring-4 ring-white shadow-md z-10" />
-                                <div className="text-center">
-                                    <span className="font-bold text-foreground block">10,000+</span>
-                                    <span className="text-xs text-muted-foreground">Admissions</span>
-                                </div>
-                            </div>
-                            <div className="flex flex-col items-center gap-4">
-                                <div className="w-4 h-4 rounded-full bg-primary ring-4 ring-white shadow-md z-10" />
-                                <div className="text-center">
-                                    <span className="font-bold text-foreground block">250+</span>
-                                    <span className="text-xs text-muted-foreground">Colleges</span>
-                                </div>
-                            </div>
-                            <div className="flex flex-col items-center gap-4">
-                                <div className="w-4 h-4 rounded-full bg-primary ring-4 ring-white shadow-md z-10" />
-                                <div className="text-center">
-                                    <span className="font-bold text-foreground block">2025</span>
-                                    <span className="text-xs text-muted-foreground">Global Network</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+export default function PremiumGrowthSection() {
+  return (
+    <section className="py-20 bg-[#0b1220]">
+      <div className="max-w-7xl mx-auto px-6">
 
-                {/* Stats Grid */}
-                <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
-                    <Card className="border-none shadow-md bg-gradient-to-br from-primary/5 to-transparent">
-                        <CardContent className="p-6 text-center space-y-2">
-                            <Users className="w-8 h-8 text-primary mx-auto mb-2" />
-                            <h3 className="text-3xl font-bold text-foreground">10,000+</h3>
-                            <p className="text-sm text-muted-foreground font-medium">Successful Admissions</p>
-                        </CardContent>
-                    </Card>
-                    <Card className="border-none shadow-md bg-gradient-to-br from-indigo-50 to-transparent">
-                        <CardContent className="p-6 text-center space-y-2">
-                            <Building2 className="w-8 h-8 text-indigo-500 mx-auto mb-2" />
-                            <h3 className="text-3xl font-bold text-foreground">250+</h3>
-                            <p className="text-sm text-muted-foreground font-medium">Partner Colleges</p>
-                        </CardContent>
-                    </Card>
-                    <Card className="border-none shadow-md bg-gradient-to-br from-pink-50 to-transparent">
-                        <CardContent className="p-6 text-center space-y-2">
-                            <Award className="w-8 h-8 text-pink-500 mx-auto mb-2" />
-                            <h3 className="text-3xl font-bold text-foreground">10+</h3>
-                            <p className="text-sm text-muted-foreground font-medium">Years of Excellence</p>
-                        </CardContent>
-                    </Card>
-                    <Card className="border-none shadow-md bg-gradient-to-br from-orange-50 to-transparent">
-                        <CardContent className="p-6 text-center space-y-2">
-                            <TrendingUp className="w-8 h-8 text-orange-500 mx-auto mb-2" />
-                            <h3 className="text-3xl font-bold text-foreground">98%</h3>
-                            <p className="text-sm text-muted-foreground font-medium">Student Satisfaction</p>
-                        </CardContent>
-                    </Card>
-                </div>
+        {/* Heading */}
+        <div className="mb-12">
+          <h2 className="text-3xl md:text-4xl font-exo font-bold text-white">
+            Our Growth Story
+          </h2>
+          <p className="mt-2 text-slate-400 font-poppins max-w-xl">
+            From our inception in 2015 to becoming a trusted academic guide by 2025
+          </p>
+        </div>
+
+        {/* Chart Card */}
+        <div className="relative rounded-3xl bg-gradient-to-br from-[#0e1627] to-[#020617] p-6 md:p-10 shadow-[0_0_60px_rgba(34,211,238,0.15)]">
+
+          {/* Glow */}
+          <div className="absolute inset-0 rounded-3xl bg-[radial-gradient(circle_at_top,#1e3a8a30,transparent_60%)]" />
+
+          <div className="relative h-[360px]">
+            <ResponsiveContainer width="100%" height="100%">
+              <ComposedChart data={chartData}>
+
+                <Bar
+                  dataKey="bars"
+                  barSize={42}
+                  radius={[8, 8, 0, 0]}
+                  fill="url(#barGradient)"
+                  animationDuration={1200}
+                />
+
+                <Line
+                  type="monotone"
+                  dataKey="growth"
+                  stroke="#22d3ee"
+                  strokeWidth={3}
+                  dot={{
+                    r: 6,
+                    fill: "#22d3ee",
+                    stroke: "#67e8f9",
+                    strokeWidth: 2,
+                  }}
+                  activeDot={{ r: 9 }}
+                  animationDuration={1600}
+                />
+
+                <XAxis
+                  dataKey="year"
+                  tick={{ fill: "#94a3b8", fontFamily: "Poppins" }}
+                  axisLine={false}
+                />
+
+                <YAxis
+                  tick={{ fill: "#94a3b8", fontFamily: "Poppins" }}
+                  axisLine={false}
+                />
+
+                <Tooltip
+                  contentStyle={{
+                    backgroundColor: "#020617",
+                    border: "1px solid #22d3ee",
+                    borderRadius: "12px",
+                    color: "#e5e7eb",
+                    fontFamily: "Poppins",
+                  }}
+                />
+
+                <defs>
+                  <linearGradient id="barGradient" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stopColor="#38bdf8" stopOpacity={0.9} />
+                    <stop offset="100%" stopColor="#1e40af" stopOpacity={0.4} />
+                  </linearGradient>
+                </defs>
+
+              </ComposedChart>
+            </ResponsiveContainer>
+          </div>
+
+          {/* Legend */}
+          <div className="flex justify-center gap-8 mt-6 text-sm font-poppins text-slate-300">
+            <div className="flex items-center gap-2">
+              <span className="w-3 h-3 rounded-sm bg-blue-500" />
+              Growth Volume
             </div>
-        </section>
-    )
+            <div className="flex items-center gap-2">
+              <span className="w-3 h-3 rounded-full bg-cyan-400 shadow-[0_0_12px_#22d3ee]" />
+              Growth Trend
+            </div>
+          </div>
+        </div>
+
+        {/* Stats Cards */}
+        <div className="mt-16 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          {stats.map((stat, index) => {
+            const Icon = stat.icon
+            return (
+              <div
+                key={index}
+                className={`
+                  rounded-2xl
+                  bg-gradient-to-br ${stat.bg}
+                  p-6
+                  shadow-md
+                  hover:shadow-xl
+                  transition-all
+                  duration-300
+                  hover:-translate-y-2
+                `}
+              >
+                <Icon className="w-8 h-8 text-blue-600 mb-4" />
+
+                <div className="text-3xl font-exo font-bold text-[#1f2a44]">
+                  <AnimatedCounter value={stat.value} suffix={stat.suffix} />
+                </div>
+
+                <p className="mt-1 text-sm text-gray-600 font-poppins">
+                  {stat.label}
+                </p>
+              </div>
+            )
+          })}
+        </div>
+      </div>
+    </section>
+  )
 }
