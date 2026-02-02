@@ -29,7 +29,7 @@ export function Footer() {
             <div className="flex gap-3 text-white/70 text-sm leading-relaxed">
               <MapPin className="w-5 h-5 shrink-0 text-primary mt-1" />
               <p>
-                Regional Academy, Jagamara Road, Near Royal Enfield Showroom, Bhubaneswar, Odisha - 751030
+                123 Education Lane, Knowledge Park III, Greater Noida, Uttar Pradesh 201306, India
               </p>
             </div>
             <div className="flex items-center gap-3">
@@ -80,44 +80,52 @@ export function Footer() {
             </div>
           </div>
 
-          {/* India Locations */}
+          {/* Regional Centers Column 1 */}
           <div>
             <h3 className="font-heading font-semibold text-xl mb-4 text-primary-foreground flex items-center gap-2">
-              India <span>🇮🇳</span>
+              Regional Centers
             </h3>
             <div className="space-y-4 text-sm text-white/70">
               <div className="space-y-1">
-                <p className="font-bold text-white">Bengaluru</p>
-                <p>Pride Hulkul, 6th floor, No 116, Lalbagh Road, Bengaluru, Karnataka - 560027</p>
+                <p className="font-bold text-white">Mumbai, Maharashtra</p>
+                <p>Regional Center - West</p>
               </div>
               <div className="space-y-1">
-                <p className="font-bold text-white">Kolkata</p>
-                <p>Godrej Genesis, 15th floor, 1509, Salt lake Sector 5, Kolkata, West Bengal - 700091</p>
+                <p className="font-bold text-white">Visakhapatnam, Andhra Pradesh</p>
+                <p>Regional Center - South East</p>
               </div>
               <div className="space-y-1">
-                <p className="font-bold text-white">Jaipur</p>
-                <p>6th & 7th Floor, 29, Moji Colony, Calgiri Marg, Malviya Nagar, Jaipur, Rajasthan - 302017</p>
+                <p className="font-bold text-white">Delhi</p>
+                <p>Regional Center - North</p>
               </div>
               <div className="space-y-1">
-                <p className="font-bold text-white">Gurugram</p>
-                <p>6th Floor, Regional Academy Office, Capital Cityscape, Sector 66, Gurugram, Haryana 122102</p>
+                <p className="font-bold text-white">Patna, Bihar</p>
+                <p>Regional Center - East</p>
               </div>
             </div>
           </div>
 
-          {/* Saudi Arabia Locations */}
+          {/* Regional Centers Column 2 */}
           <div>
             <h3 className="font-heading font-semibold text-xl mb-4 text-primary-foreground flex items-center gap-2">
-              Saudi Arabia <span>🇸🇦</span>
+              &nbsp;
             </h3>
             <div className="space-y-4 text-sm text-white/70">
               <div className="space-y-1">
-                <p className="font-bold text-white">Riyadh</p>
-                <p>Al Olaya District, King Fahd Road, Riyadh, Saudi Arabia</p>
+                <p className="font-bold text-white">Ranchi, Jharkhand</p>
+                <p>Regional Center - Jharkhand</p>
               </div>
               <div className="space-y-1">
-                <p className="font-bold text-white">Jeddah</p>
-                <p>Prince Sultan Road, Al Zahra District, Jeddah, Saudi Arabia</p>
+                <p className="font-bold text-white">Jaipur, Rajasthan</p>
+                <p>Regional Center - Rajasthan</p>
+              </div>
+              <div className="space-y-1">
+                <p className="font-bold text-white">Kolkata, West Bengal</p>
+                <p>Regional Center - East</p>
+              </div>
+              <div className="space-y-1">
+                <p className="font-bold text-white">Chennai, Tamil Nadu</p>
+                <p>Regional Center - South</p>
               </div>
             </div>
           </div>
