@@ -2,11 +2,15 @@
 
 import Link from "next/link"
 import { Megaphone } from "lucide-react"
-
+import { EnquiryForm } from "@/components/enquiry-form"
 const announcements = [
   {
+    text: "JEE Main 2026 Session 2 Registration LIVE • Apply Now",
+    href: "/news/jee-main-2026",
+  },
+  {
     text: "Admissions Open for 2026 • Apply Early & Get Priority Counselling",
-    href: "/enquiry-form",
+     href: "/enquiry-form",
   },
   {
     text: "JEE • NEET • CAT • GATE 2026 — Entrance Exam Updates Live",
@@ -37,6 +41,6 @@ export function AnnouncementBar() {
           </Link>
         ))}
       </div>
-      </div>
+    </div>
   )
 }
