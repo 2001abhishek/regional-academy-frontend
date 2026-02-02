@@ -29,7 +29,7 @@ export function Footer() {
             <div className="flex gap-3 text-white/70 text-sm leading-relaxed">
               <MapPin className="w-5 h-5 shrink-0 text-primary mt-1" />
               <p>
-                123 Education Lane, Knowledge Park III, Greater Noida, Uttar Pradesh 201306, India
+                Shining Villa, 7Q5W+CHG, Jagamara, Bhubaneswar, Odisha 751030, India
               </p>
             </div>
             <div className="flex items-center gap-3">
