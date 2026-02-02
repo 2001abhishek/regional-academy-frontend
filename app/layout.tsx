@@ -8,6 +8,8 @@ import { Footer } from "@/components/layout/footer"
 import { FloatingButton } from "@/components/floating-button"
 import { Toaster } from "@/components/ui/toaster"
 import "./globals.css"
+import { LaunchGate } from "@/components/LaunchGate"
+
 import { ThemeProvider } from "@/contexts/theme-context"
 
 const exo = Exo({
@@ -47,6 +49,7 @@ export default function RootLayout({
     <ThemeProvider>
       <html lang="en">
         <body className={`${exo.variable} ${poppins.variable} ${dancingScript.variable} font-sans antialiased`}>
+          <LaunchGate targetDateStr={process.env.NEXT_PUBLIC_SITE_LIVE_AT} />
           <AnnouncementBar />
           <Header />
           <main className="min-h-screen">
