@@ -32,12 +32,33 @@ const dancingScript = Dancing_Script({
   display: 'swap',
 })
 
-export const metadata: Metadata = {
-  title: "Regional Academy - Your Gateway to Top Colleges",
-  description: "Career counseling and admission guidance for top colleges in India & Abroad",
-  icons: {
-    icon: '/favicon.png',
-  },
+export async function generateMetadata(): Promise<Metadata> {
+  const targetDateStr = process.env.NEXT_PUBLIC_SITE_LIVE_AT
+
+  // Check if current time is before target time, need to remove letter
+  const isLocked = targetDateStr ? new Date() < new Date(targetDateStr) : false
+
+  if (isLocked) {
+    return {
+      title: "System Connecting...",
+      description: "Establishing secure connection to Regional Academy global servers.",
+      icons: {
+        icon: 'data:image/x-icon;base64,AA', // Minimal or transparent favicon
+      },
+      robots: {
+        index: false,
+        follow: false,
+      }
+    }
+  }
+
+  return {
+    title: "Regional Academy - Your Gateway to Top Colleges",
+    description: "Career counseling and admission guidance for top colleges in India & Abroad",
+    icons: {
+      icon: '/favicon.png',
+    },
+  }
 }
 
 export default function RootLayout({
@@ -49,7 +70,7 @@ export default function RootLayout({
     <ThemeProvider>
       <html lang="en">
         <body className={`${exo.variable} ${poppins.variable} ${dancingScript.variable} font-sans antialiased`}>
-          <LaunchGate targetDateStr={process.env.NEXT_PUBLIC_SITE_LIVE_AT} />
+          <LaunchGate targetDateStr={process.env.NEXT_PUBLIC_SITE_LIVE_AT} /> {/* remove this letter*/}
           <AnnouncementBar />
           <Header />
           <main className="min-h-screen">
