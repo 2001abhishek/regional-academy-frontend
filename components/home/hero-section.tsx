@@ -100,37 +100,27 @@ export function HeroSection() {
           </div>
 
           {/* CTA Buttons - Responsive: Circular icons on mobile, Pill buttons on desktop */}
-          <div className="flex flex-row gap-6 md:gap-4 w-full md:w-auto justify-center lg:justify-start">
+          <div className="flex flex-row gap-6 md:gap-4 w-full max-w-[650px] justify-center">
             <EnquiryForm
               trigger={
-                <button className="flex flex-col md:flex-row items-center md:justify-between gap-2 md:gap-0 w-auto md:w-[240px] px-0 md:px-7 py-0 md:py-4 cursor-pointer group md:rounded-full md:bg-gradient-to-r md:from-primary md:to-[var(--purple)] md:border-[3px] md:border-white/30 md:hover:shadow-xl md:transition-all">
-                  <div className="w-14 h-14 md:w-auto md:h-auto rounded-full bg-gradient-to-r from-primary to-[var(--purple)] md:bg-none md:bg-transparent text-white font-medium text-base shadow-lg md:shadow-none hover:shadow-xl md:hover:shadow-none transition-all hover:scale-105 md:hover:scale-100 flex items-center justify-center md:block">
-                    <svg className="w-7 h-7 md:hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
-                      <path strokeLinecap="round" strokeLinejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                      <path strokeLinecap="round" strokeLinejoin="round" d="M9 10a1 1 0 011-1h4a1 1 0 011 1v4a1 1 0 01-1 1h-4a1 1 0 01-1-1v-4z" />
-                    </svg>
-                    <span className="hidden md:inline">Enquire Now</span>
-                  </div>
-                  <span className="text-white text-sm font-medium md:hidden">Enquire Now</span>
-                  <ArrowUpRight className="hidden md:block h-5 w-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
+                <button className="flex items-center justify-center md:justify-between gap-1.5 md:gap-2 flex-1 md:flex-none md:w-[240px] px-4 py-2.5 md:px-7 md:py-4 cursor-pointer group rounded-full bg-gradient-to-r from-primary to-[var(--purple)] border-[1.5px] md:border-[3px] border-white/30 shadow-lg hover:shadow-xl transition-all active:scale-95">
+                  <span className="text-white font-semibold md:font-medium text-xs md:text-base whitespace-nowrap">Enquire Now</span>
+                  <ArrowUpRight className="h-3.5 w-3.5 md:h-5 md:w-5 text-white group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
                 </button>
               }
             />
 
-
-
             <a
               href="/home/study-abroad"
-              className="flex flex-col md:flex-row items-center md:justify-between gap-2 md:gap-0 w-auto md:w-[240px] px-0 md:px-7 py-0 md:py-4 cursor-pointer group md:rounded-full md:bg-gradient-to-r md:from-[var(--study-abroad-primary)] md:to-[var(--study-abroad-secondary)] md:border-[3px] md:border-white/30 md:hover:shadow-xl md:hover:opacity-90 md:transition-all"
+              className="flex items-center justify-center md:justify-between gap-1.5 md:gap-2 flex-1 md:flex-none md:w-[240px] px-4 py-2.5 md:px-7 md:py-4 cursor-pointer group rounded-full bg-gradient-to-r from-[var(--study-abroad-primary)] to-[var(--study-abroad-secondary)] border-[1.5px] md:border-[3px] border-white/30 shadow-lg hover:shadow-xl transition-all active:scale-95"
             >
-              <div className="w-14 h-14 md:w-auto md:h-auto rounded-full bg-gradient-to-r from-[var(--study-abroad-primary)] to-[var(--study-abroad-secondary)] md:bg-none md:bg-transparent text-white font-medium text-base shadow-lg md:shadow-none hover:shadow-xl md:hover:shadow-none transition-all hover:scale-105 md:hover:scale-100 flex items-center justify-center md:flex md:flex-row md:items-center md:gap-2">
-                <svg className="w-7 h-7 md:w-5 md:h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
+              <div className="flex items-center gap-1.5 md:gap-2">
+                <svg className="w-3.5 h-3.5 md:w-5 md:h-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
                   <path strokeLinecap="round" strokeLinejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
                 </svg>
-                <span className="hidden md:inline">Study Abroad</span>
+                <span className="text-white font-semibold md:font-medium text-xs md:text-base whitespace-nowrap">Study Abroad</span>
               </div>
-              <span className="text-white text-sm font-medium md:hidden">Study Abroad</span>
-              <ArrowUpRight className="hidden md:block h-5 w-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
+              <ArrowUpRight className="h-3.5 w-3.5 md:h-5 md:w-5 text-white group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
             </a>
           </div>
         </div>
