@@ -38,20 +38,20 @@ export default function JeeMainNewsPage() {
                         </Badge>
                         <div className="flex items-center gap-1.5 text-sm text-muted-foreground">
                             <Calendar className="w-4 h-4" />
-                            <span>Jan 24, 2026</span>
+                            <span>Feb 02, 2026</span>
                         </div>
                         <div className="flex items-center gap-1.5 text-sm text-muted-foreground">
                             <Clock className="w-4 h-4" />
-                            <span>5 min read</span>
+                            <span>4 min read</span>
                         </div>
                     </div>
 
                     <h1 className="text-3xl md:text-5xl font-heading font-bold text-foreground leading-tight mb-6">
-                        JEE Main 2026 Session 1: Exams Underway with New Facial Biometric Authentication
+                        JEE Main 2026 Session 2: Registration Open from Feb 01 to Feb 25
                     </h1>
 
                     <p className="text-xl text-muted-foreground leading-relaxed max-w-3xl">
-                        NTA has introduced strict security measures including mandatory facial recognition for the January session. Exams continue till January 29th across 500+ centers.
+                        NTA has opened online applications for JEE Main 2026 Session 2. Candidates can apply from <strong>01 February to 25 February 2026</strong>. Exams are scheduled to be held between <strong>02 April and 09 April 2026</strong>.
                     </p>
                 </header>
 
@@ -59,7 +59,7 @@ export default function JeeMainNewsPage() {
                 <div className="relative w-full aspect-video md:aspect-[21/9] rounded-3xl overflow-hidden mb-12 shadow-2xl border border-border/50">
                     <Image
                         src="/news/jee-main.png"
-                        alt="JEE Main 2026 Exam Hall"
+                        alt="JEE Main 2026 Session 2"
                         fill
                         className="object-cover"
                         priority
@@ -72,54 +72,54 @@ export default function JeeMainNewsPage() {
                     {/* Article Body */}
                     <article className="prose prose-lg dark:prose-invert max-w-none">
                         <p className="lead">
-                            The first session of the Joint Entrance Examination (JEE) Main 2026 is currently in full swing, having commenced on <strong>January 21, 2026</strong>. With over 12 lakh candidates registered, the National Testing Agency (NTA) has rolled out significant updates to ensure a fair and secure examination process.
+                            The National Testing Agency (NTA) has officially commenced the registration process for the <strong>Joint Entrance Examination (JEE) Main 2026 Session 2</strong> starting from February 1, 2026. This session grants a second opportunity for aspirants to improve their scores or for new candidates to appear for the first time.
                         </p>
 
                         <h2 className="flex items-center gap-3 text-foreground mt-8 mb-4 font-heading text-2xl font-bold">
                             <UserCheck className="w-6 h-6 text-primary" />
-                            Biometric Authentication: What's New?
+                            Session 2 Registration Details
                         </h2>
                         <p className="text-muted-foreground">
-                            In a major move to curb impersonation and malpractice, NTA has mandated <strong>facial biometric authentication</strong> for all candidates. This replaces the traditional process and integrates seamlessly with Aadhaar verification.
+                            The application window is open for a limited time. Candidates must complete their registration before the deadline to avoid any last-minute technical glitches.
                         </p>
+
                         <Card className="my-6 bg-primary/5 border-primary/20">
                             <CardContent className="pt-6">
                                 <h4 className="font-semibold text-primary mb-2 flex items-center gap-2">
                                     <CheckCircle2 className="w-5 h-5" />
-                                    Exam Day Protocol
+                                    Key Dates & Deadlines
                                 </h4>
                                 <ul className="space-y-2 text-sm text-muted-foreground">
-                                    <li>• Arrive at least <strong>60 minutes early</strong> for biometric checks.</li>
-                                    <li>• Valid ID proof (Aadhaar Card preferred) is mandatory.</li>
-                                    <li>• Facial recognition will be performed at entry and during the exam.</li>
-                                    <li>• Candidates wearing masks must remove them for verification.</li>
+                                    <li>• <strong>Application Start Date:</strong> 01 February 2026</li>
+                                    <li>• <strong>Submission Deadline:</strong> 25 February 2026 (up to 09:00 PM)</li>
+                                    <li>• <strong>Fee Payment Deadline:</strong> 25 February 2026 (up to 11:50 PM)</li>
+                                    <li>• <strong>Exam Dates:</strong> 02, 03, 04, 05, 06, 07, 08, and 09 April 2026 (Tentative)</li>
                                 </ul>
                             </CardContent>
                         </Card>
 
+                        <h3 className="text-xl font-bold font-heading mt-6 mb-3">How to Apply?</h3>
+                        <ul className="list-disc pl-6 space-y-2 text-muted-foreground marker:text-primary">
+                            <li><strong>Existing Candidates (Session 1):</strong> Can log in with their Session 1 Application Number and Password. They only need to choose the paper, medium, State code of eligibility, cities for Session 2, and pay the examination fees.</li>
+                            <li><strong>New Candidates:</strong> Must register afresh using their basic details and generate a new Application Number.</li>
+                        </ul>
+
                         <h2 className="text-foreground mt-10 mb-4 font-heading text-2xl font-bold">
-                            Admit Card Release Status
+                            Admit Card & Result Expectations
                         </h2>
                         <p className="text-muted-foreground">
-                            NTA has released admit cards in phases to manage server load.
+                            The City Intimation Slip is expected to be released by the <strong>second week of March 2026</strong>, while Admit Cards will typically be available for download <strong>3-4 days before the actual date of examination</strong> (approx. March 30, 2026).
                         </p>
-                        <ul className="list-disc pl-6 space-y-2 text-muted-foreground marker:text-primary">
-                            <li><strong>Phases 1 & 2 (Jan 21-24 Exams):</strong> Released on Jan 17.</li>
-                            <li><strong>Phase 3 (Jan 28-29 Exams):</strong> Released on Jan 24.</li>
-                        </ul>
-                        <p className="text-muted-foreground mt-4">
-                            Candidates appearing for the remaining shifts must download their hall tickets immediately from the official portal. Ensure the self-declaration form is filled but <em>not signed</em> (to be signed in front of the invigilator).
+                        <p className="text-muted-foreground mt-2">
+                            The NTA plans to declare the results for Session 2 tentatively by <strong>April 12, 2026</strong>.
                         </p>
 
                         <h2 className="flex items-center gap-3 text-foreground mt-10 mb-4 font-heading text-2xl font-bold">
                             <AlertTriangle className="w-6 h-6 text-destructive" />
-                            Important Advisory for Candidates
+                            Eligibility Criteria
                         </h2>
                         <p className="text-muted-foreground">
-                            Due to stricter frisking norms, avoid wearing jewelry, metallic items, or shoes with thick soles. Electronic devices, including smartwatches, are strictly prohibited inside the hall.
-                        </p>
-                        <p className="text-muted-foreground mt-2">
-                            For candidates in <strong>West Bengal</strong>, the January 23rd exam has been rescheduled due to Saraswati Puja celebrations. Please check your updated admit card for the revised date and venue.
+                            Candidates who have passed the Class 12/equivalent examination in <strong>2024, 2025</strong>, or are appearing in <strong>2026</strong> irrespective of their age are eligible to appear in JEE (Main) - 2026. There is no age limit for the candidates.
                         </p>
 
                         <div className="mt-12 p-6 bg-muted rounded-2xl border border-border">
@@ -131,10 +131,10 @@ export default function JeeMainNewsPage() {
                                         Official Website
                                     </Link>
                                 </Button>
-                                <Button asChild className="gap-2 text-white">
-                                    <Link href="https://jeemain.ntaonline.in" target="_blank">
-                                        <UserCheck className="w-4 h-4" />
-                                        Download Admit Card
+                                <Button asChild className="gap-2 text-white bg-red-600 hover:bg-red-700">
+                                    <Link href="https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/02/20260201612425163.pdf" target="_blank">
+                                        <Share2 className="w-4 h-4" />
+                                        Download Official Notice
                                     </Link>
                                 </Button>
                             </div>

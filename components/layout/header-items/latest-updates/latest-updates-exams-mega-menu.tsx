@@ -6,10 +6,10 @@ import { Badge } from "@/components/ui/badge"
 
 export const latestUpdates = [
     {
-        title: "JEE Main 2026 Session 1: Exam Underway",
+        title: "JEE Main 2026 Session 2: Registration Open",
         category: "Exam Alerts",
-        date: "Jan 25, 2026",
-        description: "NTA has commenced JEE Main 2026 Session 1 exams. Facial biometric auth enabled.",
+        date: "Feb 02, 2026",
+        description: "Applications open from Feb 01 to Feb 25. Exams scheduled for April 2026.",
         image: "/news/jee-main.png",
         link: "/news/jee-main-2026",
     },
