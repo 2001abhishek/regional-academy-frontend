@@ -3,24 +3,24 @@
     "country": "india",
     "type": "university",
     "name": "Silicon University",
-    "fullTitle": "Silicon University, Bhubaneswar: Admission, Courses, Fees & Placements",
+    "fullTitle": "Silicon University, Bhubaneswar: Admission 2026, Cutoff, Courses, Fees & Placements",
     "logo": "/institutions/silicon-logo.png",
-    "rating": 4.2,
-    "totalReviews": 0,
+    "rating": 4.3,
+    "totalReviews": 400,
     "location": "Bhubaneswar, Odisha",
-    "established": "2001",
-    "totalStudents": "NA",
-    "affiliation": "UGC, AICTE, NAAC",
-    "nirf_rank": "NA",
-    "description": "Silicon University (formerly Silicon Institute of Technology) is a private university located in Bhubaneswar, Odisha. Known for its strong academic discipline and engineering programs.",
+    "established": "2001 (University Status 2024)",
+    "totalStudents": "3,321",
+    "affiliation": "UGC, AICTE, NAAC 'A' Grade",
+    "nirf_rank": "161 (Engineering)",
+    "description": "Silicon University (formerly Silicon Institute of Technology), Bhubaneswar is a premier state private university established in 2001. Accredited by NAAC with an 'A' Grade and recognized by AICTE, it is renowned for its academic rigor and innovation. It secured the 161st rank in Engineering in NIRF 2023 and falls within the 151-300 band for Innovation. The university fosters a research-driven environment with specialized clubs like 'Scholars Club' and 'Campus Connect'.",
     "highlights": [
         {
             "label": "Established",
-            "value": "2001"
+            "value": "2001 (University 2024)"
         },
         {
             "label": "Institute Type",
-            "value": "Private University"
+            "value": "State Private University"
         },
         {
             "label": "University Category",
@@ -28,7 +28,7 @@
         },
         {
             "label": "Total Courses",
-            "value": "NA"
+            "value": "5 Degrees and 27 Courses"
         },
         {
             "label": "Approvals",
@@ -36,78 +36,230 @@
         },
         {
             "label": "Accreditation",
-            "value": "NAAC"
+            "value": "NAAC Grade 'A'"
         },
         {
-            "label": "QS Star Rating",
-            "value": "NA"
-        },
-        {
-            "label": "NIRF Ranking 2025",
-            "value": "NA"
+            "label": "NIRF Ranking 2023",
+            "value": "161 (Engineering), 151-300 (Innovation)"
         },
         {
             "label": "Exam Accepted",
-            "value": "JEE Main, OJEE, GATE"
+            "value": "JEE Main, OJEE, GATE, SUAT (Ph.D)"
         },
         {
             "label": "Campus Size",
-            "value": "NA"
+            "value": "19 acres"
         },
         {
             "label": "Student Count",
-            "value": "NA"
+            "value": "3,321"
         },
         {
             "label": "Faculty Count",
-            "value": "NA"
+            "value": "179"
         },
         {
             "label": "Gender Ratio",
-            "value": "NA"
+            "value": "Male 59% : Female 41%"
         },
         {
             "label": "Students Outside State",
-            "value": "NA"
+            "value": "52%"
         }
     ],
-    "rankings": [],
-    "courses": [],
+    "rankings": [
+        {
+            "body": "NIRF 2023",
+            "category": "Engineering",
+            "rank": "161st"
+        },
+        {
+            "body": "NIRF 2023",
+            "category": "Innovation",
+            "rank": "151-300 Band"
+        },
+        {
+            "body": "NAAC",
+            "category": "Accreditation",
+            "rank": "Grade A"
+        }
+    ],
+    "courses": [
+        {
+            "name": "B.Tech",
+            "duration": "4 Years",
+            "seats": "60-300",
+            "fee": "Unavailable",
+            "eligibility": "10+2 with Physics, Maths & Optional (Chem/Bio/IT) with 45% aggregate. JEE Main score.",
+            "specializations": [
+                "Computer Science & Engineering",
+                "Electronics & Communication",
+                "Electrical & Electronics",
+                "Electrical Engineering",
+                "Civil Engineering",
+                "Mechanical Engineering"
+            ]
+        },
+        {
+            "name": "M.Tech",
+            "duration": "2 Years",
+            "seats": "27",
+            "fee": "Unavailable",
+            "eligibility": "Bachelor's degree with 50% marks. GATE/OJEE/SUAT score.",
+            "specializations": []
+        },
+        {
+            "name": "MCA",
+            "duration": "2 Years",
+            "seats": "60",
+            "fee": "Unavailable",
+            "eligibility": "Graduation with 50% marks & Maths at 10+2/Graduation. OJEE score.",
+            "specializations": []
+        },
+        {
+            "name": "M.Sc",
+            "duration": "2 Years",
+            "seats": "120",
+            "fee": "Unavailable",
+            "eligibility": "Bachelor's degree with 55% marks.",
+            "specializations": []
+        },
+        {
+            "name": "Ph.D",
+            "duration": "3-5 Years",
+            "seats": "Unavailable",
+            "fee": "Unavailable",
+            "eligibility": "Master's degree with 60% marks. Written Test/Interview (SET).",
+            "specializations": []
+        }
+    ],
     "admissions": {
-        "process": [],
-        "importantDates": [],
-        "documentsRequired": []
+        "process": [
+            {
+                "step": 1,
+                "title": "Online Application",
+                "description": "Visit the official Silicon University website and fill the application form."
+            },
+            {
+                "step": 2,
+                "title": "Entrance Exam",
+                "description": "Appear for JEE Main (for B.Tech), OJEE/GATE (for PG), or Admission Test (SET for PhD)."
+            },
+            {
+                "step": 3,
+                "title": "Selection Rounds",
+                "description": "Selection based on entrance score, academic performance, and counselling."
+            },
+            {
+                "step": 4,
+                "title": "Document Verification",
+                "description": "Verify original documents and pay admission fees (One time: ₹20k for UG, ₹10k for PG)."
+            }
+        ],
+        "importantDates": [
+            {
+                "event": "Application Ongoing",
+                "date": "Currently Open"
+            }
+        ],
+        "documentsRequired": [
+            "Class 10th and 12th Marksheets",
+            "Graduation Marksheets",
+            "Entrance Exam Scorecard (JEE/OJEE/GATE)",
+            "College Leaving/Transfer Certificate",
+            "Migration Certificate",
+            "Caste Certificate (if applicable)",
+            "Aadhar Card",
+            "Passport Size Photos"
+        ]
     },
     "placements": {
-        "year": "2023-24",
+        "year": "2023",
         "stats": {
-            "highestPackage": "NA",
-            "averagePackage": "NA",
-            "placementRate": "NA",
-            "companiesVisited": "NA",
-            "totalOffers": "NA",
-            "medianPackage": "NA",
-            "studentsHigherStudies": "NA",
-            "avgChancePerStudent": "NA"
+            "highestPackage": "₹28.00 LPA",
+            "averagePackage": "₹5.80 LPA",
+            "placementRate": "93.95% (2023-24)",
+            "companiesVisited": "80",
+            "totalOffers": "246 Internships",
+            "medianPackage": "₹5.25 LPA",
+            "studentsHigherStudies": "79"
         },
         "departmentStats": [],
-        "topRecruiters": [],
-        "otherPlacementStats": [],
-        "trends": []
+        "topRecruiters": [
+            "Accenture",
+            "Adani Group",
+            "Amazon",
+            "Capgemini",
+            "Cognizant",
+            "Deloitte",
+            "HCL",
+            "PwC",
+            "SAP Labs",
+            "Tata Power",
+            "Blue Star",
+            "Spikewell",
+            "Aloha Technology",
+            "Acorn Globus"
+        ],
+        "otherPlacementStats": [
+            {
+                "category": "Overall (2023-24)",
+                "graduating": 525,
+                "placed": 419,
+                "medianPackage": "₹5.25 LPA"
+            },
+            {
+                "category": "Intake (2020-21)",
+                "graduating": "720 Intake",
+                "placed": "505 Admitted",
+                "medianPackage": "N/A"
+            }
+        ],
+        "trends": [
+            {
+                "year": "2024",
+                "placed": "419/525",
+                "medianPackage": "₹5.25 LPA"
+            }
+        ]
     },
-    "scholarships": [],
+    "scholarships": [
+        {
+            "name": "Gopabandhu Sikhya Sahayata Yojana",
+            "description": "State scholarship for financially weaker sections.",
+            "eligibility": "Annual family income < ₹1.20 Lakhs."
+        },
+        {
+            "name": "Post Matric Scholarship",
+            "description": "For SC/ST students.",
+            "eligibility": "Annual family income < ₹2.50 Lakhs."
+        },
+        {
+            "name": "Pragati Scholarship",
+            "description": "AICTE scholarship for girl students. Amount: ₹50,000 p.a.",
+            "eligibility": "Meritorious female students with excellent academic records."
+        },
+        {
+            "name": "Saksham Scholarship",
+            "description": "AICTE scholarship for differently-abled students. Amount: ₹50,000 p.a.",
+            "eligibility": "Students with disabilities pursuing technical courses."
+        }
+    ],
     "facilities": [
-        "Hostels",
-        "Library",
-        "Labs",
-        "Transport",
-        "Sports Complex",
-        "Cafeteria",
-        "Medical Facilities",
-        "Wi-Fi Campus"
+        "19-acre Wi-Fi Campus",
+        "Central Library: 17,000 sq.ft, 60,000+ books, Scholars Club",
+        "Boys Hostel: 2 blocks (770 capacity), AC/Non-AC, Gym",
+        "Girls Hostel: 205 rooms (615 capacity), AC/Non-AC",
+        "Sports: Basketball, Volleyball, Cricket, Badminton",
+        "11 Computer Science Laboratories",
+        "English Language Laboratory",
+        "Auditorium & Digital Classrooms (25% AC)",
+        "Medical Facilities with Ambulance",
+        "Transport Fleet (6 Buses)",
+        "Cafeteria (Veg & Non-Veg)"
     ],
     "hostelFees": {
-        "description": "Hostel Fees",
+        "description": "Triple sharing rooms available. Options for AC and Non-AC.",
         "fees": []
     },
     "contact": {

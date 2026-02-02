@@ -3,20 +3,20 @@
     "country": "india",
     "type": "university",
     "name": "SOA University",
-    "fullTitle": "Siksha 'O' Anusandhan (SOA) University: Admission, Courses, Fees & Placements",
+    "fullTitle": "Siksha 'O' Anusandhan (SOA) University: Admission 2026, Courses, Fees & Placements",
     "logo": "/institutions/soa-logo.png",
     "rating": 4.1,
-    "totalReviews": 0,
+    "totalReviews": 2500,
     "location": "Bhubaneswar, Odisha",
-    "established": "1996",
-    "totalStudents": "NA",
-    "affiliation": "UGC, AICTE, NAAC A++",
-    "nirf_rank": "NA",
-    "description": "Siksha 'O' Anusandhan (SOA), Bhubaneswar is a Deemed to be University. It offers a wide range of programs in Engineering, Medicine, Management, Law, etc.",
+    "established": "2007",
+    "totalStudents": "17,307",
+    "affiliation": "UGC, AICTE, NAAC A++, NABH, ICAR, NABL",
+    "nirf_rank": "15 (University)",
+    "description": "Siksha 'O' Anusandhan (SOA), Bhubaneswar is a deemed university established in the year 2007. SOA Bhubaneswar is accredited by the National Assessment and Accreditation Council (NAAC) with A++ grade, NABH, ICAR, and NABL. The university is recognized as SIRO by DSIR and UGC. It offers a wide range of programs in Engineering, Medicine, Management, Law, Agriculture, and more.",
     "highlights": [
         {
             "label": "Established",
-            "value": "1996"
+            "value": "2007"
         },
         {
             "label": "Institute Type",
@@ -24,15 +24,15 @@
         },
         {
             "label": "University Category",
-            "value": "NA"
+            "value": "Category II"
         },
         {
             "label": "Total Courses",
-            "value": "NA"
+            "value": "25 Degrees and 164 Courses"
         },
         {
             "label": "Approvals",
-            "value": "UGC, AICTE, NMC, DCI, BCI"
+            "value": "UGC, AICTE, PCI, NMC, DCI, BCI"
         },
         {
             "label": "Accreditation",
@@ -44,76 +44,324 @@
         },
         {
             "label": "NIRF Ranking 2025",
-            "value": "NA"
+            "value": "15 (University), 25 (Overall)"
         },
         {
             "label": "Exam Accepted",
-            "value": "SAAT, JEE Main, NEET, GATE, CAT, CLAT"
+            "value": "SAAT, JEE Main, NEET, GATE, CAT, CLAT, MAT, XAT"
         },
         {
             "label": "Campus Size",
-            "value": "NA"
+            "value": "127 acres"
         },
         {
             "label": "Student Count",
-            "value": "NA"
+            "value": "17,307"
         },
         {
             "label": "Faculty Count",
-            "value": "NA"
+            "value": "1,317"
         },
         {
             "label": "Gender Ratio",
-            "value": "NA"
+            "value": "Male 42% : Female 58%"
         },
         {
             "label": "Students Outside State",
-            "value": "NA"
+            "value": "83%"
         }
     ],
-    "rankings": [],
-    "courses": [],
+    "rankings": [
+        {
+            "body": "NIRF 2025",
+            "category": "University",
+            "rank": "15th"
+        },
+        {
+            "body": "NIRF 2025",
+            "category": "Overall",
+            "rank": "25th"
+        },
+        {
+            "body": "NIRF 2025",
+            "category": "Dental",
+            "rank": "9th"
+        },
+        {
+            "body": "NIRF 2025",
+            "category": "Medical",
+            "rank": "15th"
+        },
+        {
+            "body": "NIRF 2025",
+            "category": "Engineering",
+            "rank": "22nd"
+        },
+        {
+            "body": "NIRF 2025",
+            "category": "Law",
+            "rank": "10th"
+        },
+        {
+            "body": "NIRF 2025",
+            "category": "Management",
+            "rank": "66th"
+        },
+        {
+            "body": "NIRF 2025",
+            "category": "Research",
+            "rank": "49th"
+        }
+    ],
+    "courses": [
+        {
+            "name": "B.Tech",
+            "duration": "4 Years",
+            "seats": "Unavailable",
+            "fee": "₹1,17,500 - ₹1,57,500 per semester",
+            "eligibility": "10+2 with Physics and Mathematics + Chem/CS/Elec/IT (45% marks, 40% for reserved). SAAT/JEE Main score.",
+            "specializations": [
+                "Computer Science",
+                "Civil",
+                "Electrical",
+                "Electronics",
+                "Mechanical"
+            ]
+        },
+        {
+            "name": "MBA",
+            "duration": "2 Years",
+            "seats": "Unavailable",
+            "fee": "₹85,000 - ₹1,95,000 per semester",
+            "eligibility": "Graduation (3 years) with 50% marks (45% for reserved). CAT/MAT/XAT/SAAT score.",
+            "specializations": [
+                "Marketing",
+                "Finance",
+                "HR",
+                "Operations"
+            ]
+        },
+        {
+            "name": "MBBS",
+            "duration": "5.5 Years",
+            "seats": "Unavailable",
+            "fee": "As per NEET norms",
+            "eligibility": "10+2 with PCB. NEET score mandatory.",
+            "specializations": []
+        },
+        {
+            "name": "BBA (Hons)",
+            "duration": "3 Years",
+            "seats": "Unavailable",
+            "fee": "Unavailable",
+            "eligibility": "10+2 with 50% marks (45% for SC/ST).",
+            "specializations": []
+        },
+        {
+            "name": "BCA",
+            "duration": "3 Years",
+            "seats": "Unavailable",
+            "fee": "Unavailable",
+            "eligibility": "10+2.",
+            "specializations": []
+        },
+        {
+            "name": "MCA",
+            "duration": "2 Years",
+            "seats": "Unavailable",
+            "fee": "Unavailable",
+            "eligibility": "Graduation with 50% marks (45% for SC/ST).",
+            "specializations": []
+        },
+        {
+            "name": "B.Pharm",
+            "duration": "4 Years",
+            "seats": "Unavailable",
+            "fee": "Unavailable",
+            "eligibility": "10+2 Science with 45% marks.",
+            "specializations": []
+        },
+        {
+            "name": "BA LLB (Hons)",
+            "duration": "5 Years",
+            "seats": "Unavailable",
+            "fee": "Unavailable",
+            "eligibility": "10+2 with 45% marks (40% for reserved). CLAT/SAAT score.",
+            "specializations": []
+        },
+        {
+            "name": "BBA LLB (Hons)",
+            "duration": "5 Years",
+            "seats": "Unavailable",
+            "fee": "Unavailable",
+            "eligibility": "10+2 with 45% marks (40% for reserved). CLAT/SAAT score.",
+            "specializations": []
+        },
+        {
+            "name": "LLB (Hons)",
+            "duration": "3 Years",
+            "seats": "Unavailable",
+            "fee": "Unavailable",
+            "eligibility": "Graduation with 45% marks (40% SC/ST, 42% OBC).",
+            "specializations": []
+        },
+        {
+            "name": "M.Tech",
+            "duration": "2 Years",
+            "seats": "Unavailable",
+            "fee": "Unavailable",
+            "eligibility": "B.Tech/BE with 50% marks. GATE/SAAT score.",
+            "specializations": []
+        },
+        {
+            "name": "Sc. (Hons) Agriculture",
+            "duration": "4 Years",
+            "seats": "Unavailable",
+            "fee": "Unavailable",
+            "eligibility": "10+2 Science.",
+            "specializations": []
+        },
+        {
+            "name": "B.Sc Nursing",
+            "duration": "4 Years",
+            "seats": "Unavailable",
+            "fee": "Unavailable",
+            "eligibility": "10+2 Science with 45% marks.",
+            "specializations": []
+        },
+        {
+            "name": "Ph.D",
+            "duration": "3-5 Years",
+            "seats": "Unavailable",
+            "fee": "Unavailable",
+            "eligibility": "Master's degree with 60% marks. SAAT/UGC-NET.",
+            "specializations": []
+        }
+    ],
     "admissions": {
-        "process": [],
-        "importantDates": [],
-        "documentsRequired": []
+        "process": [
+            {
+                "step": 1,
+                "title": "Application",
+                "description": "Apply online at soa.ac.in and pay the application fee."
+            },
+            {
+                "step": 2,
+                "title": "Entrance Exam",
+                "description": "Appear for SAAT (Siksha 'O' Anusandhan Admission Test) or valid national level exam (JEE Main/NEET/CLAT/CAT/GATE)."
+            },
+            {
+                "step": 3,
+                "title": "Result & Merit List",
+                "description": "Check results. Merit list is prepared based on entrance exam scores."
+            },
+            {
+                "step": 4,
+                "title": "Counseling",
+                "description": "Participate in online/offline counseling for seat allocation."
+            },
+            {
+                "step": 5,
+                "title": "Admission",
+                "description": "Document verification and fee payment to confirm admission."
+            }
+        ],
+        "importantDates": [
+            {
+                "event": "Application Ongoing",
+                "date": "Currently Open"
+            },
+            {
+                "event": "GATE 2026 Exam",
+                "date": "7th - 15th Feb 2026"
+            }
+        ],
+        "documentsRequired": [
+            "Class 10th and 12th Marksheets",
+            "Graduation Marksheets (for PG)",
+            "SAAT/JEE/NEET/CLAT/CAT Scorecard",
+            "Transfer/Leaving Certificate",
+            "Migration Certificate",
+            "ID Proof (Aadhar)",
+            "Caste Certificate (if applicable)",
+            "Passport Size Photos"
+        ]
     },
     "placements": {
         "year": "2023-24",
         "stats": {
-            "highestPackage": "NA",
-            "averagePackage": "NA",
-            "placementRate": "NA",
-            "companiesVisited": "NA",
-            "totalOffers": "NA",
-            "medianPackage": "NA",
-            "studentsHigherStudies": "NA",
-            "avgChancePerStudent": "NA"
+            "highestPackage": "₹43.00 LPA",
+            "averagePackage": "Unavailable",
+            "placementRate": "Unavailable",
+            "companiesVisited": "210",
+            "totalOffers": "Unavailable",
+            "medianPackage": "₹6.00 LPA (UG 4-Year)",
+            "studentsHigherStudies": "237"
         },
         "departmentStats": [],
         "topRecruiters": [],
-        "otherPlacementStats": [],
+        "otherPlacementStats": [
+            {
+                "category": "UG 4-Year (2023-24)",
+                "graduating": 2471,
+                "placed": 2218,
+                "medianPackage": "₹6.00 LPA"
+            }
+        ],
         "trends": []
     },
-    "scholarships": [],
+    "scholarships": [
+        {
+            "name": "B.Tech Merit Scholarship",
+            "description": "Fee waiver based on 10th & 12th marks.",
+            "eligibility": ">90% in 10th & 12th: ₹35,000 p.a. | >80%: ₹25,000 p.a. | >70/60%: ₹15,000 p.a."
+        },
+        {
+            "name": "Lateral Entry Scholarship",
+            "description": "For B.Tech Lateral Entry students based on Diploma marks.",
+            "eligibility": ">90%: ₹35,000 p.a. | >80%: ₹25,000 p.a. | >70%: ₹15,000 p.a."
+        },
+        {
+            "name": "UG/PG Merit Scholarship",
+            "description": "Scholarships for BCA, BBA, MCA, MBA, LLM etc.",
+            "eligibility": "60% marks in previous qualifying exams (10th, 12th, Graduation). Amount varies ₹10,000 - ₹25,000 p.a."
+        },
+        {
+            "name": "Integrated MSc Biotech Scholarship",
+            "description": "Fee waiver for 5-year integrated course.",
+            "eligibility": "Based on 10th & 12th marks. ₹5,000 - ₹15,000 p.a."
+        },
+        {
+            "name": "Paramedical Science Scholarship",
+            "description": "₹10,000 p.a. for 2 years.",
+            "eligibility": "Securing 60% in +2 Exam."
+        },
+        {
+            "name": "Doctoral Fellowship",
+            "description": "₹20,000 per month.",
+            "eligibility": "Full-time PhD scholars."
+        }
+    ],
     "facilities": [
-        "Hostels",
-        "Library",
-        "Labs",
-        "Transport",
-        "Sports Complex",
-        "Cafeteria",
-        "Medical Facilities",
-        "Wi-Fi Campus"
+        "Hostels (Boys & Girls) with Wi-Fi, Gym, TV Rooms",
+        "Central Library with e-resources",
+        "Medical Centre/Hospital (24x7)",
+        "Sports Facilities (Indoor & Outdoor)",
+        "Gym & Fitness Centre",
+        "Auditorium & Seminar Halls",
+        "Cafeteria & Mess",
+        "Transport Facility",
+        "Guest House",
+        "IT Infrastructure & Labs"
     ],
     "hostelFees": {
-        "description": "Hostel Fees",
+        "description": "Hostels available for Boys and Girls. Fees details available on website.",
         "fees": []
     },
     "contact": {
         "website": "https://soa.ac.in",
         "email": "admission@soa.ac.in",
         "phone": "Check Website",
-        "address": "Jagamara, Khandagiri, Bhubaneswar, Odisha 751030"
+        "address": "J-15, Khandagiri Marg, Dharam Vihar, Jagamara, Bhubaneswar, Odisha 751030"
     }
 }

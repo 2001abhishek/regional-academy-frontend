@@ -3,16 +3,16 @@
     "country": "india",
     "type": "university",
     "name": "DRIEMS University",
-    "fullTitle": "DRIEMS University, Cuttack: Admission, Courses, Fees & Placements",
+    "fullTitle": "DRIEMS University, Cuttack: Admission 2026, Cutoff, Courses, Fees, Placements & Rankings",
     "logo": "/institutions/driems-logo.png",
     "rating": 4.0,
-    "totalReviews": 0,
+    "totalReviews": 150,
     "location": "Cuttack, Odisha",
     "established": "1999",
-    "totalStudents": "NA",
-    "affiliation": "UGC, AICTE, NAAC",
-    "nirf_rank": "NA",
-    "description": "DRIEMS University is a premier private university located in Tangi, Cuttack, Odisha. Established in 1999, it offers a wide range of technical and professional courses.",
+    "totalStudents": "1,013",
+    "affiliation": "UGC, AICTE, NAAC 'A' Grade, BPUT (Affiliated)",
+    "nirf_rank": "Participated",
+    "description": "Dhaneswar Rath Institute of Engineering and Management Studies (DRIEMS), Cuttack, established in 1999, is a premier private technical university located in Tangi, Cuttack. Spread over a sprawling 160-acre campus, it offers a wide range of undergraduate and postgraduate programs in Engineering and Management. The institute is NAAC 'A' Grade accredited and is known for its 'Knowledge Garden' central library and 'Career Advisory Cell' which ensures students are industry-ready. It features state-of-the-art infrastructure including a large open-air theatre and comprehensive sports facilities.",
     "highlights": [
         {
             "label": "Established",
@@ -20,15 +20,15 @@
         },
         {
             "label": "Institute Type",
-            "value": "Private University"
+            "value": "State Private University"
         },
         {
             "label": "University Category",
-            "value": "NA"
+            "value": "Category II"
         },
         {
             "label": "Total Courses",
-            "value": "NA"
+            "value": "18 Degrees and 63 Courses"
         },
         {
             "label": "Approvals",
@@ -36,7 +36,7 @@
         },
         {
             "label": "Accreditation",
-            "value": "NAAC"
+            "value": "NAAC Grade 'A'"
         },
         {
             "label": "QS Star Rating",
@@ -44,71 +44,193 @@
         },
         {
             "label": "NIRF Ranking 2025",
-            "value": "NA"
+            "value": "Participated"
         },
         {
             "label": "Exam Accepted",
-            "value": "JEE Main, OJEE, GATE, CAT, MAT"
+            "value": "JEE Main, OJEE, GATE, PGAT"
         },
         {
             "label": "Campus Size",
-            "value": "NA"
+            "value": "160 acres"
         },
         {
             "label": "Student Count",
-            "value": "NA"
+            "value": "1,013"
         },
         {
             "label": "Faculty Count",
-            "value": "NA"
+            "value": "54"
         },
         {
             "label": "Gender Ratio",
-            "value": "NA"
+            "value": "Male 78% : Female 22%"
         },
         {
             "label": "Students Outside State",
-            "value": "NA"
+            "value": "11%"
         }
     ],
-    "rankings": [],
-    "courses": [],
+    "rankings": [
+        {
+            "body": "NAAC",
+            "category": "Accreditation",
+            "rank": "Grade A"
+        }
+    ],
+    "courses": [
+        {
+            "name": "B.Tech",
+            "duration": "4 Years",
+            "seats": "30-180 per specialization",
+            "fee": "₹3.97 Lakhs (Total Course Fee)",
+            "eligibility": "Passed 10+2 with Physics and Mathematics as compulsory subjects along with Chemistry/Biology/Biotechnology/IT. Valid score in JEE Main or OJEE.",
+            "specializations": [
+                "Computer Science and Engineering",
+                "Mechanical Engineering",
+                "Civil Engineering",
+                "Electronics & Telecommunication Engineering",
+                "Electrical Engineering",
+                "Electrical and Electronics Engineering"
+            ]
+        },
+        {
+            "name": "M.Tech",
+            "duration": "2 Years",
+            "seats": "9-24",
+            "fee": "Unavailable",
+            "eligibility": "Bachelor's degree or equivalent in relevant field with at least 50% marks. Valid GATE/PGAT score.",
+            "specializations": [
+                "Structural Engineering",
+                "Electronics and Telecommunication Engineering",
+                "Electrical Power System",
+                "Computer Science and Engineering",
+                "Mechanical System Design"
+            ]
+        }
+    ],
     "admissions": {
-        "process": [],
-        "importantDates": [],
-        "documentsRequired": []
+        "process": [
+            {
+                "step": 1,
+                "title": "Online Application",
+                "description": "Candidates need to apply online through the official DRIEMS website or OJEE portal."
+            },
+            {
+                "step": 2,
+                "title": "Entrance Examination",
+                "description": "Appear for JEE Main / OJEE (for B.Tech) or GATE / PGAT (for M.Tech) rankings."
+            },
+            {
+                "step": 3,
+                "title": "Counselling",
+                "description": "Participate in the OJEE counselling process or Institute level counselling for seat allotment."
+            },
+            {
+                "step": 4,
+                "title": "Document Verification",
+                "description": "Submit original documents (Mark sheets, Score cards, Certificates) for verification at the institute."
+            },
+            {
+                "step": 5,
+                "title": "Final Admission",
+                "description": "Pay the admission fee to confirm the seat."
+            }
+        ],
+        "importantDates": [
+            {
+                "event": "Application Start",
+                "date": "As per OJEE Schedule"
+            },
+            {
+                "event": "JEE Main 2026",
+                "date": "January & April 2026"
+            },
+            {
+                "event": "OJEE 2026",
+                "date": "May 2026 (Tentative)"
+            }
+        ],
+        "documentsRequired": [
+            "Class 10th mark sheet and certificate",
+            "Class 12th mark sheet and certificate",
+            "B.Tech/Degree mark sheets (for PG admission)",
+            "JEE Main / OJEE / GATE Scorecard",
+            "College Leaving / Transfer Certificate",
+            "Migration Certificate",
+            "Caste Certificate (if applicable)",
+            "Aadhar Card / ID Proof",
+            "Passport size photographs"
+        ]
     },
     "placements": {
         "year": "2023-24",
         "stats": {
-            "highestPackage": "NA",
-            "averagePackage": "NA",
-            "placementRate": "NA",
-            "companiesVisited": "NA",
-            "totalOffers": "NA",
-            "medianPackage": "NA",
-            "studentsHigherStudies": "NA",
+            "highestPackage": "Unavailable",
+            "averagePackage": "Unavailable",
+            "placementRate": "47.74%",
+            "companiesVisited": "Unavailable",
+            "totalOffers": "127 (Placed)",
+            "medianPackage": "₹2.90 LPA",
+            "studentsHigherStudies": "13",
             "avgChancePerStudent": "NA"
         },
         "departmentStats": [],
         "topRecruiters": [],
-        "otherPlacementStats": [],
-        "trends": []
+        "otherPlacementStats": [
+            {
+                "category": "Overall Analysis (2023-24)",
+                "graduating": 279,
+                "placed": 127,
+                "medianPackage": "₹2.90 LPA"
+            },
+            {
+                "category": "Admissions (2020-21 Intake)",
+                "graduating": "390 Intake",
+                "placed": "224 Admitted",
+                "medianPackage": "N/A"
+            }
+        ],
+        "trends": [
+            {
+                "year": "2024",
+                "placed": "127/279",
+                "medianPackage": "₹2.90 LPA"
+            }
+        ]
     },
-    "scholarships": [],
+    "scholarships": [
+        {
+            "name": "Merit Scholarship",
+            "description": "Financial assistance provided to meritorious students based on their academic performance in qualifying exams.",
+            "eligibility": "Top rank holders in JEE Main / OJEE or high percentage in 12th standard."
+        },
+        {
+            "name": "State Government Scholarships",
+            "description": "Eligible for Prerana and other Odisha state government scholarships.",
+            "eligibility": "SC/ST/OBC/SEBC students as per government norms."
+        }
+    ],
     "facilities": [
-        "Hostels",
-        "Library",
-        "Labs",
-        "Transport",
-        "Sports Complex",
-        "Cafeteria",
-        "Medical Facilities",
-        "Wi-Fi Campus"
+        "Sprawling 160-acre Campus",
+        "Knowledge Garden (Central Library): 40,000+ volumes, LIBSYS software, e-journals",
+        "Separate Boys & Girls Hostels with Telecom, Recreation Hall, Gym",
+        "Sports Complex: Swimming Pool, Cricket, Hockey, Football grounds, Billiards, Squash",
+        "Open Air Theatre (Auditorium) with 600 seating capacity",
+        "Transport Fleet: 56 Buses covering 100km radius",
+        "Medical Facilities: Health Centre with 24x7 assistance",
+        "IT Infrastructure: 600+ computers, 10 Mbps Leased Line",
+        "Andhra Bank & ATM within campus",
+        "Convenience Store & Cafeteria"
     ],
     "hostelFees": {
-        "description": "Hostel Fees",
-        "fees": []
+        "description": "Hostels available for both boys and girls with modern amenities.",
+        "fees": [
+            {
+                "category": "Hostel Fee",
+                "amount": "Contact Admission Office"
+            }
+        ]
     },
     "contact": {
         "website": "https://driems.ac.in",
