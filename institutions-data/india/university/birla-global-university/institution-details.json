@@ -1,0 +1,390 @@
+{
+    "slug": "birla-global-university",
+    "country": "india",
+    "type": "university",
+    "name": "Birla Global University",
+    "fullTitle": "Birla Global University, Bhubaneswar: Admission 2026, Cutoff, Courses, Fees, Placements",
+    "logo": "/institutions/birla-global-logo.png",
+    "rating": 4.0,
+    "totalReviews": 150,
+    "location": "Bhubaneswar, Odisha",
+    "established": "2015",
+    "totalStudents": "1024",
+    "affiliation": "UGC, BCI, AIU, AACSB Member",
+    "nirf_rank": "Not Ranked (Private)",
+    "description": "Birla Global University (BGU), Bhubaneswar is a state private university established in the year 2015. BGU Bhubaneswar has been recognised by UGC (University Grants Commission), BCI (Bar Council of India) and is a member of AIU (Association of Indian Universities). The university offers undergraduate, postgraduate and doctoral level courses across management, law, communication, and engineering. The campus spans 30 acres and features state-of-the-art infrastructure including fully residential facilities.",
+    "highlights": [
+        {
+            "label": "Established",
+            "value": "2015"
+        },
+        {
+            "label": "Institute Type",
+            "value": "State Private University"
+        },
+        {
+            "label": "University Category",
+            "value": "NA"
+        },
+        {
+            "label": "Total Courses",
+            "value": "14 Degrees and 16 Courses"
+        },
+        {
+            "label": "Approvals",
+            "value": "UGC, BCI"
+        },
+        {
+            "label": "Accreditation",
+            "value": "NAAC 'B' Grade (CGPA 2.37/4)"
+        },
+        {
+            "label": "QS Star Rating",
+            "value": "NA"
+        },
+        {
+            "label": "NIRF Ranking 2025",
+            "value": "Not Ranked"
+        },
+        {
+            "label": "Exam Accepted",
+            "value": "JEE Main, CAT, XAT, MAT, CMAT, CLAT, AILET, LSAT"
+        },
+        {
+            "label": "Campus Size",
+            "value": "30 acres"
+        },
+        {
+            "label": "Student Count",
+            "value": "1024"
+        },
+        {
+            "label": "Faculty Count",
+            "value": "38"
+        },
+        {
+            "label": "Gender Ratio",
+            "value": "Male 54% : Female 46%"
+        },
+        {
+            "label": "Students Outside State",
+            "value": "23%"
+        }
+    ],
+    "rankings": [
+        {
+            "body": "Bschool 2026",
+            "category": "Overall",
+            "rank": "AAA"
+        },
+        {
+            "body": "NAAC",
+            "category": "Accreditation",
+            "rank": "Grade B (2.37/4)"
+        },
+        {
+            "body": "NIRF 2025",
+            "category": "Overall",
+            "rank": "Participated"
+        }
+    ],
+    "courses": [
+        {
+            "name": "B.Tech (CSE)",
+            "duration": "4 Years",
+            "seats": "Unavailable",
+            "fee": "₹10,00,000 (Total)",
+            "eligibility": "10+2 Science (Physics, Chem, Math) with 60% aggregate. JEE Mains score.",
+            "specializations": [
+                "Computer Science & Engineering"
+            ]
+        },
+        {
+            "name": "MBA",
+            "duration": "2 Years",
+            "seats": "Unavailable",
+            "fee": "₹10,00,000 (Total)",
+            "eligibility": "Graduation (50%) + Valid score in CAT/XAT/GMAT/CMAT/MAT + GDPI",
+            "specializations": [
+                "Marketing",
+                "Finance",
+                "HR",
+                "Operations"
+            ]
+        },
+        {
+            "name": "BBA (Hons)",
+            "duration": "3 Years",
+            "seats": "Unavailable",
+            "fee": "₹90,000 per semester",
+            "eligibility": "Class 12th with 50% marks",
+            "specializations": []
+        },
+        {
+            "name": "BBA LLB (Hons)",
+            "duration": "5 Years",
+            "seats": "Unavailable",
+            "fee": "₹8,00,000 (Total)",
+            "eligibility": "Class 12th with 45% marks (40-42% for reserved). CLAT/AILET/LSAT/XLET score.",
+            "specializations": []
+        },
+        {
+            "name": "BCA (Hons)",
+            "duration": "3 Years",
+            "seats": "Unavailable",
+            "fee": "₹3,75,000 (Total)",
+            "eligibility": "Class 12th with Maths/Business Maths/Statistics or Diploma (50%)",
+            "specializations": []
+        },
+        {
+            "name": "MCA",
+            "duration": "2 Years",
+            "seats": "Unavailable",
+            "fee": "₹3,00,000 (Total)",
+            "eligibility": "Graduation (BCA/BSc/BA with Maths) with 50% marks",
+            "specializations": []
+        },
+        {
+            "name": "B.Com (Hons)",
+            "duration": "3 Years",
+            "seats": "Unavailable",
+            "fee": "₹4,20,000 (Total)",
+            "eligibility": "Class 12th pass",
+            "specializations": []
+        },
+        {
+            "name": "BAJMC",
+            "duration": "3 Years",
+            "seats": "Unavailable",
+            "fee": "₹62,500 per semester",
+            "eligibility": "Class 12th pass",
+            "specializations": []
+        },
+        {
+            "name": "MAJMC",
+            "duration": "2 Years",
+            "seats": "Unavailable",
+            "fee": "₹2,50,000 (Total)",
+            "eligibility": "Graduation pass",
+            "specializations": []
+        },
+        {
+            "name": "LLM",
+            "duration": "1 Year",
+            "seats": "Unavailable",
+            "fee": "₹2,00,000 (Total)",
+            "eligibility": "LLB Degree with 50% marks",
+            "specializations": []
+        },
+        {
+            "name": "M.Com",
+            "duration": "2 Years",
+            "seats": "Unavailable",
+            "fee": "₹3,00,000 (Total)",
+            "eligibility": "Graduation: 50% marks",
+            "specializations": []
+        },
+        {
+            "name": "Ph.D",
+            "duration": "3-5 Years",
+            "seats": "Unavailable",
+            "fee": "NA",
+            "eligibility": "Master's degree with 55% marks (50% for SC/ST) + Entrance Test + Interview",
+            "specializations": []
+        }
+    ],
+    "admissions": {
+        "process": [
+            {
+                "step": 1,
+                "title": "Online Application",
+                "description": "Visit the official website and fill the application form with required details."
+            },
+            {
+                "step": 2,
+                "title": "Entrance Exam",
+                "description": "Appear for valid entrance exams (JEE Main for BTech, CAT/XAT for MBA, CLAT/LSAT for Law)."
+            },
+            {
+                "step": 3,
+                "title": "Selection Rounds",
+                "description": "Shortlisted candidates (especially for MBA) appear for GD/PI and Written Ability Test (WAT)."
+            },
+            {
+                "step": 4,
+                "title": "Admission Offer",
+                "description": "Final selection based on past academic performance, entrance score, and interview performance."
+            },
+            {
+                "step": 5,
+                "title": "Document Verification",
+                "description": "Submit documents and pay admission fees to confirm seat."
+            }
+        ],
+        "importantDates": [
+            {
+                "event": "Application Ongoing",
+                "date": "Currently Open"
+            },
+            {
+                "event": "JEE Mains 2026 Shift 1",
+                "date": "Jan 28, 2026"
+            },
+            {
+                "event": "JEE Mains 2026 Answer Key",
+                "date": "To be released"
+            }
+        ],
+        "documentsRequired": [
+            "Class 10th mark sheet and certificate",
+            "Class 12th mark sheet and certificate",
+            "Bachelor's/Master's degree certificate (for PG/PhD)",
+            "Entrance exam scorecard (JEE/CAT/CLAT etc)",
+            "Transfer certificate",
+            "Character certificate",
+            "Migration certificate",
+            "Valid photo ID card",
+            "Caste certificate (if applicable)",
+            "3 Passport size and 2 stamp-size photographs"
+        ]
+    },
+    "placements": {
+        "year": "2023-24",
+        "stats": {
+            "highestPackage": "₹16.22 LPA",
+            "averagePackage": "₹7.20 LPA",
+            "top10AvgPackage": "₹13.20 LPA",
+            "newRecruiters": "40%",
+            "avgChancePerStudent": "8",
+            "medianPackage": "₹6.06 LPA (5-Year UG)",
+            "studentsHigherStudies": "13"
+        },
+        "departmentStats": [
+            {
+                "department": "School of Management (MBA)",
+                "highest": "₹16.22 LPA",
+                "average": "₹7.20 LPA"
+            },
+            {
+                "department": "School of Law (BBA LLB - 5 Year UG)",
+                "highest": "N/A",
+                "average": "Median ₹6.06 LPA"
+            },
+            {
+                "department": "Overall",
+                "highest": "₹16.22 LPA",
+                "average": "₹7.20 LPA"
+            }
+        ],
+        "topRecruiters": [
+            "Airtel",
+            "Axis Bank",
+            "Berger",
+            "Coffee Day",
+            "Deloitte",
+            "ICICI Securities",
+            "ITC Limited",
+            "Jio",
+            "KPMG",
+            "OYO",
+            "S&P Global"
+        ],
+        "otherPlacementStats": [
+            {
+                "category": "5-Year UG (2023-24)",
+                "graduating": 239,
+                "placed": 137,
+                "medianPackage": "₹6.06 LPA"
+            },
+            {
+                "category": "Overall (2023-24)",
+                "graduating": 44,
+                "placed": 6,
+                "medianPackage": "₹3.50 LPA (NIRF Data)"
+            }
+        ],
+        "trends": [
+            {
+                "year": "2024",
+                "placed": "137 (5-Year UG)",
+                "offers": "N/A",
+                "medianPackage": "₹6.06 LPA"
+            }
+        ]
+    },
+    "scholarships": [
+        {
+            "name": "Pujya G.D. Birla Scholarship",
+            "description": "Merit-based scholarship for students with consistent academic records.",
+            "eligibility": "Meritorious students / Application required."
+        },
+        {
+            "name": "Prerana Scholarship",
+            "description": "For ST, SC, OBC/SEBC & MBC students by Welfare Dept, Govt. of Odisha.",
+            "eligibility": "Reserved category students from Odisha."
+        },
+        {
+            "name": "Medhabruti Scholarship",
+            "description": "Merit-based scholarship by Higher Education Dept, Govt. of Odisha.",
+            "eligibility": "Meritorious students from Odisha."
+        },
+        {
+            "name": "Gopabandhu Scholarship",
+            "description": "Scholarship by Odisha HE Dept.",
+            "eligibility": "Specific eligibility criteria apply."
+        },
+        {
+            "name": "Bihar Student Credit Card",
+            "description": "Education loan/credit card scheme by Bihar Govt.",
+            "eligibility": "Students from Bihar."
+        },
+        {
+            "name": "West Bengal Student Credit Card",
+            "description": "For students from West Bengal.",
+            "eligibility": "Students from West Bengal."
+        }
+    ],
+    "facilities": [
+        "Fully residential, air-conditioned and Wi-Fi campus (30 acres)",
+        "Separate Boys & Girls Hostels (AC, Twin Sharing)",
+        "State-of-the-art Laboratories and Computing Centre",
+        "Central Library with 2-floor reading room and e-resources",
+        "Sports Facilities: Gym, Playground, Indoor games",
+        "Medical Center with 24x7 Ambulance and Senior Medical Officer",
+        "Cafeteria (B'cafe), Tuck Shop, Convenience Store, ATM",
+        "Auditorium and Seminar Halls",
+        "Guest House for visiting parents/faculty",
+        "Shuttle service/Transport"
+    ],
+    "hostelFees": {
+        "description": "Hostel Fees 2025 (Double Occupancy Per Semester)",
+        "fees": [
+            {
+                "category": "Lodging (A/C Accommodation)",
+                "amount": "₹38,720"
+            },
+            {
+                "category": "Boarding",
+                "amount": "₹39,600"
+            },
+            {
+                "category": "Laundry",
+                "amount": "₹3,600"
+            },
+            {
+                "category": "Total Per Semester",
+                "amount": "₹81,920"
+            },
+            {
+                "category": "One-time Registration Fee",
+                "amount": "₹10,000"
+            }
+        ]
+    },
+    "contact": {
+        "website": "https://bgu.ac.in",
+        "email": "admission@bgu.ac.in",
+        "phone": "Check Website",
+        "address": "Birla Global University, IDCO Plot No. 2, Institutional Area, Gothapatna, Bhubaneswar, Odisha"
+    }
+}

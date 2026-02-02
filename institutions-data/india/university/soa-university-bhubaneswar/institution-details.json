@@ -3,165 +3,117 @@
     "country": "india",
     "type": "university",
     "name": "SOA University",
-    "fullTitle": "SOA University (Siksha 'O' Anusandhan) Bhubaneswar Admission 2026: Dates, Courses, Applications Process & Fees",
+    "fullTitle": "Siksha 'O' Anusandhan (SOA) University: Admission, Courses, Fees & Placements",
     "logo": "/institutions/soa-logo.png",
-    "rating": 4.2,
-    "totalReviews": 1920,
+    "rating": 4.1,
+    "totalReviews": 0,
     "location": "Bhubaneswar, Odisha",
-    "established": "2007",
-    "totalStudents": "25000+ Students",
-    "affiliation": "UGC, NAAC A Accredited",
-    "nirf_rank": "42 (Overall)",
-    "description": "Siksha 'O' Anusandhan (SOA) is a deemed-to-be university located in Bhubaneswar, Odisha. Established in 2007, SOA offers comprehensive programs in engineering, medical sciences, management, agricultural sciences, and other professional courses with a focus on research and innovation.",
+    "established": "1996",
+    "totalStudents": "NA",
+    "affiliation": "UGC, AICTE, NAAC A++",
+    "nirf_rank": "NA",
+    "description": "Siksha 'O' Anusandhan (SOA), Bhubaneswar is a Deemed to be University. It offers a wide range of programs in Engineering, Medicine, Management, Law, etc.",
     "highlights": [
-        "NAAC A Accredited Deemed University",
-        "NIRF Ranking 42 (Overall 2023)",
-        "25,000+ Students across Multiple Disciplines",
-        "Strong Industry Connect with 500+ Partners",
-        "State-of-the-Art Research Facilities",
-        "92% Placement Record"
-    ],
-    "courses": [
         {
-            "name": "B.Tech",
-            "duration": "4 Years",
-            "seats": "3600+",
-            "fee": "₹2,95,000/year",
-            "specializations": [
-                "Computer Science & Engineering",
-                "Electronics & Telecommunication",
-                "Mechanical Engineering",
-                "Civil Engineering",
-                "Electrical & Electronics Engineering",
-                "Biotechnology"
-            ]
+            "label": "Established",
+            "value": "1996"
         },
         {
-            "name": "MBBS",
-            "duration": "5.5 Years",
-            "seats": "250",
-            "fee": "₹15,50,000/year",
-            "specializations": []
+            "label": "Institute Type",
+            "value": "Deemed to be University"
         },
         {
-            "name": "MBA",
-            "duration": "2 Years",
-            "seats": "240",
-            "fee": "₹4,20,000/year",
-            "specializations": [
-                "Marketing",
-                "Finance",
-                "HR Management",
-                "Operations Management",
-                "International Business"
-            ]
+            "label": "University Category",
+            "value": "NA"
         },
         {
-            "name": "M.Tech",
-            "duration": "2 Years",
-            "seats": "400+",
-            "fee": "₹1,65,000/year",
-            "specializations": [
-                "CSE",
-                "Power Systems",
-                "Thermal Engineering",
-                "Biomedical Engineering"
-            ]
+            "label": "Total Courses",
+            "value": "NA"
         },
         {
-            "name": "BDS",
-            "duration": "5 Years",
-            "seats": "100",
-            "fee": "₹6,50,000/year",
-            "specializations": []
+            "label": "Approvals",
+            "value": "UGC, AICTE, NMC, DCI, BCI"
+        },
+        {
+            "label": "Accreditation",
+            "value": "NAAC A++"
+        },
+        {
+            "label": "QS Star Rating",
+            "value": "NA"
+        },
+        {
+            "label": "NIRF Ranking 2025",
+            "value": "NA"
+        },
+        {
+            "label": "Exam Accepted",
+            "value": "SAAT, JEE Main, NEET, GATE, CAT, CLAT"
+        },
+        {
+            "label": "Campus Size",
+            "value": "NA"
+        },
+        {
+            "label": "Student Count",
+            "value": "NA"
+        },
+        {
+            "label": "Faculty Count",
+            "value": "NA"
+        },
+        {
+            "label": "Gender Ratio",
+            "value": "NA"
+        },
+        {
+            "label": "Students Outside State",
+            "value": "NA"
         }
     ],
+    "rankings": [],
+    "courses": [],
     "admissions": {
-        "process": [
-            {
-                "step": 1,
-                "title": "Application Registration",
-                "description": "Register online on SOA admission portal at soa.ac.in"
-            },
-            {
-                "step": 2,
-                "title": "Entrance Test",
-                "description": "Appear for SAAT (SOA Aptitude Test) or JEE Main/NEET"
-            },
-            {
-                "step": 3,
-                "title": "Merit List",
-                "description": "Check merit list based on entrance exam scores"
-            },
-            {
-                "step": 4,
-                "title": "Counseling & Seat Allocation",
-                "description": "Participate in online counseling for seat selection"
-            },
-            {
-                "step": 5,
-                "title": "Admission Confirmation",
-                "description": "Complete documentation and fee payment"
-            }
-        ],
-        "importantDates": [
-            {
-                "event": "Application Start",
-                "date": "January 2026"
-            },
-            {
-                "event": "Application Deadline",
-                "date": "May 2026"
-            },
-            {
-                "event": "SAAT Exam",
-                "date": "May 2026"
-            },
-            {
-                "event": "Result Announcement",
-                "date": "June 2026"
-            },
-            {
-                "event": "Counseling Process",
-                "date": "June-July 2026"
-            }
-        ]
+        "process": [],
+        "importantDates": [],
+        "documentsRequired": []
     },
     "placements": {
         "year": "2023-24",
         "stats": {
-            "averagePackage": "5.8 LPA",
-            "highestPackage": "52 LPA",
-            "placementRate": "92%",
-            "totalOffers": "6000+"
+            "highestPackage": "NA",
+            "averagePackage": "NA",
+            "placementRate": "NA",
+            "companiesVisited": "NA",
+            "totalOffers": "NA",
+            "medianPackage": "NA",
+            "studentsHigherStudies": "NA",
+            "avgChancePerStudent": "NA"
         },
-        "topRecruiters": [
-            "Infosys",
-            "TCS",
-            "Wipro",
-            "Tech Mahindra",
-            "HCL",
-            "Capgemini",
-            "IBM",
-            "Oracle",
-            "Mindtree",
-            "L&T"
-        ]
+        "departmentStats": [],
+        "topRecruiters": [],
+        "otherPlacementStats": [],
+        "trends": []
     },
+    "scholarships": [],
     "facilities": [
-        "Central Library with 75,000+ Books",
-        "High-Speed Wi-Fi Enabled Campus",
-        "Multi-Specialty Hospital (Institute of Medical Sciences)",
-        "Indoor & Outdoor Sports Facilities",
-        "Hostel Accommodation for 10,000+ Students",
-        "Multiple Cafeterias & Food Courts",
-        "Research & Development Centers",
-        "Modern Laboratories & Workshops"
+        "Hostels",
+        "Library",
+        "Labs",
+        "Transport",
+        "Sports Complex",
+        "Cafeteria",
+        "Medical Facilities",
+        "Wi-Fi Campus"
     ],
+    "hostelFees": {
+        "description": "Hostel Fees",
+        "fees": []
+    },
     "contact": {
         "website": "https://soa.ac.in",
-        "email": "info@soa.ac.in",
-        "phone": "+91-674-235-8999",
-        "address": "Khandagiri Square, Bhubaneswar, Odisha - 751030"
+        "email": "admission@soa.ac.in",
+        "phone": "Check Website",
+        "address": "Jagamara, Khandagiri, Bhubaneswar, Odisha 751030"
     }
 }

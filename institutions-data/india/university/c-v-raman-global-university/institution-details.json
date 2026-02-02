@@ -1,0 +1,237 @@
+{
+    "slug": "c-v-raman-global-university",
+    "country": "india",
+    "type": "university",
+    "name": "C. V. Raman Global University",
+    "fullTitle": "C. V. Raman Global University, Bhubaneswar: Admission, Courses, Fees & Placements",
+    "logo": "/institutions/c-v-raman-logo.png",
+    "rating": 4.2,
+    "totalReviews": 1200,
+    "location": "Bhubaneswar, Odisha",
+    "established": "1997",
+    "totalStudents": "N/A",
+    "affiliation": "UGC, AICTE, NAAC",
+    "nirf_rank": "Participated",
+    "description": "C. V. Raman Global University (CGU), Odisha is a private university located in Bhubaneswar, Odisha, India. It was established in 1997 as C. V. Raman College of Engineering and was accorded the status of a university in 2020.",
+    "highlights": [
+        {
+            "label": "Established",
+            "value": "1997"
+        },
+        {
+            "label": "Institute Type",
+            "value": "Private University"
+        },
+        {
+            "label": "University Category",
+            "value": "NA"
+        },
+        {
+            "label": "Total Courses",
+            "value": "NA"
+        },
+        {
+            "label": "Approvals",
+            "value": "UGC, AICTE"
+        },
+        {
+            "label": "Accreditation",
+            "value": "NAAC"
+        },
+        {
+            "label": "QS Star Rating",
+            "value": "NA"
+        },
+        {
+            "label": "NIRF Ranking 2025",
+            "value": "NA"
+        },
+        {
+            "label": "Exam Accepted",
+            "value": "CGET, JEE Main, OJEE, GATE, CAT, MAT"
+        },
+        {
+            "label": "Campus Size",
+            "value": "NA"
+        },
+        {
+            "label": "Student Count",
+            "value": "NA"
+        },
+        {
+            "label": "Faculty Count",
+            "value": "NA"
+        },
+        {
+            "label": "Gender Ratio",
+            "value": "NA"
+        },
+        {
+            "label": "Students Outside State",
+            "value": "NA"
+        }
+    ],
+    "rankings": [
+        {
+            "body": "NIRF 2024",
+            "category": "Engineering",
+            "rank": "100-150 Band"
+        }
+    ],
+    "courses": [
+        {
+            "name": "B.Tech",
+            "duration": "4 Years",
+            "seats": "Unavailable",
+            "fee": "NA",
+            "eligibility": "10+2 with Physics, Chemistry, Math. CGET/JEE Main score.",
+            "specializations": [
+                "Computer Science",
+                "Mechanical",
+                "Electrical",
+                "Civil",
+                "Marine"
+            ]
+        },
+        {
+            "name": "M.Tech",
+            "duration": "2 Years",
+            "seats": "Unavailable",
+            "fee": "NA",
+            "eligibility": "B.Tech/BE in relevant discipline + GATE/CGET/PGAT",
+            "specializations": []
+        },
+        {
+            "name": "MBA",
+            "duration": "2 Years",
+            "seats": "Unavailable",
+            "fee": "NA",
+            "eligibility": "Graduation + CAT/MAT/XAT/CGET",
+            "specializations": []
+        },
+        {
+            "name": "BBA",
+            "duration": "3 Years",
+            "seats": "Unavailable",
+            "fee": "NA",
+            "eligibility": "10+2",
+            "specializations": []
+        },
+        {
+            "name": "BCA",
+            "duration": "3 Years",
+            "seats": "Unavailable",
+            "fee": "NA",
+            "eligibility": "10+2",
+            "specializations": []
+        },
+        {
+            "name": "M.Sc",
+            "duration": "2 Years",
+            "seats": "Unavailable",
+            "fee": "NA",
+            "eligibility": "B.Sc degree",
+            "specializations": []
+        },
+        {
+            "name": "Ph.D",
+            "duration": "3-5 Years",
+            "seats": "Unavailable",
+            "fee": "NA",
+            "eligibility": "Master's degree",
+            "specializations": []
+        }
+    ],
+    "admissions": {
+        "process": [
+            {
+                "step": 1,
+                "title": "Application",
+                "description": "Apply online at admission.cgu-odisha.ac.in"
+            },
+            {
+                "step": 2,
+                "title": "Entrance Exam",
+                "description": "Appear for CGET (C. V. Raman Global University Entrance Test) or OJEE/JEE Main."
+            },
+            {
+                "step": 3,
+                "title": "Counseling",
+                "description": "Attend counseling and seat allotment process."
+            },
+            {
+                "step": 4,
+                "title": "Admission",
+                "description": "Document verification and fee payment."
+            }
+        ],
+        "importantDates": [
+            {
+                "event": "Application Start",
+                "date": "TBA"
+            },
+            {
+                "event": "CGET 2026",
+                "date": "TBA"
+            }
+        ],
+        "documentsRequired": [
+            "Class 10th and 12th Marksheets",
+            "Graduation Marksheets (for PG)",
+            "Entrance Exam Scorecard",
+            "Transfer/Leaving Certificate",
+            "Migration Certificate",
+            "ID Proof (Aadhar)",
+            "Photos"
+        ]
+    },
+    "placements": {
+        "year": "2023-24",
+        "stats": {
+            "highestPackage": "NA",
+            "averagePackage": "NA",
+            "placementRate": "NA",
+            "companiesVisited": "NA",
+            "totalOffers": "NA",
+            "medianPackage": "NA",
+            "studentsHigherStudies": "NA"
+        },
+        "departmentStats": [
+            {
+                "department": "Engineering",
+                "highest": "NA",
+                "average": "NA"
+            }
+        ],
+        "topRecruiters": [],
+        "otherPlacementStats": [],
+        "trends": []
+    },
+    "scholarships": [
+        {
+            "name": "Merit Scholarship",
+            "description": "Based on CGET Rank.",
+            "eligibility": "Top rankers in entrance exam."
+        }
+    ],
+    "facilities": [
+        "Hostels",
+        "Library",
+        "Labs",
+        "Transport",
+        "Sports Complex",
+        "Cafeteria",
+        "Medical Facilities",
+        "Wi-Fi Campus"
+    ],
+    "hostelFees": {
+        "description": "Hostel Fees",
+        "fees": []
+    },
+    "contact": {
+        "website": "https://cgu-odisha.ac.in",
+        "email": "admission@cgu-odisha.ac.in",
+        "phone": "9040021100",
+        "address": "Bidyanagar, Mahura, Janla, Bhubaneswar, Odisha 752054"
+    }
+}

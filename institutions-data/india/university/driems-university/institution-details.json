@@ -1,0 +1,119 @@
+{
+    "slug": "driems-university",
+    "country": "india",
+    "type": "university",
+    "name": "DRIEMS University",
+    "fullTitle": "DRIEMS University, Cuttack: Admission, Courses, Fees & Placements",
+    "logo": "/institutions/driems-logo.png",
+    "rating": 4.0,
+    "totalReviews": 0,
+    "location": "Cuttack, Odisha",
+    "established": "1999",
+    "totalStudents": "NA",
+    "affiliation": "UGC, AICTE, NAAC",
+    "nirf_rank": "NA",
+    "description": "DRIEMS University is a premier private university located in Tangi, Cuttack, Odisha. Established in 1999, it offers a wide range of technical and professional courses.",
+    "highlights": [
+        {
+            "label": "Established",
+            "value": "1999"
+        },
+        {
+            "label": "Institute Type",
+            "value": "Private University"
+        },
+        {
+            "label": "University Category",
+            "value": "NA"
+        },
+        {
+            "label": "Total Courses",
+            "value": "NA"
+        },
+        {
+            "label": "Approvals",
+            "value": "UGC, AICTE"
+        },
+        {
+            "label": "Accreditation",
+            "value": "NAAC"
+        },
+        {
+            "label": "QS Star Rating",
+            "value": "NA"
+        },
+        {
+            "label": "NIRF Ranking 2025",
+            "value": "NA"
+        },
+        {
+            "label": "Exam Accepted",
+            "value": "JEE Main, OJEE, GATE, CAT, MAT"
+        },
+        {
+            "label": "Campus Size",
+            "value": "NA"
+        },
+        {
+            "label": "Student Count",
+            "value": "NA"
+        },
+        {
+            "label": "Faculty Count",
+            "value": "NA"
+        },
+        {
+            "label": "Gender Ratio",
+            "value": "NA"
+        },
+        {
+            "label": "Students Outside State",
+            "value": "NA"
+        }
+    ],
+    "rankings": [],
+    "courses": [],
+    "admissions": {
+        "process": [],
+        "importantDates": [],
+        "documentsRequired": []
+    },
+    "placements": {
+        "year": "2023-24",
+        "stats": {
+            "highestPackage": "NA",
+            "averagePackage": "NA",
+            "placementRate": "NA",
+            "companiesVisited": "NA",
+            "totalOffers": "NA",
+            "medianPackage": "NA",
+            "studentsHigherStudies": "NA",
+            "avgChancePerStudent": "NA"
+        },
+        "departmentStats": [],
+        "topRecruiters": [],
+        "otherPlacementStats": [],
+        "trends": []
+    },
+    "scholarships": [],
+    "facilities": [
+        "Hostels",
+        "Library",
+        "Labs",
+        "Transport",
+        "Sports Complex",
+        "Cafeteria",
+        "Medical Facilities",
+        "Wi-Fi Campus"
+    ],
+    "hostelFees": {
+        "description": "Hostel Fees",
+        "fees": []
+    },
+    "contact": {
+        "website": "https://driems.ac.in",
+        "email": "info@driems.ac.in",
+        "phone": "Check Website",
+        "address": "Tangi, Cuttack, Odisha - 754022"
+    }
+}

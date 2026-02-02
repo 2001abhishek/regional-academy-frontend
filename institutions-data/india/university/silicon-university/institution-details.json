@@ -1,0 +1,119 @@
+{
+    "slug": "silicon-university",
+    "country": "india",
+    "type": "university",
+    "name": "Silicon University",
+    "fullTitle": "Silicon University, Bhubaneswar: Admission, Courses, Fees & Placements",
+    "logo": "/institutions/silicon-logo.png",
+    "rating": 4.2,
+    "totalReviews": 0,
+    "location": "Bhubaneswar, Odisha",
+    "established": "2001",
+    "totalStudents": "NA",
+    "affiliation": "UGC, AICTE, NAAC",
+    "nirf_rank": "NA",
+    "description": "Silicon University (formerly Silicon Institute of Technology) is a private university located in Bhubaneswar, Odisha. Known for its strong academic discipline and engineering programs.",
+    "highlights": [
+        {
+            "label": "Established",
+            "value": "2001"
+        },
+        {
+            "label": "Institute Type",
+            "value": "Private University"
+        },
+        {
+            "label": "University Category",
+            "value": "NA"
+        },
+        {
+            "label": "Total Courses",
+            "value": "NA"
+        },
+        {
+            "label": "Approvals",
+            "value": "UGC, AICTE"
+        },
+        {
+            "label": "Accreditation",
+            "value": "NAAC"
+        },
+        {
+            "label": "QS Star Rating",
+            "value": "NA"
+        },
+        {
+            "label": "NIRF Ranking 2025",
+            "value": "NA"
+        },
+        {
+            "label": "Exam Accepted",
+            "value": "JEE Main, OJEE, GATE"
+        },
+        {
+            "label": "Campus Size",
+            "value": "NA"
+        },
+        {
+            "label": "Student Count",
+            "value": "NA"
+        },
+        {
+            "label": "Faculty Count",
+            "value": "NA"
+        },
+        {
+            "label": "Gender Ratio",
+            "value": "NA"
+        },
+        {
+            "label": "Students Outside State",
+            "value": "NA"
+        }
+    ],
+    "rankings": [],
+    "courses": [],
+    "admissions": {
+        "process": [],
+        "importantDates": [],
+        "documentsRequired": []
+    },
+    "placements": {
+        "year": "2023-24",
+        "stats": {
+            "highestPackage": "NA",
+            "averagePackage": "NA",
+            "placementRate": "NA",
+            "companiesVisited": "NA",
+            "totalOffers": "NA",
+            "medianPackage": "NA",
+            "studentsHigherStudies": "NA",
+            "avgChancePerStudent": "NA"
+        },
+        "departmentStats": [],
+        "topRecruiters": [],
+        "otherPlacementStats": [],
+        "trends": []
+    },
+    "scholarships": [],
+    "facilities": [
+        "Hostels",
+        "Library",
+        "Labs",
+        "Transport",
+        "Sports Complex",
+        "Cafeteria",
+        "Medical Facilities",
+        "Wi-Fi Campus"
+    ],
+    "hostelFees": {
+        "description": "Hostel Fees",
+        "fees": []
+    },
+    "contact": {
+        "website": "https://silicon.ac.in",
+        "email": "admission@silicon.ac.in",
+        "phone": "Check Website",
+        "address": "Silicon Hills, Patia, Bhubaneswar, Odisha 751024"
+    }
+}
