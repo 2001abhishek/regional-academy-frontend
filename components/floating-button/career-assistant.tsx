@@ -105,12 +105,12 @@ export function CareerAssistantButton({ isVisible, onToggle, isOpen }: CareerAss
             {/* Trigger Button */}
             <button
                 onClick={onToggle}
+                aria-label="Career Assistant"
                 className={`transition-all duration-300 ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4 pointer-events-none"
                     }`}
             >
-                <div className="flex items-center gap-3 bg-gradient-to-r from-[#5B72EE] to-[#29B9E7] hover:from-[#4a61dd] hover:to-[#1fa8d6] px-4 py-3 rounded-full shadow-2xl transition-all hover:scale-105">
-                    <MessageCircle className="w-5 h-5 text-white" />
-                    <span className="text-white font-medium text-sm">Career Assistant</span>
+                <div className="w-12 h-12 md:w-14 md:h-14 rounded-full bg-gradient-to-r from-[#5B72EE] to-[#29B9E7] hover:from-[#4a61dd] hover:to-[#1fa8d6] shadow-2xl transition-all hover:scale-110 flex items-center justify-center cursor-pointer">
+                    <MessageCircle className="w-6 h-6 md:w-7 md:h-7 text-white" />
                 </div>
             </button>
 
@@ -145,8 +145,8 @@ export function CareerAssistantButton({ isVisible, onToggle, isOpen }: CareerAss
                                 )}
                                 <div
                                     className={`max-w-[80%] px-4 py-2.5 rounded-2xl text-sm ${message.sender === "user"
-                                            ? "bg-[#5B72EE] text-white rounded-br-md"
-                                            : "bg-white text-[#252641] shadow-sm border border-gray-100 rounded-bl-md"
+                                        ? "bg-[#5B72EE] text-white rounded-br-md"
+                                        : "bg-white text-[#252641] shadow-sm border border-gray-100 rounded-bl-md"
                                         }`}
                                 >
                                     {message.text}
