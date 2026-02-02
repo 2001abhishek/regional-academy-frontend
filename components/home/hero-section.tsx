@@ -100,7 +100,7 @@ export function HeroSection() {
           </div>
 
           {/* CTA Buttons - Responsive: Circular icons on mobile, Pill buttons on desktop */}
-          <div className="flex flex-row gap-6 md:gap-4 w-full md:w-auto justify-center lg:justify-start">
+          <div className="flex flex-row gap-6 md:gap-4 w-full max-w-[650px] justify-center">
             <EnquiryForm
               trigger={
                 <button className="flex flex-col md:flex-row items-center md:justify-between gap-2 md:gap-0 w-auto md:w-[240px] px-0 md:px-7 py-0 md:py-4 cursor-pointer group md:rounded-full md:bg-gradient-to-r md:from-primary md:to-[var(--purple)] md:border-[3px] md:border-white/30 md:hover:shadow-xl md:transition-all">
