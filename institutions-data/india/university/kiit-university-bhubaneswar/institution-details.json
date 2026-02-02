@@ -5,68 +5,260 @@
     "name": "KIIT University",
     "fullTitle": "KIIT University Bhubaneswar Admission 2026: Dates, Courses, Applications Process & Fees",
     "logo": "/institutions/kiit-logo.png",
-    "rating": 4.3,
-    "totalReviews": 2850,
+    "rating": 4.5,
+    "totalReviews": 3500,
     "location": "Bhubaneswar, Odisha",
     "established": "1992",
-    "totalStudents": "30000+ Students",
-    "affiliation": "UGC, NAAC A++ Accredited",
-    "nirf_rank": "36 (Overall)",
-    "description": "KIIT (Kalinga Institute of Industrial Technology) is a deemed university located in Bhubaneswar, Odisha. Established in 1992, KIIT has grown to become one of India's leading universities offering quality education across engineering, management, medical sciences, law, and various other disciplines.",
+    "totalStudents": "25,134",
+    "affiliation": "UGC, AICTE, NAAC A++ Accredited",
+    "nirf_rank": "27 (Overall)",
+    "description": "Kalinga Institute of Industrial Technology (KIIT), Bhubaneswar is a private university established in 1992. The university has been accredited by the National Assessment and Accreditation Council (NAAC) with an 'A++' grade (CGPA 3.52/4) and National Board of Accreditation (NBA). KIIT is ranked 17th in the University category and 27th in the Overall category by NIRF 2025. It offers a wide range of undergraduate, postgraduate, and doctoral programs across engineering, management, medical sciences, law, and other disciplines. The campus spans 200 acres and offers world-class facilities including a diverse student community with 82% students from outside the state.",
     "highlights": [
-        "NAAC A++ Accredited University",
-        "NIRF Ranking 36 (Overall 2023)",
-        "30,000+ Students from 65+ Countries",
-        "Excellent Placement Record - Average Package 6.5 LPA",
-        "500+ Global Partner Universities",
-        "100% Placement Assistance"
+        {
+            "label": "Established",
+            "value": "1992 (University details 2002)"
+        },
+        {
+            "label": "Institute Type",
+            "value": "Deemed to be University"
+        },
+        {
+            "label": "University Category",
+            "value": "Category II"
+        },
+        {
+            "label": "Total Courses",
+            "value": "45 Degrees and 194 Courses"
+        },
+        {
+            "label": "Approvals",
+            "value": "UGC, AICTE, Council of Architecture, NMC, DCI"
+        },
+        {
+            "label": "Accreditation",
+            "value": "NAAC A++ (CGPA 3.52/4)"
+        },
+        {
+            "label": "QS Star Rating",
+            "value": "India's first QS 5 Star University"
+        },
+        {
+            "label": "NIRF Ranking 2025",
+            "value": "27 (Overall), 17 (University)"
+        },
+        {
+            "label": "Exam Accepted",
+            "value": "KIITEE, NEET, GATE, CAT, MAT, XAT, NATA, CMAT +11 more"
+        },
+        {
+            "label": "Campus Size",
+            "value": "200 acres"
+        },
+        {
+            "label": "Student Count",
+            "value": "25,134"
+        },
+        {
+            "label": "Faculty Count",
+            "value": "1,106"
+        },
+        {
+            "label": "Gender Ratio",
+            "value": "Male 46% : Female 54%"
+        },
+        {
+            "label": "Students Outside State",
+            "value": "82%"
+        }
+    ],
+    "rankings": [
+        {
+            "body": "NIRF 2025",
+            "category": "Overall",
+            "rank": "27"
+        },
+        {
+            "body": "NIRF 2025",
+            "category": "University",
+            "rank": "17"
+        },
+        {
+            "body": "NIRF 2025",
+            "category": "Engineering",
+            "rank": "36"
+        },
+        {
+            "body": "NIRF 2025",
+            "category": "Management",
+            "rank": "68"
+        },
+        {
+            "body": "NIRF 2025",
+            "category": "Law",
+            "rank": "14"
+        },
+        {
+            "body": "NIRF 2025",
+            "category": "Medical",
+            "rank": "24"
+        },
+        {
+            "body": "NIRF 2025",
+            "category": "Dental",
+            "rank": "26"
+        },
+        {
+            "body": "NIRF 2025",
+            "category": "Research Institutions",
+            "rank": "43"
+        },
+        {
+            "body": "QS World Univ Rankings: Asia 2026",
+            "category": "Asia",
+            "rank": "294"
+        },
+        {
+            "body": "QS Asian Univ Rankings",
+            "category": "Southern Asia 2026",
+            "rank": "67"
+        },
+        {
+            "body": "QS World Univ Rankings",
+            "category": "Environmental Sustainability 2024",
+            "rank": "81"
+        },
+        {
+            "body": "Careers360 2025",
+            "category": "Engineering Rating",
+            "rank": "AAAA+"
+        },
+        {
+            "body": "Careers360 2025",
+            "category": "Law (Private)",
+            "rank": "33"
+        }
     ],
     "courses": [
         {
             "name": "B.Tech",
             "duration": "4 Years",
-            "seats": "5000+",
-            "fee": "₹3,15,000/year",
+            "seats": "Unavailable",
+            "fee": "₹3,15,000/year (approx)",
+            "eligibility": "10+2 with at least 60% marks in Physics, Chemistry and Mathematics taken together",
             "specializations": [
                 "Computer Science & Engineering",
-                "Electronics & Communication Engineering",
+                "Electronics & Telecommunication",
                 "Mechanical Engineering",
                 "Civil Engineering",
-                "Information Technology",
                 "Electrical Engineering"
             ]
         },
         {
             "name": "MBA",
             "duration": "2 Years",
-            "seats": "360",
-            "fee": "₹4,80,000/year",
+            "seats": "Unavailable",
+            "fee": "₹18,00,620 (Total Fees)",
+            "eligibility": "Graduation in any discipline with minimum 50% aggregate marks. Valid score in CAT/MAT/XAT/CMAT/GMAT/KIITEE",
             "specializations": [
                 "Marketing",
                 "Finance",
-                "Human Resource",
+                "HR",
                 "Operations",
                 "Business Analytics"
             ]
         },
         {
+            "name": "B.Arch",
+            "duration": "5 Years",
+            "seats": "Unavailable",
+            "fee": "₹1,75,000 per semester",
+            "eligibility": "10+2 with 50% marks in Physics, Chemistry, Mathematics + Valid NATA score",
+            "specializations": []
+        },
+        {
             "name": "BBA",
             "duration": "3 Years",
-            "seats": "240",
-            "fee": "₹1,95,000/year",
+            "seats": "Unavailable",
+            "fee": "₹4,50,000 (Total fees approx)",
+            "eligibility": "10+2 with 50% marks",
+            "specializations": []
+        },
+        {
+            "name": "BCA",
+            "duration": "3 Years",
+            "seats": "Unavailable",
+            "fee": "₹96,000 (per semester)",
+            "eligibility": "10+2 with Maths as compulsory subject and 50% marks",
             "specializations": []
         },
         {
             "name": "M.Tech",
             "duration": "2 Years",
-            "seats": "500+",
-            "fee": "₹1,80,000/year",
+            "seats": "Unavailable",
+            "fee": "₹1,17,000 per semester",
+            "eligibility": "B.Tech degree in required specialization from recognized university. GATE/KIITEE score",
             "specializations": [
-                "Computer Science",
+                "Communication Engineering",
                 "VLSI Design",
-                "Thermal Engineering",
+                "Computer Science",
                 "Structural Engineering"
             ]
+        },
+        {
+            "name": "LLM",
+            "duration": "1 Year",
+            "seats": "Unavailable",
+            "fee": "₹1,75,000",
+            "eligibility": "Graduation Degree: 55% marks",
+            "specializations": []
+        },
+        {
+            "name": "B.Des",
+            "duration": "4 Years (Approx)",
+            "seats": "Unavailable",
+            "fee": "₹80,000 (per semester)",
+            "eligibility": "10+2 in any stream with 50% marks in aggregate",
+            "specializations": []
+        },
+        {
+            "name": "MCA",
+            "duration": "2 Years",
+            "seats": "Unavailable",
+            "fee": "₹96,000 (per semester)",
+            "eligibility": "Graduation Degree from a recognised university and must have Maths as a subject in graduation/ 10+2 level: 50% marks",
+            "specializations": []
+        },
+        {
+            "name": "D.Pharma",
+            "duration": "2 Years",
+            "seats": "Unavailable",
+            "fee": "NA",
+            "eligibility": "10+2 with Physics, Chemistry Biology or Mathematics at least 45% marks in aggregate",
+            "specializations": []
+        },
+        {
+            "name": "B.Pharma",
+            "duration": "4 Years",
+            "seats": "Unavailable",
+            "fee": "NA",
+            "eligibility": "10+2 with Physics, Chemistry Biology or Mathematics and English with at least 45% marks",
+            "specializations": []
+        },
+        {
+            "name": "M.Arch",
+            "duration": "2 Years",
+            "seats": "Unavailable",
+            "fee": "NA",
+            "eligibility": "B.Arch Degree: 50% marks",
+            "specializations": []
+        },
+        {
+            "name": "Ph.D",
+            "duration": "3-5 Years",
+            "seats": "Unavailable",
+            "fee": "₹1,50,000 (Total Fees)",
+            "eligibility": "Masters degree with 60% marks in relevant field",
+            "specializations": []
         }
     ],
     "admissions": {
@@ -74,27 +266,27 @@
             {
                 "step": 1,
                 "title": "Online Application",
-                "description": "Fill the KIITEE application form online at kiit.ac.in"
+                "description": "Visit kiitee.ac.in, fill the application form, and upload required documents."
             },
             {
                 "step": 2,
                 "title": "Entrance Exam",
-                "description": "Appear for KIITEE (KIIT Entrance Examination) or JEE Main"
+                "description": "Appear for KIITEE (or Valid score in NEET/GATE/CAT/NATA for respective courses). Note: Exempted for candidates with valid national level scores (UGC, CSIR, GATE, etc)."
             },
             {
                 "step": 3,
-                "title": "Counseling",
-                "description": "Attend online counseling based on rank"
+                "title": "Result & Cutoff",
+                "description": "Check results. Candidates meeting the cutoff guidelines are shortlisted."
             },
             {
                 "step": 4,
-                "title": "Document Verification",
-                "description": "Submit all required documents for verification"
+                "title": "Counseling",
+                "description": "Participate in online/offline counseling for seat allocation based on rank."
             },
             {
                 "step": 5,
-                "title": "Fee Payment",
-                "description": "Pay the admission fee to confirm your seat"
+                "title": "Document Verification & Fee",
+                "description": "Submit documents (Mark sheets, Admit Card, Rank Card, etc.) and pay admission fees to confirm seat."
             }
         ],
         "importantDates": [
@@ -103,58 +295,176 @@
                 "date": "December 2025"
             },
             {
-                "event": "Application Deadline",
-                "date": "April 2026"
-            },
-            {
-                "event": "KIITEE Exam",
-                "date": "April-May 2026"
+                "event": "KIITEE Exam Phase 1",
+                "date": "April 2026 (Tentative)"
             },
             {
                 "event": "Result Declaration",
                 "date": "May 2026"
             },
             {
-                "event": "Counseling",
+                "event": "Counseling Starts",
                 "date": "June 2026"
             }
+        ],
+        "documentsRequired": [
+            "Passport-size photograph",
+            "KIITEE Admit Card",
+            "KIITEE Rank Card",
+            "Bachelor’s/Master's degree mark sheet and certificate (for PG/PhD admission)",
+            "NATA entrance exam scorecard (for B.Arch admission)",
+            "Transfer certificate",
+            "Identity proof",
+            "Nationality proof",
+            "Caste certificate",
+            "Migration certificate",
+            "Aadhar card",
+            "Residential certificate (if applicable)",
+            "Income certificate (if applicable)",
+            "Conduct certificate (from the institution last attended)"
         ]
     },
     "placements": {
-        "year": "2023-24",
+        "year": "2024-25",
         "stats": {
-            "averagePackage": "6.5 LPA",
-            "highestPackage": "64 LPA",
-            "placementRate": "95%",
-            "totalOffers": "8500+"
+            "highestPackage": "₹53 LPA (Yugabyte)",
+            "averagePackage": "₹8.50 LPA (B.Tech)",
+            "placementRate": "83.06%",
+            "companiesVisited": "700+",
+            "totalOffers": "5585",
+            "medianPackage": "₹7.50 LPA (B.Tech 2024)",
+            "studentsHigherStudies": "85 (NIRF 2025)"
         },
+        "departmentStats": [
+            {
+                "department": "KIIT School of Technology (KSOT)",
+                "highest": "53.00 LPA",
+                "average": "8.50 LPA"
+            },
+            {
+                "department": "KIIT School of Management (KSOM)",
+                "highest": "19.35 LPA",
+                "average": "9.00 LPA"
+            },
+            {
+                "department": "KIIT School of Law (KSOL)",
+                "highest": "10.20 LPA",
+                "average": "5.00 LPA"
+            },
+            {
+                "department": "KIIT School of Rural Management (KSRM)",
+                "highest": "18.00 LPA",
+                "average": "6.00 LPA"
+            }
+        ],
+        "otherPlacementStats": [
+            {
+                "category": "M.Tech Placements 2025",
+                "graduating": 114,
+                "placed": 105,
+                "medianPackage": "₹8.00 LPA"
+            }
+        ],
         "topRecruiters": [
-            "TCS",
-            "Wipro",
-            "Infosys",
-            "Cognizant",
-            "Accenture",
-            "Amazon",
-            "Microsoft",
-            "Google",
-            "Deloitte",
-            "EY"
+            "Yugabyte",
+            "Apollo Tyres",
+            "Genpact",
+            "PWC",
+            "Bajaj Finserv",
+            "HCL Technologies",
+            "Essar Power",
+            "Oracle Financial",
+            "Adani Group",
+            "Fiserv",
+            "Amazon"
+        ],
+        "trends": [
+            {
+                "year": "2024",
+                "placed": "2636/3619",
+                "offers": "N/A",
+                "companies": "N/A",
+                "medianPackage": "₹7.50 LPA"
+            },
+            {
+                "year": "2023",
+                "placed": "1751/3789",
+                "offers": "N/A",
+                "companies": "N/A",
+                "medianPackage": "₹4.50 LPA"
+            }
         ]
     },
+    "scholarships": [
+        {
+            "name": "Pradyumna Bal Memorial Scholarship",
+            "description": "Covers college fees, hostel fees, mess, books, and ancillary expenses.",
+            "eligibility": "Two poor and meritorious students derived every year."
+        },
+        {
+            "name": "KIIT Poverty-Cum-Merit Scholarship",
+            "description": "Amount and period decided based on need.",
+            "eligibility": "For poor and needy students."
+        },
+        {
+            "name": "KIIT Merit Scholarship",
+            "description": "Rs. 5000 – Rs. 10000 per month.",
+            "eligibility": "For 1st position holders in semester exams in different Schools."
+        },
+        {
+            "name": "KIIT Merit Scholarship (Toppers)",
+            "description": "Free education at KIIT.",
+            "eligibility": "Topper of KIITEE (general category). Additional scholarships for top 1000 rank holders."
+        },
+        {
+            "name": "KIIT International Scholarship",
+            "description": "Full and half tuition fee waivers.",
+            "eligibility": "2 students and 10 students from each country respectively."
+        },
+        {
+            "name": "Tuition Fee Waiver (TFW)",
+            "description": "Fee waiver for B.Tech students.",
+            "eligibility": "Top rank holders / BPL card holders (up to 5% of intake)."
+        },
+        {
+            "name": "PhD Scholarship",
+            "description": "₹20,000 per month.",
+            "eligibility": "Full-time PhD scholars."
+        },
+        {
+            "name": "Contingency Fund",
+            "description": "₹50,000 one-time/annual fund.",
+            "eligibility": "Available for both M.Tech and Ph.D students."
+        },
+        {
+            "name": "Teaching Assistantship",
+            "description": "Mentorship/Work-study opportunity.",
+            "eligibility": "For M.Tech students to supplement income via teaching/research."
+        },
+        {
+            "name": "Medical Stipends",
+            "description": "Rs. 49,000-53,000/mo (MD/MS/MDS), Rs. 58,000/mo (DM/MCh), Rs. 20,000/mo (MBBS/BDS Internship), Rs. 6,000/mo (Nursing).",
+            "eligibility": "Medical, Dental, and Nursing students during internships/residency."
+        }
+    ],
     "facilities": [
-        "Central Library with 1 Lakh+ Books",
-        "High-Speed Wi-Fi Campus",
-        "24/7 Medical Facilities",
-        "Sports Complex with Olympic-size Swimming Pool",
-        "Separate Hostels for Boys & Girls",
-        "Cafeterias & Food Courts",
-        "Innovation & Incubation Center",
-        "Research Labs & Centers of Excellence"
+        "200-acre Wi-Fi enabled eco-friendly campus",
+        "Central Library with 4.3+ million books, e-journals, and 24x7 reading room",
+        "Separate Boys & Girls Hostels with hygienic kitchen, dining, and reading rooms",
+        "Sports Complex: Stadium (40k capacity), 12 Sports Complexes, Swimming Pools, Indoor Stadium",
+        "Medical Facilities: KIMS Hospital within campus, ambulance service",
+        "Auditorium: Central Convention Centre (1600 capacity)",
+        "Food Courts: 15 food courts serving multi-cuisine (Odia, South Indian, Chinese, Continental)",
+        "Computing: High-speed internet, Digital Classrooms, Conference Halls",
+        "Guest Houses for parents and staff",
+        "Banking/ATM facilities",
+        "Gym & Fitness Centres",
+        "Shuttle services within campus"
     ],
     "contact": {
         "website": "https://kiit.ac.in",
         "email": "admission@kiit.ac.in",
-        "phone": "+91-674-272-5113",
-        "address": "KIIT Road, Patia, Bhubaneswar, Odisha - 751024"
+        "phone": "Check Website",
+        "address": "Kalinga Institute of Industrial Technology (KIIT), Bhubaneswar, Odisha, India"
     }
 }
