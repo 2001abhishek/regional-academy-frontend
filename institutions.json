@@ -28,7 +28,7 @@
             "duration": "4 Years",
             "students": "5,000+ Students",
             "image": "/popular-colleges/BIRLA-GLOBAL-UNIVERSITY.png",
-            "slug": "",
+            "slug": "birla-global-university",
             "salary": "Avg. 5-7 LPA",
             "country": "india",
             "type": "university"
@@ -39,7 +39,7 @@
             "duration": "4 Years",
             "students": "10,000+ Students",
             "image": "/popular-colleges/C-V-RAMANA-GLOBAL-UNIVERSITY.png",
-            "slug": "",
+            "slug": "c-v-raman-global-university",
             "salary": "Avg. 4.5-6.5 LPA",
             "country": "india",
             "type": "university"
@@ -50,7 +50,7 @@
             "duration": "4 Years",
             "students": "8,000+ Students",
             "image": "/popular-colleges/SILICON-UNIVERSITY.png",
-            "slug": "",
+            "slug": "silicon-university",
             "salary": "Avg. 5-8 LPA",
             "country": "india",
             "type": "university"
@@ -61,7 +61,7 @@
             "duration": "4 Years",
             "students": "5,000+ Students",
             "image": "/popular-colleges/DRIMS-UNIVERSITY.png",
-            "slug": "",
+            "slug": "driems-university",
             "salary": "Avg. 3.5-5 LPA",
             "country": "india",
             "type": "university"
