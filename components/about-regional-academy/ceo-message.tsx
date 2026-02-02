@@ -36,59 +36,45 @@ const messages = [
     }
 ]
 
-// Create extended array with duplicates for infinite loop
-const extendedMessages = [messages[messages.length - 1], ...messages, messages[0]]
+// ... relative to the imports ...
 
 export function CeoMessage() {
-    const [currentIndex, setCurrentIndex] = useState(1) // Start at first real message (index 1)
-    const [isTransitioning, setIsTransitioning] = useState(true)
+    const [currentIndex, setCurrentIndex] = useState(0)
 
     const nextMessage = () => {
-        setIsTransitioning(true)
-        setCurrentIndex((prev) => prev + 1)
+        if (currentIndex < messages.length - 1) {
+            setCurrentIndex((prev) => prev + 1)
+        }
     }
 
     const prevMessage = () => {
-        setIsTransitioning(true)
-        setCurrentIndex((prev) => prev - 1)
-    }
-
-    // Handle infinite loop by resetting position
-    useEffect(() => {
-        if (currentIndex === 0) {
-            // We're at the duplicate last slide, jump to real last slide
-            const timer = setTimeout(() => {
-                setIsTransitioning(false)
-                setCurrentIndex(messages.length)
-            }, 700) // Match transition duration
-            return () => clearTimeout(timer)
-        } else if (currentIndex === extendedMessages.length - 1) {
-            // We're at the duplicate first slide, jump to real first slide
-            const timer = setTimeout(() => {
-                setIsTransitioning(false)
-                setCurrentIndex(1)
-            }, 700) // Match transition duration
-            return () => clearTimeout(timer)
+        if (currentIndex > 0) {
+            setCurrentIndex((prev) => prev - 1)
         }
-    }, [currentIndex])
+    }
 
     return (
         <section className="py-16 md:py-24 bg-white relative overflow-hidden">
             {/* Buttons Absolute Left/Right*/}
-            <button
-                onClick={prevMessage}
-                className="absolute left-2 md:left-8 top-1/2 -translate-y-1/2 z-30 w-12 h-12 flex items-center justify-center rounded-full bg-white/20 hover:bg-white/40 border border-black/10 backdrop-blur-md shadow-lg transition-all text-stone-800 hover:scale-110"
-                aria-label="Previous"
-            >
-                <ChevronLeft className="h-6 w-6" />
-            </button>
-            <button
-                onClick={nextMessage}
-                className="absolute right-2 md:right-8 top-1/2 -translate-y-1/2 z-30 w-12 h-12 flex items-center justify-center rounded-full bg-white/20 hover:bg-white/40 border border-black/10 backdrop-blur-md shadow-lg transition-all text-stone-800 hover:scale-110"
-                aria-label="Next"
-            >
-                <ChevronRight className="h-6 w-6" />
-            </button>
+            {currentIndex > 0 && (
+                <button
+                    onClick={prevMessage}
+                    className="absolute left-2 md:left-8 top-1/2 -translate-y-1/2 z-30 w-12 h-12 flex items-center justify-center rounded-full bg-white/20 hover:bg-white/40 border border-black/10 backdrop-blur-md shadow-lg transition-all text-stone-800 hover:scale-110"
+                    aria-label="Previous"
+                >
+                    <ChevronLeft className="h-6 w-6" />
+                </button>
+            )}
+
+            {currentIndex < messages.length - 1 && (
+                <button
+                    onClick={nextMessage}
+                    className="absolute right-2 md:right-8 top-1/2 -translate-y-1/2 z-30 w-12 h-12 flex items-center justify-center rounded-full bg-white/20 hover:bg-white/40 border border-black/10 backdrop-blur-md shadow-lg transition-all text-stone-800 hover:scale-110"
+                    aria-label="Next"
+                >
+                    <ChevronRight className="h-6 w-6" />
+                </button>
+            )}
 
             <div className="w-full">
                 <style jsx>{`
@@ -110,12 +96,12 @@ export function CeoMessage() {
                 `}</style>
 
                 <div
-                    className={`flex gap-4 md:gap-8 carousel-track ${isTransitioning ? 'transition-transform duration-700 ease-[cubic-bezier(0.25,1,0.5,1)]' : ''}`}
+                    className="flex gap-4 md:gap-8 carousel-track transition-transform duration-700 ease-[cubic-bezier(0.25,1,0.5,1)]"
                     style={{
                         transform: `translateX(calc((100% - var(--slide-w)) / 2 - ${currentIndex} * (var(--slide-w) + var(--gap))))`
                     }}
                 >
-                    {extendedMessages.map((message, index) => {
+                    {messages.map((message, index) => {
                         const isActive = index === currentIndex
                         return (
                             <div
