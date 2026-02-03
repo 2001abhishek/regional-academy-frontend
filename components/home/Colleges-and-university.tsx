@@ -2,6 +2,10 @@
 
 import { Download, Briefcase } from "lucide-react"
 import Link from "next/link"
+import Image from "next/image"
+import { Button } from "@/components/ui/button"
+import { Card, CardContent } from "@/components/ui/card"
+import { Badge } from "@/components/ui/badge"
 
 interface College {
   name: string
@@ -20,7 +24,6 @@ interface CollegesSectionProps {
 }
 
 export function CollegesSection({ colleges }: CollegesSectionProps) {
-
   return (
     <section className="py-10 md:py-16 bg-[var(--section-bg)]">
       <div className="container max-w-screen-xl mx-auto px-4">
@@ -35,13 +38,9 @@ export function CollegesSection({ colleges }: CollegesSectionProps) {
             </p>
           </div>
 
-          <button
-            role="button"
-            type="button"
-            className="heading-button border-foreground hover:border-primary text-foreground hover:text-white transition text-sm md:text-base px-4 md:px-6 py-2 w-fit"
-          >
+          <Button variant="outline" className="w-fit">
             All Colleges
-          </button>
+          </Button>
         </div>
 
         {/* Grid - Responsive: 1 col mobile, 2 cols tablet, 3 cols desktop */}
@@ -57,68 +56,77 @@ export function CollegesSection({ colleges }: CollegesSectionProps) {
               <CardWrapper
                 key={index}
                 href={linkUrl}
-                className="group bg-card relative overflow-hidden rounded-xl border border-border shadow-sm hover:shadow-md transition cursor-pointer block"
+                className="block"
               >
-                {/* Image Wrapper */}
-                <div className="relative overflow-hidden rounded-t-xl">
-                  <img
-                    src={item.image}
-                    alt={item.name}
-                    className="w-full h-36 sm:h-40 md:h-48 object-cover transition-transform duration-500 ease-in-out group-hover:scale-110"
-                  />
+                <Card className="group relative overflow-hidden rounded-xl border-border shadow-sm hover:shadow-md transition-all cursor-pointer h-full border p-0 gap-0">
+                  <div className="relative w-full h-36 sm:h-40 md:h-48 bg-muted">
+                    <Image
+                      src={item.image}
+                      alt={item.name}
+                      fill
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                      className="object-cover transition-transform duration-500 ease-in-out group-hover:scale-110"
+                    />
 
-                  {/* Download Button - Gradient styling */}
-                  <button
-                    role="button"
-                    onClick={(e) => {
-                      e.preventDefault()
-                      e.stopPropagation()
-                    }}
-                    className="absolute top-2 left-2 md:top-4 md:left-4 cursor-pointer flex items-center gap-2 md:gap-3 bg-gradient-to-br from-gray-900 via-indigo-950 to-primary text-white text-xs md:text-sm lg:text-base font-medium px-2 md:px-3 py-1.5 md:py-2 rounded-md md:rounded-lg shadow-md hover:opacity-90 transition"
-                  >
-                    <Download className="w-4 h-4 md:w-5 md:h-5" />
-                    <span className="hidden sm:inline">Download Brochure</span>
-                    <span className="sm:hidden">Brochure</span>
-                  </button>
+                    {/* Download Button - Gradient styling */}
+                    <Button
+                      size="sm"
+                      onClick={(e) => {
+                        e.preventDefault()
+                        e.stopPropagation()
+                      }}
+                      className="absolute top-2 left-2 md:top-4 md:left-4 gap-2 h-auto py-1.5 px-3 bg-gradient-to-br from-gray-900 via-indigo-950 to-primary border-none shadow-md hover:opacity-90 transition-opacity"
+                    >
+                      <Download className="w-3.5 h-3.5 md:w-4 md:h-4" />
+                      <span className="hidden sm:inline text-xs md:text-sm">Download Brochure</span>
+                      <span className="sm:hidden text-xs">Brochure</span>
+                    </Button>
 
-                  {/* Overlay */}
-                  <div className="absolute inset-0 bg-black/10 opacity-0 group-hover:opacity-100 transition" />
+                    {/* Overlay */}
+                    <div className="absolute inset-0 bg-black/10 opacity-0 group-hover:opacity-100 transition-opacity" />
 
-                  {/* Coming Soon Badge for items without slug */}
-                  {!item.slug && (
-                    <div className="absolute top-2 right-2 bg-muted text-muted-foreground text-xs px-2 py-1 rounded-md">
-                      Coming Soon
-                    </div>
-                  )}
-                </div>
-
-                {/* Content */}
-                <div className="p-3 md:p-4">
-                  <p className="text-xs md:text-sm lg:text-base text-muted-foreground mb-1 truncate">
-                    {item.location}
-                  </p>
-
-                  <h3 className="font-semibold text-foreground text-sm md:text-base lg:text-lg mb-2 md:mb-3 line-clamp-2">
-                    {item.name}
-                  </h3>
-
-                  <div className="flex items-center gap-3 md:gap-4 text-xs md:text-sm lg:text-base text-muted-foreground mb-2 md:mb-3">
-                    <span>⏱ {item.duration}</span>
-                    <span>🎓 {item.students}</span>
+                    {/* Coming Soon Badge for items without slug */}
+                    {!item.slug && (
+                      <Badge
+                        variant="secondary"
+                        className="absolute top-2 right-2"
+                      >
+                        Coming Soon
+                      </Badge>
+                    )}
                   </div>
 
-                  {/* Footer */}
-                  <div className="flex items-center justify-between">
-                    <div className="flex items-center gap-1.5 text-xs md:text-sm font-medium text-emerald-600 bg-emerald-50 px-2 py-1 rounded-full">
-                      <Briefcase className="w-3.5 h-3.5 md:w-4 md:h-4" />
-                      {item.salary}
+                  {/* Content */}
+                  <CardContent className="p-3 md:p-4">
+                    <p className="text-xs md:text-sm text-muted-foreground mb-1 truncate">
+                      {item.location}
+                    </p>
+
+                    <h3 className="font-semibold text-foreground text-sm md:text-base lg:text-lg mb-2 md:mb-3 line-clamp-2">
+                      {item.name}
+                    </h3>
+
+                    <div className="flex items-center gap-3 md:gap-4 text-xs md:text-sm text-muted-foreground mb-3">
+                      <span>⏱ {item.duration}</span>
+                      <span>🎓 {item.students}</span>
                     </div>
 
-                    <span className="text-xs md:text-sm font-medium text-primary hover:underline transition-colors">
-                      {item.slug ? "View Details" : "Coming Soon"}
-                    </span>
-                  </div>
-                </div>
+                    {/* Footer */}
+                    <div className="flex items-center justify-between mt-auto">
+                      <Badge
+                        variant="secondary"
+                        className="flex items-center gap-1.5 text-xs font-medium text-emerald-600 bg-emerald-50 hover:bg-emerald-100 rounded-full py-0.5 px-2.5 border-none"
+                      >
+                        <Briefcase className="w-3 h-3" />
+                        {item.salary}
+                      </Badge>
+
+                      <span className="text-xs md:text-sm font-medium text-primary hover:underline underline-offset-4 transition-all">
+                        {item.slug ? "View Details" : "Coming Soon"}
+                      </span>
+                    </div>
+                  </CardContent>
+                </Card>
               </CardWrapper>
             )
           })}
