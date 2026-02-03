@@ -1,28 +1,6 @@
 {
     "colleges": [
         {
-            "name": "KIIT University",
-            "location": "Bhubaneswar, Odisha | UGC",
-            "duration": "4 Years",
-            "students": "30,000+ Students",
-            "image": "/popular-colleges/KIIT-UNIVERSITY.png",
-            "slug": "kiit-university-bhubaneswar",
-            "salary": "Avg. 6-8 LPA",
-            "country": "india",
-            "type": "university"
-        },
-        {
-            "name": "SOA University (Siksha 'O' Anusandhan)",
-            "location": "Bhubaneswar, Odisha | UGC",
-            "duration": "4 Years",
-            "students": "25,000+ Students",
-            "image": "/popular-colleges/SOA-UNIVERSITY.png",
-            "slug": "soa-university-bhubaneswar",
-            "salary": "Avg. 4-6 LPA",
-            "country": "india",
-            "type": "university"
-        },
-        {
             "name": "Birla Global University",
             "location": "Bhubaneswar, Odisha | UGC",
             "duration": "4 Years",

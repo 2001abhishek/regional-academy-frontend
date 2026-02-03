@@ -6,11 +6,6 @@ import { EnquiryForm } from "@/components/enquiry-form";
 
 const slides = [
   {
-    banner: "/banners/new/kiit.png",
-    logo: "/universities-logos/new/kiit_logo.png",
-    name: "KIIT University"
-  },
-  {
     banner: "/banners/new/birla_global.png",
     logo: "/universities-logos/new/bgu-logo.png",
     name: "Birla Global University"
@@ -21,10 +16,15 @@ const slides = [
     name: "Centurion University"
   },
   {
-    banner: "/banners/new/soa.png",
-    logo: "/universities-logos/new/soa-logo.png",
-    name: "SOA University"
+    banner: "/banners/new/GIET.png",
+    logo: "/universities-logos/new/Giet_logo.png",
+    name:"GIET University"
   },
+  {
+    banner: "/banners/new/einsteion_academy.png",
+    logo: "/universities-logos/new/eatm_logo.png",
+    name: "EATM"
+  }
 ];
 
 export function HeroSection() {
