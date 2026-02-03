@@ -22,7 +22,7 @@ export default function HomePage() {
             <CategoriesSection />
             <CollegesSection colleges={colleges} />
             <StudyPlace />
-            <CompareColleges />
+            <CompareColleges availableColleges={colleges} />
             <CareerPlacements />
             <Subscribe />
             <AdmissionGuide />

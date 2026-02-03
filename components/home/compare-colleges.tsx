@@ -12,59 +12,21 @@ import { Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, Command
 import { Check, ChevronsUpDown, Briefcase, MapPin, Clock, Users } from "lucide-react"
 import { cn } from "@/lib/utils"
 
-// Data
-const colleges = [
-  {
-    value: "iit-delhi",
-    label: "IIT Delhi",
-    location: "New Delhi, Delhi | NIRF #2",
-    duration: "4 Years",
-    students: "10,000+ Students",
-    placement: "Avg. 20.5 LPA",
-    fee: "₹ 2.54 Lakhs",
-    img: "/law-college-building-with-columns.jpg"
-  },
-  {
-    value: "iit-bombay",
-    label: "IIT Bombay",
-    location: "Mumbai, Maharashtra | NIRF #3",
-    duration: "4 Years",
-    students: "12,000+ Students",
-    placement: "Avg. 22.8 LPA",
-    fee: "₹ 2.30 Lakhs",
-    img: "/law-college-building-with-columns.jpg"
-  },
-  {
-    value: "bits-pilani",
-    label: "BITS Pilani",
-    location: "Pilani, Rajasthan | NAAC A++",
-    duration: "4 Years",
-    students: "15,000+ Students",
-    placement: "Avg. 18.2 LPA",
-    fee: "₹ 19.5 Lakhs",
-    img: "/law-college-building-with-columns.jpg"
-  },
-  {
-    value: "nit-trichy",
-    label: "NIT Trichy",
-    location: "Tiruchirappalli, TN | NIRF #9",
-    duration: "4 Years",
-    students: "6,000+ Students",
-    placement: "Avg. 12.5 LPA",
-    fee: "₹ 5.5 Lakhs",
-    img: "/law-college-building-with-columns.jpg"
-  },
-  {
-    value: "vit-vellore",
-    label: "VIT Vellore",
-    location: "Vellore, TN | NAAC A++",
-    duration: "4 Years",
-    students: "25,000+ Students",
-    placement: "Avg. 8.5 LPA",
-    fee: "₹ 7.8 Lakhs",
-    img: "/law-college-building-with-columns.jpg"
-  },
-]
+export interface College {
+  name: string
+  location: string
+  duration: string
+  students: string
+  image: string
+  slug: string
+  salary: string
+  country: string
+  type: string
+}
+
+interface CompareCollegesProps {
+  availableColleges: College[]
+}
 
 const courseOptions = ["B.Tech", "M.Tech", "MBA", "BBA", "MCA"]
 
@@ -72,7 +34,7 @@ const courseOptions = ["B.Tech", "M.Tech", "MBA", "BBA", "MCA"]
 const labelClass = "text-base md:text-lg font-semibold text-muted-foreground font-poppins"
 const triggerClass = "!h-12 md:!h-14 rounded-xl md:rounded-2xl text-base md:text-lg px-4 md:px-5 w-full"
 
-export default function CompareColleges() {
+export default function CompareColleges({ availableColleges }: CompareCollegesProps) {
   const [college1, setCollege1] = useState("")
   const [college2, setCollege2] = useState("")
   const [course, setCourse] = useState("")
@@ -111,6 +73,8 @@ export default function CompareColleges() {
                 setValue={setCollege1}
                 open={open1}
                 setOpen={setOpen1}
+                options={availableColleges}
+                disabledValue={college2}
               />
             </div>
 
@@ -122,6 +86,8 @@ export default function CompareColleges() {
                 setValue={setCollege2}
                 open={open2}
                 setOpen={setOpen2}
+                options={availableColleges}
+                disabledValue={college1}
               />
             </div>
 
@@ -153,7 +119,7 @@ export default function CompareColleges() {
         {/* College Cards Preview */}
         {(college1 || college2) && (
           <div className={`relative grid gap-8 md:gap-12 lg:gap-20 items-start ${college1 && college2 ? "md:grid-cols-[1fr_auto_1fr]" : "grid-cols-1 place-items-center"}`}>
-            {college1 && <CollegeCard data={colleges.find(c => c.value === college1)!} />}
+            {college1 && <CollegeCard data={availableColleges.find(c => c.slug === college1)!} />}
             {college1 && college2 && (
               <div className="hidden md:flex items-center justify-center mt-32">
                 <div className="size-12 lg:size-14 rounded-full bg-card shadow-xl flex items-center justify-center text-lg lg:text-xl font-bold text-primary font-heading z-20">
@@ -161,7 +127,7 @@ export default function CompareColleges() {
                 </div>
               </div>
             )}
-            {college2 && <CollegeCard data={colleges.find(c => c.value === college2)!} />}
+            {college2 && <CollegeCard data={availableColleges.find(c => c.slug === college2)!} />}
           </div>
         )}
       </div>
@@ -170,7 +136,21 @@ export default function CompareColleges() {
 }
 
 // Reusable Selector Component
-function CollegeSelector({ value, setValue, open, setOpen }: { value: string, setValue: (v: string) => void, open: boolean, setOpen: (v: boolean) => void }) {
+function CollegeSelector({
+  value,
+  setValue,
+  open,
+  setOpen,
+  options,
+  disabledValue
+}: {
+  value: string,
+  setValue: (v: string) => void,
+  open: boolean,
+  setOpen: (v: boolean) => void,
+  options: College[],
+  disabledValue: string
+}) {
   return (
     <Popover open={open} onOpenChange={setOpen}>
       <PopoverTrigger asChild>
@@ -181,7 +161,7 @@ function CollegeSelector({ value, setValue, open, setOpen }: { value: string, se
           className={cn(triggerClass, "justify-between font-normal border-input")}
         >
           <span className={value ? "text-foreground" : "text-muted-foreground"}>
-            {value ? colleges.find((c) => c.value === value)?.label : "Select college"}
+            {value ? options.find((c) => c.slug === value)?.name : "Select college"}
           </span>
           <ChevronsUpDown className="ml-2 h-4 w-4 shrink-0 opacity-50" />
         </Button>
@@ -192,17 +172,19 @@ function CollegeSelector({ value, setValue, open, setOpen }: { value: string, se
           <CommandList>
             <CommandEmpty>No college found.</CommandEmpty>
             <CommandGroup>
-              {colleges.map((c) => (
+              {options.map((c) => (
                 <CommandItem
-                  key={c.value}
-                  value={c.value}
+                  key={c.slug}
+                  value={c.slug}
+                  disabled={c.slug === disabledValue}
                   onSelect={(currentValue) => {
                     setValue(currentValue === value ? "" : currentValue)
                     setOpen(false)
                   }}
+                  className={cn(c.slug === disabledValue ? "opacity-50 cursor-not-allowed" : "")}
                 >
-                  <Check className={cn("mr-2 h-4 w-4", value === c.value ? "opacity-100" : "opacity-0")} />
-                  {c.label}
+                  <Check className={cn("mr-2 h-4 w-4", value === c.slug ? "opacity-100" : "opacity-0")} />
+                  {c.name}
                 </CommandItem>
               ))}
             </CommandGroup>
@@ -214,14 +196,16 @@ function CollegeSelector({ value, setValue, open, setOpen }: { value: string, se
 }
 
 // Enhanced College Card Component
-function CollegeCard({ data }: { data: typeof colleges[0] }) {
+function CollegeCard({ data }: { data: College }) {
+  if (!data) return null;
+
   return (
     <Card className="group relative overflow-hidden rounded-2xl border-border shadow-md hover:shadow-xl transition-all duration-500 w-full max-w-md mx-auto animate-in fade-in slide-in-from-bottom-6 border p-0 gap-0">
       {/* Image Wrapper */}
       <div className="relative h-48 sm:h-52 w-full bg-muted">
         <Image
-          src={data.img}
-          alt={data.label}
+          src={data.image}
+          alt={data.name}
           fill
           className="object-cover transition-transform duration-700 ease-in-out group-hover:scale-110"
         />
@@ -237,7 +221,7 @@ function CollegeCard({ data }: { data: typeof colleges[0] }) {
             </p>
           </div>
           <h3 className="font-heading font-bold text-lg md:text-xl text-foreground line-clamp-2 leading-tight">
-            {data.label}
+            {data.name}
           </h3>
         </div>
 
@@ -253,7 +237,7 @@ function CollegeCard({ data }: { data: typeof colleges[0] }) {
             className="flex items-center gap-1.5 text-xs font-semibold text-emerald-600 bg-emerald-50 hover:bg-emerald-100 rounded-full py-1 px-2.5 border-none"
           >
             <Briefcase className="w-3.5 h-3.5" />
-            {data.placement}
+            {data.salary}
           </Badge>
 
           <span className="text-sm font-medium text-foreground hover:text-primary hover:underline underline-offset-4 transition-all cursor-pointer">
