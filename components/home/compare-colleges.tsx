@@ -11,6 +11,7 @@ import { Popover, PopoverContent, PopoverTrigger } from "@/components/ui/popover
 import { Command, CommandEmpty, CommandGroup, CommandInput, CommandItem, CommandList } from "@/components/ui/command"
 import { Check, ChevronsUpDown, Briefcase, MapPin, Clock, Users } from "lucide-react"
 import { cn } from "@/lib/utils"
+import { useRouter } from "next/navigation"
 
 export interface College {
   name: string
@@ -35,12 +36,19 @@ const labelClass = "text-base md:text-lg font-semibold text-muted-foreground fon
 const triggerClass = "!h-12 md:!h-14 rounded-xl md:rounded-2xl text-base md:text-lg px-4 md:px-5 w-full"
 
 export default function CompareColleges({ availableColleges }: CompareCollegesProps) {
+  const router = useRouter()
   const [college1, setCollege1] = useState("")
   const [college2, setCollege2] = useState("")
   const [course, setCourse] = useState("")
   const [open1, setOpen1] = useState(false)
   const [open2, setOpen2] = useState(false)
   const ready = college1 && college2 && course
+
+  const handleCompare = () => {
+    if (college1 && college2) {
+      router.push(`/institutions-comparison?college1=${college1}&college2=${college2}`)
+    }
+  }
 
   return (
     <section
@@ -109,6 +117,7 @@ export default function CompareColleges({ availableColleges }: CompareCollegesPr
             {/* Compare Button */}
             <Button
               disabled={!ready}
+              onClick={handleCompare}
               className={`!h-12 md:!h-14 rounded-xl md:rounded-2xl w-full text-base md:text-lg font-semibold transition-all duration-300 ${ready ? "bg-gradient-to-r from-primary to-secondary shadow-lg hover:scale-[1.02]" : "opacity-40 cursor-not-allowed"}`}
             >
               Compare
