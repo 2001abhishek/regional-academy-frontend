@@ -3,7 +3,7 @@
 import { useState, useRef, useEffect } from "react"
 import { Send, Bot, User, X } from "lucide-react"
 import { Button } from "@/components/ui/button"
-import { ChatButton } from "./chat-button"
+import { ChatButton } from "../chat-button"
 
 interface Message {
     id: number
