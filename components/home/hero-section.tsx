@@ -6,9 +6,9 @@ import { EnquiryForm } from "@/components/enquiry-form";
 
 const slides = [
   {
-    banner: "/banners/new/kiit.png",
-    logo: "/universities-logos/new/kiit_logo.png",
-    name: "KIIT University"
+    banner:"/banners/new/UAi_Campus_Pic.jpg",
+    logo: "/universities-logos/new/UAi_Logo.png",
+    name: "University of Artificial Intelligence"
   },
   {
     banner: "/banners/new/birla_global.png",
@@ -21,10 +21,15 @@ const slides = [
     name: "Centurion University"
   },
   {
-    banner: "/banners/new/soa.png",
-    logo: "/universities-logos/new/soa-logo.png",
-    name: "SOA University"
+    banner: "/banners/new/Symbiosis_university_banner.jpg",
+    logo: "/universities-logos/new/Symbiosis_university_logo.png",
+    name: "Symbiosis university"
   },
+  {
+    banner: "/banners/new/dypatiluniversity_banner.png",
+    logo: "/universities-logos/new/dypatiluniversity_logo.png",
+    name: "Dr. D. Y. Patil University"
+  }
 ];
 
 export function HeroSection() {
