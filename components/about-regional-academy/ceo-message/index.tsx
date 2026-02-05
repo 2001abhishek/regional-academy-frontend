@@ -9,7 +9,7 @@ const messages = [
     {
         name: "Sanjay Kumar Sahoo",
         title: "Managing Director, Regional Academy",
-        image: "/about/sanjay_kumar_sahoo.jpeg",
+        image: "/about/sanjay_kumar_sahoo.png",
         content: [
             "Education is the foundation of every individual's life and career. While courage and enthusiasm give us strength, it is knowledge that shapes our direction and leads us towards lasting success.",
             "With over 15 years in the education field and since founding Regional Academy in 2015, my journey has been full of learning — through mistakes, challenges, and achievements. Every experience has taught me how to serve students better, with honesty, responsibility, and dedication.",

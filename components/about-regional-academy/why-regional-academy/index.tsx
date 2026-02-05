@@ -12,7 +12,7 @@ const items = [
   },
   {
     title: "Top Colleges",
-    desc: "Access admission support across India’s most trusted universities and institutions, ensuring you get the best education possible.",
+    desc: "Access admission support across India's most trusted universities and institutions, ensuring you get the best education possible.",
     icon: Landmark,
     image: "/about/college students-bro.svg",
     color: "bg-purple-50 dark:bg-purple-900/10",
