@@ -9,7 +9,7 @@ export const courseCategories = [
     { name: "Medical", href: "/courses/medical" },
     { name: "Sciences", href: "/courses/sciences" },
     { name: "Arts & Humanities", href: "/courses/arts" },
-    { name: "Mass Communication", href: "/courses/mass-comm" },
+    { name: "Mass Communication", href: "/courses/mass-communication" },
     { name: "Agriculture", href: "/courses/agriculture" },
     { name: "Design", href: "/courses/design" },
     { name: "Pharmacy", href: "/courses/pharmacy" },
