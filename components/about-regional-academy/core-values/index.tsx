@@ -7,7 +7,7 @@ const values = [
   {
     title: "Student-First Approach",
     description:
-      "Every decision we make is driven by what truly benefits the student’s future and long-term confidence.",
+      "Every decision we make is driven by what truly benefits the student's future and long-term confidence.",
     icon: GraduationCap,
   },
   {
