@@ -6,6 +6,11 @@ import { EnquiryForm } from "@/components/enquiry-form";
 
 const slides = [
   {
+    banner:"/banners/new/UAi_Campus_Pic.jpg",
+    logo: "/universities-logos/new/UAi_Logo.png",
+    name: "University of Artificial Intelligence"
+  },
+  {
     banner: "/banners/new/birla_global.png",
     logo: "/universities-logos/new/bgu-logo.png",
     name: "Birla Global University"
@@ -16,14 +21,14 @@ const slides = [
     name: "Centurion University"
   },
   {
-    banner: "/banners/new/GIET.png",
-    logo: "/universities-logos/new/Giet_logo.png",
-    name:"GIET University"
+    banner: "/banners/new/Symbiosis_university_banner.jpg",
+    logo: "/universities-logos/new/Symbiosis_university_logo.png",
+    name: "Symbiosis university"
   },
   {
-    banner: "/banners/new/einsteion_academy.png",
-    logo: "/universities-logos/new/eatm_logo.png",
-    name: "EATM"
+    banner: "/banners/new/dypatiluniversity_banner.png",
+    logo: "/universities-logos/new/dypatiluniversity_logo.png",
+    name: "Dr. D. Y. Patil University"
   }
 ];
 
