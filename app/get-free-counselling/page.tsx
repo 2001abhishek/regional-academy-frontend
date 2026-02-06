@@ -115,7 +115,7 @@ const OFFICE_LOCATIONS = [
 ]
 
 // Dynamically import the map to avoid SSR issues with Leaflet
-const LocationsMap = dynamic(() => import("@/components/locations-map/locations-map"), {
+const LocationsMap = dynamic(() => import("@/components/locations-map"), {
     ssr: false,
     loading: () => (
         <div className="w-full h-full flex items-center justify-center bg-muted/50">

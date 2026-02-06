@@ -1,5 +1,5 @@
 import Link from "next/link"
-import { MegaMenu } from "../mega-menu"
+import { MegaMenu } from "../../mega-menu-modal-desktop"
 
 // Course categories data (Sidebar)
 export const courseCategories = [

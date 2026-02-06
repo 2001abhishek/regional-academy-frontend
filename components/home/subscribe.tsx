@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button"
 import { useState } from "react"
 
 // ✅ CORRECT IMPORT (named export + absolute path)
-import { SubscribeEmailModal } from "@/components/subscribe-email-modal/subscribe-email-modal"
+import { SubscribeEmailModal } from "@/components/subscribe-email-modal"
 export default function Subscribe() {
   const [open, setOpen] = useState(false)
 

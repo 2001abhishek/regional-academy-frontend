@@ -6,6 +6,12 @@ import { WhatsAppButton } from "./whatsapp-button"
 import { CareerAssistantButton } from "./career-assistant"
 import { CallButton } from "./call-button"
 
+export { MainButton } from "./main-button"
+export { WhatsAppButton } from "./whatsapp-button"
+export { CareerAssistantButton } from "./career-assistant"
+export { CallButton } from "./call-button"
+export { ChatButton } from "./chat-button"
+
 export function FloatingButton() {
     const [isOpen, setIsOpen] = useState(false)
 

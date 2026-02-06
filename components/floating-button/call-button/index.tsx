@@ -1,7 +1,7 @@
 "use client"
 
 import { Phone } from "lucide-react"
-import { floatingButtonStyles, getVisibilityClass } from "./shared-styles"
+import { floatingButtonStyles, getVisibilityClass } from "../shared-styles"
 
 interface CallButtonProps {
     isVisible: boolean

@@ -1,6 +1,6 @@
 "use client"
 
-import { floatingButtonStyles, getVisibilityClass } from "./shared-styles"
+import { floatingButtonStyles, getVisibilityClass } from "../shared-styles"
 
 interface WhatsAppButtonProps {
     isVisible: boolean

@@ -1,7 +1,7 @@
 "use client"
 
 import { MessageCircle } from "lucide-react"
-import { floatingButtonStyles, getVisibilityClass } from "./shared-styles"
+import { floatingButtonStyles, getVisibilityClass } from "../shared-styles"
 
 interface ChatButtonProps {
     isVisible: boolean
