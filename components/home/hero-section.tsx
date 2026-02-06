@@ -6,9 +6,9 @@ import { EnquiryForm } from "@/components/enquiry-form";
 
 const slides = [
   {
-    banner: "/banners/new/kiit.png",
-    logo: "/universities-logos/new/kiit_logo.png",
-    name: "KIIT University"
+    banner:"/banners/new/UAi_Campus_Pic.jpg",
+    logo: "/universities-logos/new/UAi_Logo.png",
+    name: "University of Artificial Intelligence"
   },
   {
     banner: "/banners/new/birla_global.png",
@@ -21,10 +21,15 @@ const slides = [
     name: "Centurion University"
   },
   {
-    banner: "/banners/new/soa.png",
-    logo: "/universities-logos/new/soa-logo.png",
-    name: "SOA University"
+    banner: "/banners/new/Symbiosis_university_banner.jpg",
+    logo: "/universities-logos/new/Symbiosis_university_logo.png",
+    name: "Symbiosis university"
   },
+  {
+    banner: "/banners/new/dypatiluniversity_banner.png",
+    logo: "/universities-logos/new/dypatiluniversity_logo.png",
+    name: "Dr. D. Y. Patil University"
+  }
 ];
 
 export function HeroSection() {
@@ -60,7 +65,7 @@ export function HeroSection() {
               <img
                 src={slide.logo}
                 alt={`${slide.name} Logo`}
-                className="w-24 h-24 md:w-50 md:h-50 object-contain"
+                className="w-auto h-auto max-w-[120px] max-h-[80px] md:max-w-[250px] md:max-h-[140px] object-contain"
                 style={{ filter: "drop-shadow(var(--shadow-bold-dark))" }}
               />
             </div>
@@ -100,44 +105,28 @@ export function HeroSection() {
           </div>
 
           {/* CTA Buttons - Responsive: Circular icons on mobile, Pill buttons on desktop */}
-         {/* CTA Buttons – Mobile Side by Side */}
-<div
-  className="
-    flex flex-row
-    gap-3
-    w-full
-    px-4
-    justify-center
-    lg:justify-start lg:ml-16
-    mt-6
-  "
->
+   {/* CTA Buttons - under search bar */}
+<div className="flex gap-6 w-full justify-center lg:justify-start lg:ml-16 mt-6">
+
   {/* Enquire Now */}
   <EnquiryForm
     trigger={
       <button
         className="
           group flex items-center justify-between
-          w-1/2 sm:w-[200px] md:w-[220px] lg:w-[240px]
-          px-4 sm:px-6 lg:px-7
-          py-3 sm:py-3.5 lg:py-4
+          w-[240px] px-7 py-4
           rounded-full
           bg-gradient-to-r from-primary to-[var(--purple)]
-          border-[2px] lg:border-[3px] border-white/30
+          border-[3px] border-white/30
           text-white font-medium
-          text-xs sm:text-sm md:text-base
           shadow-lg hover:shadow-xl
-          active:scale-95
           transition-all
         "
       >
-        <span>Enquire Now</span>
+        <span className="text-base">Enquire Now</span>
+
         <ArrowUpRight
-          className="
-            h-4 w-4 sm:h-5 sm:w-5
-            group-hover:translate-x-1 group-hover:-translate-y-1
-            transition-transform
-          "
+          className="h-5 w-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform"
         />
       </button>
     }
@@ -148,31 +137,26 @@ export function HeroSection() {
     href="/home/study-abroad"
     className="
       group flex items-center justify-between
-      w-1/2 sm:w-[200px] md:w-[220px] lg:w-[240px]
-      px-4 sm:px-6 lg:px-7
-      py-3 sm:py-3.5 lg:py-4
+      w-[240px] px-7 py-4
       rounded-full
       bg-gradient-to-r
       from-[var(--study-abroad-primary)]
       to-[var(--study-abroad-secondary)]
-      border-[2px] lg:border-[3px] border-white/30
+      border-[3px] border-white/30
       text-white font-medium
-      text-xs sm:text-sm md:text-base
       shadow-lg hover:shadow-xl hover:opacity-90
-      active:scale-95
       transition-all
     "
   >
-    <span>Study Abroad</span>
+    <span className="text-base">Study Abroad</span>
+
     <ArrowUpRight
-      className="
-        h-4 w-4 sm:h-5 sm:w-5
-        group-hover:translate-x-1 group-hover:-translate-y-1
-        transition-transform
-      "
+      className="h-5 w-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform"
     />
   </a>
+
 </div>
+
         </div>
       </div>
 
