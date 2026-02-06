@@ -1,0 +1,149 @@
+{
+    "slug": "dr-d-y-patil-international-university",
+    "country": "india",
+    "type": "university",
+    "name": "Dr. D. Y. Patil International University",
+    "fullTitle": "Dr. D. Y. Patil International University Pune Admission 2026",
+    "logo": "/institutes-details-logos/dy-patil-vidyapeeth.png",
+    "rating": 4.3,
+    "totalReviews": 3800,
+    "location": "Akurdi, Pune, Maharashtra",
+    "established": "2018",
+    "totalStudents": "5155",
+    "affiliation": "UGC, State Private University",
+    "nirf_rank": "Not Ranked",
+    "description": "Dr. D. Y. Patil International University (DYPIU), Akurdi, Pune is a recognized State Private University. It offers a range of innovative B.Tech, M.Tech, MBA, BBA, BCA, Design and Bio-engineeering programs. Note: This institution is distinct from Dr. D. Y. Patil Vidyapeeth.",
+    "highlights": [
+        {
+            "label": "Established",
+            "value": "2018"
+        },
+        {
+            "label": "Institute Type",
+            "value": "State Private University"
+        },
+        {
+            "label": "Approvals",
+            "value": "UGC"
+        },
+        {
+            "label": "Accreditation",
+            "value": "NA"
+        },
+        {
+            "label": "Campus Size",
+            "value": "32 Acres"
+        },
+        {
+            "label": "Exams Accepted",
+            "value": "JEE Main, MHT CET, ATMA, MAT, CAT"
+        }
+    ],
+    "rankings": [],
+    "courses": [
+        {
+            "name": "B.Tech",
+            "duration": "4 Years",
+            "seats": "Unavailable",
+            "fee": "₹2,00,000 - ₹2,50,000 / year",
+            "eligibility": "10+2 with PCM",
+            "specializations": [
+                "Computer Science",
+                "Bio Engineering"
+            ]
+        },
+        {
+            "name": "MBA",
+            "duration": "2 Years",
+            "seats": "Unavailable",
+            "fee": "₹2,00,000 / year",
+            "eligibility": "Graduation + Entrance",
+            "specializations": [
+                "Digital Business",
+                "FinTech"
+            ]
+        },
+        {
+            "name": "BBA",
+            "duration": "3 Years",
+            "seats": "Unavailable",
+            "fee": "₹1,00,000 / year",
+            "eligibility": "10+2",
+            "specializations": []
+        },
+        {
+            "name": "BCA",
+            "duration": "3 Years",
+            "seats": "Unavailable",
+            "fee": "₹1,00,000 / year",
+            "eligibility": "10+2",
+            "specializations": []
+        }
+    ],
+    "admissions": {
+        "process": [
+            {
+                "step": 1,
+                "title": "Application",
+                "description": "Apply online"
+            },
+            {
+                "step": 2,
+                "title": "Entrance",
+                "description": "Submit scores"
+            },
+            {
+                "step": 3,
+                "title": "Admission",
+                "description": "Pay fees"
+            }
+        ],
+        "importantDates": [
+            {
+                "event": "Application Stats",
+                "date": "Jan 2026"
+            }
+        ],
+        "documentsRequired": [
+            "10th/12th Marksheet",
+            "Entrance Scorecard",
+            "ID Proof"
+        ]
+    },
+    "placements": {
+        "year": "2024-25",
+        "stats": {
+            "highestPackage": "₹26 LPA",
+            "averagePackage": "Unavailable",
+            "medianPackage": "Unavailable",
+            "placementRate": "Unavailable"
+        },
+        "topRecruiters": [
+            "Wipro",
+            "TCS",
+            "L&T Infotech",
+            "Capgemini"
+        ]
+    },
+    "facilities": [
+        "Wi-Fi Campus",
+        "Digital Classrooms",
+        "Library",
+        "Auditorium",
+        "Cafeteria",
+        "Sports Ground"
+    ],
+    "scholarships": [
+        {
+            "name": "Merit Scholarship",
+            "description": "Based on JEE/CET scores",
+            "eligibility": "Top rankers"
+        }
+    ],
+    "contact": {
+        "website": "https://dypiu.ac.in",
+        "email": "admission@dypiu.ac.in",
+        "phone": "Check Website",
+        "address": "Akurdi, Pune"
+    }
+}

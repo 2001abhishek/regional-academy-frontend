@@ -1,0 +1,326 @@
+{
+  "slug": "symbiosis-international-university-pune",
+  "country": "india",
+  "type": "university",
+  "name": "Symbiosis International University",
+  "fullTitle": "SIU Pune Admission 2026: Dates, Courses, Fees, Cutoff, Placements, Rankings & Scholarships",
+  "logo": "/institutes-details-logos/siu-pune.png",
+  "rating": 4.4,
+  "totalReviews": 4100,
+  "location": "Pune, Maharashtra",
+  "established": "2002",
+  "totalStudents": "22,845",
+  "affiliation": "UGC, AICTE, NAAC A++ Accredited",
+  "nirf_rank": "40 (Overall), 24 (University)",
+  "description": "Symbiosis International University (SIU), Pune is a private deemed-to-be university established in 2002. The university is approved by the University Grants Commission (UGC) and All India Council for Technical Education (AICTE) and accredited by NAAC with an A++ grade. SIU Pune offers diploma, undergraduate, postgraduate and doctoral programmes across Engineering, Management, Science, Law, Architecture, Medicine and allied disciplines. The university is located at Gram Lavale, Taluka Mulshi, Pune, Maharashtra and spans a large campus equipped with modern academic and residential infrastructure.",
+  "highlights": [
+    {
+      "label": "Established",
+      "value": "2002"
+    },
+    {
+      "label": "Institute Type",
+      "value": "Deemed to be University"
+    },
+    {
+      "label": "Total Courses",
+      "value": "25 Degrees and 177 Courses"
+    },
+    {
+      "label": "Approvals",
+      "value": "UGC, AICTE"
+    },
+    {
+      "label": "Accreditation",
+      "value": "NAAC A++"
+    },
+    {
+      "label": "Campus Size",
+      "value": "300 Acres"
+    },
+    {
+      "label": "Student Count",
+      "value": "22,845"
+    },
+    {
+      "label": "Faculty Count",
+      "value": "46"
+    },
+    {
+      "label": "Gender Ratio",
+      "value": "Male 73% : Female 27%"
+    },
+    {
+      "label": "Students Outside State",
+      "value": "43%"
+    },
+    {
+      "label": "Exams Accepted",
+      "value": "JEE Main, NEET, MHT CET, SET, SNAP, SLAT, GATE + more"
+    }
+  ],
+  "rankings": [
+    {
+      "body": "NIRF 2025",
+      "category": "Overall",
+      "rank": "40"
+    },
+    {
+      "body": "NIRF 2025",
+      "category": "University",
+      "rank": "24"
+    },
+    {
+      "body": "NIRF 2024",
+      "category": "Overall",
+      "rank": "52"
+    },
+    {
+      "body": "NIRF 2024",
+      "category": "University",
+      "rank": "31"
+    },
+    {
+      "body": "QS World University Rankings 2026",
+      "category": "Global",
+      "rank": "696"
+    }
+  ],
+  "courses": [
+    {
+      "name": "Diploma",
+      "duration": "1–3 Years",
+      "seats": "Unavailable",
+      "fee": "₹24,000 – ₹2,00,000",
+      "eligibility": "Class 12 from a recognised board with minimum 50% marks",
+      "specializations": []
+    },
+    {
+      "name": "B.E / B.Tech",
+      "duration": "4 Years",
+      "seats": "Unavailable",
+      "fee": "₹7,80,000 – ₹13,20,000 per annum",
+      "eligibility": "10+2 with PCM and minimum 50% marks (40% for reserved category)",
+      "specializations": [
+        "Computer Science Engineering",
+        "Artificial Intelligence & ML",
+        "Robotics",
+        "Mechanical Engineering",
+        "Electronics & Telecommunication"
+      ]
+    },
+    {
+      "name": "BBA",
+      "duration": "3 Years",
+      "seats": "Unavailable",
+      "fee": "₹1,50,000 – ₹55,36,000",
+      "eligibility": "10+2 with minimum 50% marks",
+      "specializations": [
+        "Business Administration",
+        "Management Studies"
+      ]
+    },
+    {
+      "name": "B.Arch",
+      "duration": "5 Years",
+      "seats": "Unavailable",
+      "fee": "₹16,00,000",
+      "eligibility": "10+2 with PCM or Diploma with Mathematics",
+      "specializations": [
+        "Architecture"
+      ]
+    },
+    {
+      "name": "B.Sc",
+      "duration": "3 Years",
+      "seats": "Unavailable",
+      "fee": "₹1,78,000 – ₹4,20,000",
+      "eligibility": "10+2 in relevant stream with minimum 50% marks",
+      "specializations": [
+        "Science Streams"
+      ]
+    },
+    {
+      "name": "BA LLB / BBA LLB",
+      "duration": "5 Years",
+      "seats": "Unavailable",
+      "fee": "₹19,15,000 – ₹22,65,000",
+      "eligibility": "10+2 with minimum 45% marks",
+      "specializations": [
+        "Law"
+      ]
+    },
+    {
+      "name": "MBA",
+      "duration": "2 Years",
+      "seats": "Unavailable",
+      "fee": "₹1,50,000 – ₹24,90,000",
+      "eligibility": "Graduation with minimum 50% marks + SNAP/SET",
+      "specializations": [
+        "Marketing",
+        "Finance",
+        "Human Resource",
+        "Operations",
+        "Business Analytics"
+      ]
+    },
+    {
+      "name": "M.Tech",
+      "duration": "2 Years",
+      "seats": "Unavailable",
+      "fee": "₹3,70,000 – ₹5,30,000",
+      "eligibility": "Graduation in Engineering with minimum 50% marks",
+      "specializations": [
+        "Geoinformatics",
+        "Engineering Streams"
+      ]
+    },
+    {
+      "name": "Ph.D",
+      "duration": "Up to 6 Years",
+      "seats": "Unavailable",
+      "fee": "NA",
+      "eligibility": "Master’s degree or M.Phil with minimum 55% marks",
+      "specializations": [
+        "Engineering",
+        "Management",
+        "Law",
+        "Science",
+        "Medicine"
+      ]
+    }
+  ],
+  "placements": {
+    "year": "2024-25",
+    "stats": {
+      "highestPackage": "Unavailable",
+      "averagePackage": "Unavailable",
+      "medianPackage": "₹12.68 LPA",
+      "placementRate": "Unavailable"
+    },
+    "ugPlacements": {
+      "threeYear": {
+        "graduating": 841,
+        "placed": 428,
+        "medianPackage": "₹4.60 LPA",
+        "higherStudies": 114
+      },
+      "fourYear": {
+        "graduating": 815,
+        "placed": 438,
+        "medianPackage": "₹7.78 LPA",
+        "higherStudies": 47
+      },
+      "fiveYear": {
+        "graduating": 1055,
+        "placed": 352,
+        "medianPackage": "₹7.70 LPA",
+        "higherStudies": 27
+      }
+    },
+    "pgPlacements": {
+      "oneYear": {
+        "graduating": 149,
+        "placed": 81,
+        "medianPackage": "₹6.10 LPA",
+        "higherStudies": 1
+      },
+      "twoYear": {
+        "graduating": 3384,
+        "placed": 2643,
+        "medianPackage": "₹12.68 LPA",
+        "higherStudies": 6
+      }
+    },
+    "topRecruiters": [
+      "JP Morgan",
+      "ICICI Bank",
+      "Tata Motors",
+      "Infosys",
+      "Deloitte",
+      "HDFC Bank",
+      "Amazon",
+      "Gartner"
+    ]
+  },
+  "admissions": {
+    "process": [
+      {
+        "step": 1,
+        "title": "Online Registration",
+        "description": "Register on official SIU website"
+      },
+      {
+        "step": 2,
+        "title": "Entrance Exam",
+        "description": "Appear for JEE Main / SNAP / SET / SLAT / NEET / GATE"
+      },
+      {
+        "step": 3,
+        "title": "Merit List",
+        "description": "University releases merit list"
+      },
+      {
+        "step": 4,
+        "title": "Counselling",
+        "description": "Attend counselling and interview"
+      },
+      {
+        "step": 5,
+        "title": "Fee Payment",
+        "description": "Pay fees to confirm admission"
+      }
+    ],
+    "importantDates": [
+      {
+        "event": "Registration Starts",
+        "date": "August 2025"
+      },
+      {
+        "event": "SNAP 2025 Exam",
+        "date": "December 2025"
+      },
+      {
+        "event": "SET 2026 Exam",
+        "date": "May 2026"
+      }
+    ],
+    "documentsRequired": [
+      "10th & 12th Marksheets",
+      "Entrance Exam Scorecard",
+      "Transfer Certificate",
+      "Migration Certificate",
+      "Passport Size Photos",
+      "Photo ID Proof"
+    ]
+  },
+  "facilities": [
+    "300-acre campus",
+    "Boys Hostel",
+    "Girls Hostel",
+    "Library",
+    "Medical Centre",
+    "Gym",
+    "Auditorium",
+    "Sports Facilities",
+    "Wi-Fi Campus",
+    "Swimming Pool",
+    "Laboratories",
+    "Cafeteria",
+    "Transport Facility",
+    "Alumni Association"
+  ],
+  "scholarships": [
+    {
+      "name": "Merit Scholarship",
+      "description": "20% - 50% waiver for academic toppers",
+      "eligibility": "Top rank holders in entrance/semester exams"
+    }
+  ],
+  "contact": {
+    "website": "https://www.siu.edu.in",
+    "email": "admissions@siu.edu.in",
+    "phone": "Check Website",
+    "address": "Symbiosis International University, Gram Lavale, Tal Mulshi, Pune, Maharashtra"
+  }
+}
