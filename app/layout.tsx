@@ -35,6 +35,27 @@ export const metadata: Metadata = {
   description: "Career counseling and admission guidance for top colleges in India & Abroad",
   icons: {
     icon: '/favicon.png',
+    apple: '/apple-icon.png',
+  },
+  openGraph: {
+    title: "Regional Academy - Your Gateway to Top Colleges",
+    description: "Career counseling and admission guidance for top colleges in India & Abroad",
+    url: 'https://regionalacademy.co.in',
+    siteName: 'Regional Academy',
+    images: [
+      {
+        url: '/opengraph-image.png',
+        width: 1200,
+        height: 630,
+      },
+    ],
+    locale: 'en_US',
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: "Regional Academy",
+    description: "Career counseling and admission guidance for top colleges in India & Abroad",
   },
 }
 
