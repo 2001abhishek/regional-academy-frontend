@@ -11,7 +11,7 @@ export function Footer() {
       }}
     >
       <div className="w-full px-6 md:px-12 lg:px-24 py-10 md:py-16 flex-1">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-20 mb-2 pt-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[1.4fr_1.2fr_0.8fr_1fr] gap-8 lg:gap-12 mb-2 pt-6">
 
           {/* About & Address */}
           <div className="space-y-6">
