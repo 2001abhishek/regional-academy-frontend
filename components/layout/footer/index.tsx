@@ -2,6 +2,23 @@ import Link from "next/link"
 import Image from "next/image"
 import { MapPin, Shield, FileText, Scale, HelpCircle } from "lucide-react"
 
+const regionalCenters = [
+  { location: "Mumbai, Maharashtra", region: "Regional Center - West" },
+  { location: "Visakhapatnam, Andhra Pradesh", region: "Regional Center - South East" },
+  { location: "Delhi", region: "Regional Center - North" },
+  { location: "Patna, Bihar", region: "Regional Center - East" },
+  { location: "Ranchi, Jharkhand", region: "Regional Center - Jharkhand" },
+  { location: "Jaipur, Rajasthan", region: "Regional Center - Rajasthan" },
+  { location: "Kolkata, West Bengal", region: "Regional Center - East" },
+  { location: "Chennai, Tamil Nadu", region: "Regional Center - South" },
+]
+
+const abroadCenters = [
+  { location: "Dubai", country: "United Arab Emirates" },
+  { location: "Moscow", country: "Russia" },
+  { location: "Chicago", country: "USA" },
+]
+
 export function Footer() {
   return (
     <footer
@@ -51,6 +68,7 @@ export function Footer() {
                   scrolling="no"
                   marginHeight={0}
                   marginWidth={0}
+                  loading="lazy"
                   className="filter grayscale-[20%] hover:grayscale-0 transition-all duration-500 opacity-90 hover:opacity-100"
                   title="Regional Academy Location"
                 />
@@ -65,38 +83,12 @@ export function Footer() {
               Regional Centers
             </h3>
             <div className="space-y-6 text-sm text-white/70">
-              <div className="space-y-1">
-                <p className="font-bold text-white text-base">Mumbai, Maharashtra</p>
-                <p>Regional Center - West</p>
-              </div>
-              <div className="space-y-1">
-                <p className="font-bold text-white text-base">Visakhapatnam, Andhra Pradesh</p>
-                <p>Regional Center - South East</p>
-              </div>
-              <div className="space-y-1">
-                <p className="font-bold text-white text-base">Delhi</p>
-                <p>Regional Center - North</p>
-              </div>
-              <div className="space-y-1">
-                <p className="font-bold text-white text-base">Patna, Bihar</p>
-                <p>Regional Center - East</p>
-              </div>
-              <div className="space-y-1">
-                <p className="font-bold text-white text-base">Ranchi, Jharkhand</p>
-                <p>Regional Center - Jharkhand</p>
-              </div>
-              <div className="space-y-1">
-                <p className="font-bold text-white text-base">Jaipur, Rajasthan</p>
-                <p>Regional Center - Rajasthan</p>
-              </div>
-              <div className="space-y-1">
-                <p className="font-bold text-white text-base">Kolkata, West Bengal</p>
-                <p>Regional Center - East</p>
-              </div>
-              <div className="space-y-1">
-                <p className="font-bold text-white text-base">Chennai, Tamil Nadu</p>
-                <p>Regional Center - South</p>
-              </div>
+              {regionalCenters.map((center, idx) => (
+                <div key={idx} className="space-y-1">
+                  <p className="font-bold text-white text-base">{center.location}</p>
+                  <p>{center.region}</p>
+                </div>
+              ))}
             </div>
           </div>
 
@@ -106,18 +98,12 @@ export function Footer() {
               Abroad Centers
             </h3>
             <div className="space-y-6 text-sm text-white/70">
-              <div className="space-y-1">
-                <p className="font-bold text-white text-base">Dubai</p>
-                <p>United Arab Emirates</p>
-              </div>
-              <div className="space-y-1">
-                <p className="font-bold text-white text-base">Moscow</p>
-                <p>Russia</p>
-              </div>
-              <div className="space-y-1">
-                <p className="font-bold text-white text-base">Chicago</p>
-                <p>USA</p>
-              </div>
+              {abroadCenters.map((center, idx) => (
+                <div key={idx} className="space-y-1">
+                  <p className="font-bold text-white text-base">{center.location}</p>
+                  <p>{center.country}</p>
+                </div>
+              ))}
             </div>
           </div>
 
