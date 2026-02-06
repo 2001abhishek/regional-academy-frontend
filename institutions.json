@@ -43,6 +43,39 @@
             "salary": "Avg. 3.5-5 LPA",
             "country": "india",
             "type": "university"
+        },
+        {
+            "name": "Universal Ai University",
+            "location": "Karjat, Maharashtra | UGC",
+            "duration": "4 Years",
+            "students": "7,000+ Students",
+            "image": "/popular-colleges/UNIVERSAL_AI.png",
+            "slug": "universal-ai-university",
+            "salary": "Avg. 10-15 LPA",
+            "country": "india",
+            "type": "university"
+        },
+        {
+            "name": "Symbiosis International University",
+            "location": "Pune, Maharashtra | UGC",
+            "duration": "4 Years",
+            "students": "25,134 Students",
+            "image": "/popular-colleges/SYMBIOSIS.png",
+            "slug": "symbiosis-international-university",
+            "salary": "Avg. 12-18 LPA",
+            "country": "india",
+            "type": "university"
+        },
+        {
+            "name": "DR. D.Y. Patil International University",
+            "location": "Chinchwad, Maharashtra | UGC",
+            "duration": "4 Years",
+            "students": "6000+ Students",
+            "image": "/popular-colleges/DRDYPATIL.png",
+            "slug": "dr-d-y-patil-international-university",
+            "salary": "Avg. 10-15 LPA",
+            "country": "india",
+            "type": "university"
         }
     ]
 }
