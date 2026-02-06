@@ -3,12 +3,12 @@
 import { useState } from "react"
 import Link from "next/link"
 import { Menu, X, ChevronDown } from "lucide-react"
-import { ExamsMegaMenu } from "./header-items/exams/exams-mega-menu"
-import { CoursesMenu } from "./header-items/courses/courses-menu"
-import { MobileMenu } from "./header-items/mobile-menu"
-import { Button } from "../ui/button"
+import { ExamsMegaMenu } from "../header-items/exams/exams-mega-menu"
+import { CoursesMenu } from "../header-items/courses/courses-menu"
+import { MobileMenu } from "../header-items/mobile-menu"
+import { Button } from "../../ui/button"
 
-import { LatestUpdatesMegaMenu } from "./header-items/latest-updates/latest-updates-exams-mega-menu"
+import { LatestUpdatesMegaMenu } from "../header-items/latest-updates/latest-updates-exams-mega-menu"
 
 // Navigation items - can be moved to a constants file later
 const navItems = [
