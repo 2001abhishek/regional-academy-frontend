@@ -1,6 +1,6 @@
 // Study Abroad specific components
 import { StudyAbroadHero } from "@/components/home/study-abroad/hero-section"
-import { ForeignUniversities } from "@/components/home/study-abroad/foreign-universities"
+import { ForeignUniversities } from "@/components/home/study-abroad/foreign-institutions-cards"
 
 // Shared components from home
 import { StatsSection } from "@/components/home/stats-section"
