@@ -11,7 +11,7 @@ interface CallButtonProps {
 export function CallButton({ isVisible, onClose }: CallButtonProps) {
     return (
         <a
-            href="tel:+918018979222"
+            href="tel:+06743586108"
             onClick={onClose}
             aria-label="Call Us"
             className={`${floatingButtonStyles.container} ${getVisibilityClass(isVisible)}`}
