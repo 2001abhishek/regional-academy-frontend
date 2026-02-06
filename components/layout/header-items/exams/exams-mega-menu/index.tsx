@@ -81,7 +81,7 @@ export const popularExams = [
 
 // Mega Menu Component
 // Mega Menu Component
-import { MegaMenu } from "../mega-menu"
+import { MegaMenu } from "../../mega-menu-modal-desktop"
 
 export function ExamsMegaMenu() {
     return (

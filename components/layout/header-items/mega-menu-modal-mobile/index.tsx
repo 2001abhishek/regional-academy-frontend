@@ -3,9 +3,9 @@
 import { useState } from "react"
 import Link from "next/link"
 import { X, ChevronDown } from "lucide-react"
-import { examCategories, popularExams } from "./exams/exams-mega-menu"
-import { courseCategories, popularCourses } from "./courses/courses-menu"
-import { latestUpdates } from "./latest-updates/latest-updates-exams-mega-menu"
+import { examCategories, popularExams } from "../exams/exams-mega-menu"
+import { courseCategories, popularCourses } from "../courses/courses-mega-menu"
+import { latestUpdates } from "../latest-updates/latest-updates-mega-menu"
 import { Button } from "@/components/ui/button"
 
 interface MobileMenuProps {
