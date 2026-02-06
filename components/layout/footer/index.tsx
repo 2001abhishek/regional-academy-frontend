@@ -38,6 +38,25 @@ export function Footer() {
               <p className="flex items-center gap-3"><span className="text-lg bg-white/5 p-1.5 rounded-full">📞</span> <span className="text-base">06743586108</span></p>
               <p className="flex items-center gap-3"><span className="text-lg bg-white/5 p-1.5 rounded-full">✉️</span> <span className="text-base">regionalacademyedu@gmail.com</span></p>
             </div>
+
+            {/* Google Map */}
+            <div className="pt-4 pl-2 w-full">
+              <div className="rounded-xl overflow-hidden border border-white/10 shadow-lg h-[160px] w-full relative group">
+                <iframe
+                  width="100%"
+                  height="100%"
+                  id="gmap_canvas"
+                  src="https://maps.google.com/maps?q=Regional%20Academy%2C%20613%2F5636%2C%20Shining%20Villa%2C%201st%20Floor%20Jagamara%2C%20Bhubaneswar%2C%20Odisha%20751030&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                  frameBorder="0"
+                  scrolling="no"
+                  marginHeight={0}
+                  marginWidth={0}
+                  className="filter grayscale-[20%] hover:grayscale-0 transition-all duration-500 opacity-90 hover:opacity-100"
+                  title="Regional Academy Location"
+                />
+                <div className="absolute inset-0 pointer-events-none border border-white/5 rounded-xl ring-1 ring-white/5"></div>
+              </div>
+            </div>
           </div>
 
           {/* Regional Centers */}
