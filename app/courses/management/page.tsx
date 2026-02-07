@@ -175,7 +175,64 @@ export default function ManagementPage() {
           </div>
         </div>
       </section>
+      {/* Global Scope & Opportunities */}
+<section className="py-16 bg-muted/30">
+  <div className="container px-4 md:px-6 mx-auto">
 
+    {/* Section Heading */}
+    <div className="text-center max-w-2xl mx-auto mb-16">
+      <h2 className="text-3xl md:text-4xl font-heading font-bold mb-4">
+        Global Scope & Opportunities
+      </h2>
+      <p className="text-muted-foreground">
+        Management professionals are needed across industries, countries, and business sizes.
+      </p>
+    </div>
+
+    {/* Cards */}
+    <div className="grid md:grid-cols-2 gap-8">
+
+      {/* India */}
+      <Card className="border-primary/10 shadow-lg hover:shadow-xl transition-all">
+        <CardHeader>
+          <MapPin className="w-10 h-10 text-orange-600 mb-4" />
+          <CardTitle className="text-2xl font-bold">
+            Opportunities in India
+          </CardTitle>
+          <CardDescription>
+            Corporate, Startup & Consulting Growth
+          </CardDescription>
+        </CardHeader>
+
+        <CardContent className="space-y-3 text-muted-foreground">
+          <p>High demand for MBAs in IT, Banking, Consulting, FMCG.</p>
+          <p>Strong startup ecosystem & leadership roles.</p>
+          <p>Top salaries ₹10–35 LPA from Tier-1 institutes.</p>
+        </CardContent>
+      </Card>
+
+      {/* Worldwide */}
+      <Card className="border-blue-500/10 shadow-lg hover:shadow-xl transition-all">
+        <CardHeader>
+          <Globe className="w-10 h-10 text-blue-600 mb-4" />
+          <CardTitle className="text-2xl font-bold">
+            Opportunities Worldwide
+          </CardTitle>
+          <CardDescription>
+            Strategy, Consulting & Global Leadership
+          </CardDescription>
+        </CardHeader>
+
+        <CardContent className="space-y-3 text-muted-foreground">
+          <p>Strong demand in USA, UK, Europe & Middle East.</p>
+          <p>Roles in consulting, finance, analytics, leadership.</p>
+          <p>Global salaries often exceed $120,000/year.</p>
+        </CardContent>
+      </Card>
+
+    </div>
+  </div>
+</section>
       {/* Specializations */}
       <section className="py-20 md:py-32">
         <div className="container px-4 md:px-6 mx-auto grid lg:grid-cols-2 gap-8">
