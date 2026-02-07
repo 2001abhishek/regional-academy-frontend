@@ -1,4 +1,6 @@
 import { Metadata } from "next"
+import Image from "next/image"
+
 import {
   ArrowRight,
   Globe,
@@ -22,58 +24,64 @@ export const metadata: Metadata = {
   description:
     "Explore Mass Communication courses, career opportunities, specializations, and top colleges in India and abroad.",
 }
-
 const specializations = [
   {
     title: "Journalism",
     description:
       "Reporting, news writing, investigative journalism, and media ethics.",
-    icon: Newspaper,
+    icon: "/courses/mass-communication/journalism.svg",
+    isImage: true,
   },
   {
     title: "Advertising & Public Relations",
     description:
       "Brand communication, public relations, corporate messaging, and campaigns.",
-    icon: Users,
+    icon: "/courses/mass-communication/advertising-pr.svg",
+    isImage: true,
   },
   {
     title: "Digital Media & Content Creation",
     description:
       "Social media, digital storytelling, influencers, and online platforms.",
-    icon: Video,
+    icon: "/courses/mass-communication/digital-media.svg",
+    isImage: true,
   },
   {
     title: "Broadcast Journalism",
     description:
       "TV news anchoring, reporting, production, and broadcasting techniques.",
-    icon: Tv,
+    icon: "/courses/mass-communication/broadcast-journalism.svg",
+    isImage: true,
   },
   {
     title: "Film & Television Production",
     description:
       "Direction, cinematography, editing, and production management.",
-    icon: Film,
+    icon: "/courses/mass-communication/film-tv.svg",
+    isImage: true,
   },
   {
     title: "Radio & Audio Media",
     description:
       "Radio jockeying, podcasting, sound design, and audio storytelling.",
-    icon: Mic,
+    icon: "/courses/mass-communication/radio-audio.svg",
+    isImage: true,
   },
   {
     title: "Photography",
     description:
       "Photojournalism, commercial photography, and visual storytelling.",
-    icon: Camera,
+    icon: "/courses/mass-communication/photography.svg",
+    isImage: true,
   },
   {
     title: "Media Studies",
     description:
       "Media theory, communication research, and cultural analysis.",
-    icon: Globe,
+    icon: "/courses/mass-communication/media-studies.svg",
+    isImage: true,
   },
 ]
-
 export default function MassCommunicationPage() {
   return (
     <main className="min-h-screen bg-background">
@@ -210,29 +218,41 @@ export default function MassCommunicationPage() {
           </div>
         </div>
       </section>
-
-      {/* Specializations */}
-      <section className="py-20 md:py-32">
-        <div className="container px-4 md:px-6 mx-auto">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-            {specializations.map((spec, index) => (
-              <Card
-                key={index}
-                className="group flex flex-col sm:flex-row overflow-hidden hover:shadow-lg transition-all"
-              >
-                <div className="w-full sm:w-2/5 bg-muted/30 flex items-center justify-center p-6">
-                  <spec.icon className="w-24 h-24 text-primary/80" />
-                </div>
-                <div className="px-6 py-8 sm:w-3/5">
-                  <h3 className="text-2xl font-bold mb-3">{spec.title}</h3>
-                  <p className="text-muted-foreground">{spec.description}</p>
-                </div>
-              </Card>
-            ))}
+           {/* Specializations */}
+<section className="py-20 md:py-32">
+  <div className="container px-4 md:px-6 mx-auto">
+    <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+      {specializations.map((spec, index) => (
+        <Card
+          key={index}
+          className="group flex flex-col sm:flex-row overflow-hidden hover:shadow-lg transition-all"
+        >
+          {/* Image */}
+          <div className="w-full sm:w-2/5 bg-muted/30 flex items-center justify-center p-6">
+            <div className="relative w-60 h-60">
+              <Image
+                src={spec.icon}
+                alt={spec.title}
+                fill
+                className="object-contain"
+              />
+            </div>
           </div>
-        </div>
-      </section>
 
+          {/* Text */}
+          <div className="px-6 py-8 sm:w-3/5">
+            <h3 className="text-2xl font-bold mb-3">
+              {spec.title}
+            </h3>
+            <p className="text-muted-foreground">
+              {spec.description}
+            </p>
+          </div>
+        </Card>
+      ))}
+    </div>
+  </div>
+</section>
       {/* Top Colleges */}
       <section className="py-20 bg-primary text-primary-foreground relative overflow-hidden">
         <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1504711434969-e33886168f5c?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center opacity-10 mix-blend-overlay" />
