@@ -1,4 +1,5 @@
 import { Metadata } from "next"
+import Image from "next/image"
 import {
   ArrowRight,
   Globe,
@@ -15,64 +16,64 @@ import {
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
+import { icon } from "leaflet"
 
 export const metadata: Metadata = {
   title: "Agriculture | Regional Academy",
   description:
     "Explore Agriculture courses, career opportunities, specializations, and top colleges in India and abroad.",
 }
-
 const specializations = [
   {
     title: "Agronomy",
-    description:
-      "Crop production, soil management, and sustainable farming practices.",
-    icon: Wheat,
+    description: "Crop production, soil management, and sustainable farming practices.",
+    icon: "/courses/agriculture/agronomy.svg",
+    type: "image",
   },
   {
     title: "Horticulture",
-    description:
-      "Fruit, vegetable, plantation, and ornamental crop cultivation.",
-    icon: Sprout,
+    description: "Fruit, vegetable, plantation, and ornamental crop cultivation.",
+    icon: "/courses/agriculture/horticulture.svg",
+    type: "image",
   },
   {
     title: "Agricultural Engineering",
-    description:
-      "Farm machinery, irrigation systems, and agricultural infrastructure.",
-    icon: Tractor,
+    description: "Farm machinery, irrigation systems, and agricultural infrastructure.",
+    icon: "/courses/agriculture/agricultural-engineering.svg",
+    type: "image",
   },
   {
     title: "Soil Science",
-    description:
-      "Soil fertility, conservation, and nutrient management.",
-    icon: Leaf,
+    description: "Soil fertility, conservation, and nutrient management.",
+    icon: "/courses/agriculture/soil-science.svg",
+    type: "image",
   },
   {
     title: "Plant Pathology",
-    description:
-      "Crop disease management and plant health protection.",
+    description: "Crop disease management and plant health protection.",
     icon: Bug,
+    type: "icon",
+    isLucide: true,
   },
   {
     title: "Agricultural Economics",
-    description:
-      "Farm management, agri-business, and rural development.",
-    icon: Globe,
+    description: "Farm management, agri-business, and rural development.",
+    icon: "/courses/agriculture/agricultural-economics.svg",
+    type: "image",
   },
   {
     title: "Irrigation & Water Management",
-    description:
-      "Water resource management and modern irrigation techniques.",
-    icon: Droplets,
+    description: "Water resource management and modern irrigation techniques.",
+    icon: "/courses/agriculture/irrigation-water-management.svg",
+    type: "image",
   },
   {
     title: "Agri-Business Management",
-    description:
-      "Food supply chains, agri-entrepreneurship, and marketing.",
-    icon: GraduationCap,
+    description: "Food supply chains, agri-entrepreneurship, and marketing.",
+    icon: "/courses/agriculture/agri-business-management.svg",
+    type: "image",
   },
 ]
-
 export default function AgriculturePage() {
   return (
     <main className="min-h-screen bg-background">
@@ -210,28 +211,45 @@ export default function AgriculturePage() {
           </div>
         </div>
       </section>
+          {/* SPECIALIZATIONS WITH IMAGES */}
+<section className="py-20 md:py-32">
+  <div className="container px-4 md:px-6 mx-auto">
+    <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
 
-      {/* Specializations */}
-      <section className="py-20 md:py-32">
-        <div className="container px-4 md:px-6 mx-auto">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-            {specializations.map((spec, index) => (
-              <Card
-                key={index}
-                className="group flex flex-col sm:flex-row overflow-hidden hover:shadow-lg transition-all"
-              >
-                <div className="w-full sm:w-2/5 bg-muted/30 flex items-center justify-center p-6">
-                  <spec.icon className="w-24 h-24 text-primary/80" />
-                </div>
-                <div className="px-6 py-8 sm:w-3/5">
-                  <h3 className="text-2xl font-bold mb-3">{spec.title}</h3>
-                  <p className="text-muted-foreground">{spec.description}</p>
-                </div>
-              </Card>
-            ))}
+      {specializations.map((spec, index) => (
+        <Card
+          key={index}
+          className="group flex flex-col sm:flex-row overflow-hidden hover:shadow-lg transition-all"
+        >
+
+          {/* IMAGE / ICON */}
+          <div className="w-full sm:w-2/5 bg-muted/30 flex items-center justify-center p-6">
+            {spec.type === "image" ? (
+              <div className="relative w-40 h-40">
+                <Image
+                  src={spec.icon as string}
+                  alt={spec.title}
+                  fill
+                  className="object-contain"
+                />
+              </div>
+            ) : (
+              <spec.icon className="w-24 h-24 text-primary/80" />
+            )}
           </div>
-        </div>
-      </section>
+
+          {/* TEXT */}
+          <div className="px-6 py-8 sm:w-3/5">
+            <h3 className="text-2xl font-bold mb-3">{spec.title}</h3>
+            <p className="text-muted-foreground">{spec.description}</p>
+          </div>
+
+        </Card>
+      ))}
+
+    </div>
+  </div>
+</section>
 
       {/* Top Colleges */}
       <section className="py-20 bg-primary text-primary-foreground relative overflow-hidden">
