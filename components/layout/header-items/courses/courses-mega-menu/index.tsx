@@ -8,7 +8,7 @@ export const courseCategories = [
     { name: "Commerce & Banking", href: "/courses/commerce" },
     { name: "Medical", href: "/courses/medical" },
     { name: "Sciences", href: "/courses/sciences" },
-    { name: "Arts & Humanities", href: "/courses/arts" },
+    { name: "Arts & Humanities", href: "/courses/arts-humanities" },
     { name: "Mass Communication", href: "/courses/mass-communication" },
     { name: "Agriculture", href: "/courses/agriculture" },
     { name: "Design", href: "/courses/design" },

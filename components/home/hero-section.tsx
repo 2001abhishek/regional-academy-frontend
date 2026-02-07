@@ -6,7 +6,7 @@ import { EnquiryForm } from "@/components/enquiry-form";
 
 const slides = [
   {
-    banner:"/banners/new/UAi_Campus_Pic.jpg",
+    banner: "/banners/new/UAi_Campus_Pic.jpg",
     logo: "/universities-logos/new/UAi_Logo.png",
     name: "University of Artificial Intelligence"
   },
@@ -61,12 +61,11 @@ export function HeroSection() {
             />
 
             {/* Logo Badge - Slides with the image */}
-            <div className="absolute top-6 left-6 md:top-10 md:left-12 z-20">
+            <div className="absolute top-6 left-6 md:top-10 md:left-12 z-20 bg-white/30 backdrop-blur-md p-3 md:p-4 rounded-xl border border-white/20 shadow-sm transition-opacity hover:bg-white/40">
               <img
                 src={slide.logo}
                 alt={`${slide.name} Logo`}
                 className="w-auto h-auto max-w-[120px] max-h-[80px] md:max-w-[250px] md:max-h-[140px] object-contain"
-                style={{ filter: "drop-shadow(var(--shadow-bold-dark))" }}
               />
             </div>
           </div>
@@ -105,14 +104,14 @@ export function HeroSection() {
           </div>
 
           {/* CTA Buttons - Responsive: Circular icons on mobile, Pill buttons on desktop */}
-   {/* CTA Buttons - under search bar */}
-<div className="flex gap-6 w-full justify-center lg:justify-start lg:ml-16 mt-6">
+          {/* CTA Buttons - under search bar */}
+          <div className="flex gap-6 w-full justify-center lg:justify-start lg:ml-16 mt-6">
 
-  {/* Enquire Now */}
-  <EnquiryForm
-    trigger={
-      <button
-        className="
+            {/* Enquire Now */}
+            <EnquiryForm
+              trigger={
+                <button
+                  className="
           group flex items-center justify-between
           w-[240px] px-7 py-4
           rounded-full
@@ -122,20 +121,20 @@ export function HeroSection() {
           shadow-lg hover:shadow-xl
           transition-all
         "
-      >
-        <span className="text-base">Enquire Now</span>
+                >
+                  <span className="text-base">Enquire Now</span>
 
-        <ArrowUpRight
-          className="h-5 w-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform"
-        />
-      </button>
-    }
-  />
+                  <ArrowUpRight
+                    className="h-5 w-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform"
+                  />
+                </button>
+              }
+            />
 
-  {/* Study Abroad */}
-  <a
-    href="/home/study-abroad"
-    className="
+            {/* Study Abroad */}
+            <a
+              href="/home/study-abroad"
+              className="
       group flex items-center justify-between
       w-[240px] px-7 py-4
       rounded-full
@@ -147,15 +146,15 @@ export function HeroSection() {
       shadow-lg hover:shadow-xl hover:opacity-90
       transition-all
     "
-  >
-    <span className="text-base">Study Abroad</span>
+            >
+              <span className="text-base">Study Abroad</span>
 
-    <ArrowUpRight
-      className="h-5 w-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform"
-    />
-  </a>
+              <ArrowUpRight
+                className="h-5 w-5 group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform"
+              />
+            </a>
 
-</div>
+          </div>
 
         </div>
       </div>
