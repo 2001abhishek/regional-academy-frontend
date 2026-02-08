@@ -1,4 +1,6 @@
 import { Metadata } from "next"
+import Image from "next/image"
+
 import {
   ArrowRight,
   Globe,
@@ -22,57 +24,57 @@ export const metadata: Metadata = {
   description:
     "Explore Design courses, career opportunities, specializations, and top design colleges in India and abroad.",
 }
-
 const specializations = [
   {
     title: "Graphic Design",
     description:
       "Visual communication, branding, typography, and digital creatives.",
-    icon: PenTool,
+    icon: "/courses/design/graphic-design.svg",
   },
   {
     title: "UI / UX Design",
     description:
       "User experience design, interfaces, interaction, and usability.",
-    icon: LayoutGrid,
+    icon: "/courses/design/ui-ux-design.svg",
   },
   {
     title: "Fashion Design",
     description:
       "Clothing design, textiles, styling, and fashion technology.",
-    icon: Shirt,
+    icon: "/courses/design/fashion-design.svg",
   },
   {
     title: "Interior Design",
     description:
       "Residential and commercial space planning and aesthetics.",
-    icon: Box,
+    icon: "/courses/design/interior-design.svg",
   },
   {
     title: "Product Design",
     description:
       "Designing consumer products with usability and innovation.",
-    icon: Box,
+    icon: "/courses/design/product-design.svg",
   },
   {
     title: "Animation & Multimedia",
     description:
       "2D/3D animation, visual effects, and digital storytelling.",
-    icon: Monitor,
+    icon: "/courses/design/animation-multimedia.svg",
   },
   {
     title: "Photography",
     description:
       "Commercial, fashion, and creative photography.",
-    icon: Camera,
+    icon: "/courses/design/photography.svg",
   },
   {
     title: "Visual Communication",
     description:
       "Creative storytelling through visuals and media.",
-    icon: Palette,
+    icon: "/courses/design/visual-communication.svg",
   },
 ]
+
 
 export default function DesignPage() {
   return (
@@ -209,28 +211,41 @@ export default function DesignPage() {
           </div>
         </div>
       </section>
-
-      {/* Specializations */}
-      <section className="py-20 md:py-32">
-        <div className="container px-4 md:px-6 mx-auto">
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-            {specializations.map((spec, index) => (
-              <Card
-                key={index}
-                className="group flex flex-col sm:flex-row overflow-hidden hover:shadow-lg transition-all"
-              >
-                <div className="w-full sm:w-2/5 bg-muted/30 flex items-center justify-center p-6">
-                  <spec.icon className="w-24 h-24 text-primary/80" />
-                </div>
-                <div className="px-6 py-8 sm:w-3/5">
-                  <h3 className="text-2xl font-bold mb-3">{spec.title}</h3>
-                  <p className="text-muted-foreground">{spec.description}</p>
-                </div>
-              </Card>
-            ))}
-          </div>
-        </div>
-      </section>
+            {/* Specializations */}
+           <section className="py-20 md:py-32">
+             <div className="container px-4 md:px-6 mx-auto">
+               <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                 {specializations.map((spec, index) => (
+                   <Card
+                     key={index}
+                     className="group flex flex-col sm:flex-row overflow-hidden hover:shadow-lg transition-all"
+                   >
+                     {/* Image */}
+                     <div className="w-full sm:w-2/5 bg-muted/30 flex items-center justify-center p-6">
+                       <div className="relative w-60 h-60">
+                         <Image
+                           src={spec.icon}
+                           alt={spec.title}
+                           fill
+                           className="object-contain"
+                         />
+                       </div>
+                     </div>
+           
+                     {/* Text */}
+                     <div className="px-6 py-8 sm:w-3/5">
+                       <h3 className="text-2xl font-bold mb-3">
+                         {spec.title}
+                       </h3>
+                       <p className="text-muted-foreground">
+                         {spec.description}
+                       </p>
+                     </div>
+                   </Card>
+                 ))}
+               </div>
+             </div>
+           </section>
 
       {/* Top Colleges */}
       <section className="py-20 bg-primary text-primary-foreground relative overflow-hidden">
