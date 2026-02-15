@@ -80,7 +80,7 @@ export function SupportButton() {
             return "Our admission process is simple: 1) Fill the enquiry form 2) Talk to a counselor 3) Get college recommendations 4) Apply with our support. Would you like to start now?"
         }
         if (lowerInput.includes("counselor") || lowerInput.includes("talk")) {
-            return "I'd be happy to connect you with a counselor! Please call us at +91 8144973237 or click the WhatsApp button to chat directly."
+            return "I'd be happy to connect you with a counselor! Please call us at +91 8018979222 or click the WhatsApp button to chat directly."
         }
         return "Thanks for your message! Our team will get back to you shortly. In the meantime, feel free to explore our courses or fill out the enquiry form for personalized guidance."
     }
@@ -106,7 +106,7 @@ export function SupportButton() {
             >
                 {/* WhatsApp Button - Shows on hover only when modal is NOT open */}
                 <a
-                    href="https://wa.me/918144973237?text=Hi%20Regional%20Academy!%20I%20am%20interested%20in%20getting%20admission%20guidance.%20Please%20help%20me%20choose%20the%20right%20college."
+                    href="https://wa.me/918018979222?text=Hi%20Regional%20Academy!%20I%20am%20interested%20in%20getting%20admission%20guidance.%20Please%20help%20me%20choose%20the%20right%20college."
                     target="_blank"
                     rel="noopener noreferrer"
                     className={`transition-all duration-300 ${isHovered && !isOpen ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4 pointer-events-none"

@@ -12,7 +12,7 @@ const WHATSAPP_SVG_PATH = "M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.
 export function WhatsAppButton({ isVisible, onClose }: WhatsAppButtonProps) {
     return (
         <a
-            href="https://wa.me/918144973237?text=Hi%20Regional%20Academy!%20I%20am%20interested%20in%20getting%20admission%20guidance.%20Please%20help%20me%20choose%20the%20right%20college."
+            href="https://wa.me/918018979222?text=Hi%20Regional%20Academy!%20I%20am%20interested%20in%20getting%20admission%20guidance.%20Please%20help%20me%20choose%20the%20right%20college."
             target="_blank"
             rel="noopener noreferrer"
             onClick={onClose}

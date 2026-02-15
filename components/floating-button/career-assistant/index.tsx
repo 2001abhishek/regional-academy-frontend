@@ -25,7 +25,7 @@ const BOT_RESPONSES: Record<string, string> = {
     college: "Great! I can help you find the perfect college. What course are you interested in? (e.g., Engineering, MBA, Medical)",
     course: "We offer guidance for various courses including Engineering, MBA, Medical, Law, Design, and more. Which field interests you?",
     admission: "Our admission process is simple: 1) Fill the enquiry form 2) Talk to a counselor 3) Get college recommendations 4) Apply with our support. Would you like to start now?",
-    counselor: "I'd be happy to connect you with a counselor! Please call us at +91 8144973237 or click the WhatsApp button to chat directly.",
+    counselor: "I'd be happy to connect you with a counselor! Please call us at +91 8018979222 or click the WhatsApp button to chat directly.",
     default: "Thanks for your message! Our team will get back to you shortly. In the meantime, feel free to explore our courses or fill out the enquiry form for personalized guidance."
 }
 

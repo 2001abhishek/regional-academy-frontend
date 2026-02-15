@@ -90,7 +90,7 @@ export function UnderDevelopment({
                         </Link>
 
                         <Link
-                            href="https://wa.me/918144973237?text=Hi%20Regional%20Academy!%20I%20noticed%20a%20page%20is%20under%20development."
+                            href="https://wa.me/918018979222?text=Hi%20Regional%20Academy!%20I%20noticed%20a%20page%20is%20under%20development."
                             target="_blank"
                             rel="noopener noreferrer"
                             className="inline-flex items-center gap-2 px-8 py-3.5 bg-[#25D366] text-white font-medium rounded-full hover:bg-[#1fbd5a] hover:shadow-xl transition-all"
@@ -112,10 +112,10 @@ export function UnderDevelopment({
                         <Phone className="w-4 h-4 text-[#5b72ee]" />
                         <span className="text-sm font-medium">Contact us:</span>
                         <a
-                            href="tel:+918144973237"
+                            href="tel:+918018979222"
                             className="text-sm font-semibold text-[#5b72ee] hover:text-[#4a61dd] transition-colors"
                         >
-                            +91 8144973237
+                            +91 8018979222
                         </a>
                     </div>
                 </div>
