@@ -11,6 +11,7 @@ export default {
         exo: ['var(--font-exo)'],
         poppins: ['var(--font-poppins)'],
         cursive: ['var(--font-dancing)'],
+        montserrat: ['var(--font-montserrat)'],
       },
     },
   },
