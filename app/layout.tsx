@@ -1,6 +1,6 @@
 import type React from "react"
 import type { Metadata } from "next"
-import { Exo, Poppins, Dancing_Script } from "next/font/google"
+import { Exo, Poppins, Dancing_Script, Montserrat } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
 import { AnnouncementBar } from "@/components/layout/announcement-bar"
 import { Header } from "@/components/layout/header"
@@ -27,6 +27,13 @@ const poppins = Poppins({
 const dancingScript = Dancing_Script({
   subsets: ['latin'],
   variable: '--font-dancing',
+  display: 'swap',
+})
+
+const montserrat = Montserrat({
+  subsets: ['latin'],
+  weight: ['100', '200', '300', '400', '500', '600', '700', '800', '900'],
+  variable: '--font-montserrat',
   display: 'swap',
 })
 
@@ -67,7 +74,7 @@ export default function RootLayout({
   return (
     <ThemeProvider>
       <html lang="en">
-        <body className={`${exo.variable} ${poppins.variable} ${dancingScript.variable} font-sans antialiased`}>
+        <body className={`${exo.variable} ${poppins.variable} ${dancingScript.variable} ${montserrat.variable} font-sans antialiased`}>
           <AnnouncementBar />
           <Header />
           <main className="min-h-screen">
