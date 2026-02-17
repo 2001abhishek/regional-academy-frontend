@@ -1,5 +1,6 @@
 import { Download, Briefcase } from "lucide-react"
 import Image from "next/image"
+import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { Badge } from "@/components/ui/badge"
@@ -70,9 +71,11 @@ export function CollegesSection() {
             </p>
           </div>
 
-          <Button variant="outline" className="w-fit">
-            All Colleges
-          </Button>
+          <Link href="/popular-colleges">
+            <Button variant="outline" className="w-fit cursor-pointer">
+              Show All
+            </Button>
+          </Link>
         </div>
 
         {/* Grid - Responsive: 1 col mobile, 2 cols tablet, 4 cols desktop */}
