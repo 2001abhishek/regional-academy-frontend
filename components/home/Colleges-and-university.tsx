@@ -70,12 +70,9 @@ export function CollegesSection() {
               Explore our Popular Colleges
             </p>
           </div>
-
-          <Link href="/popular-colleges">
-            <Button variant="outline" className="w-fit cursor-pointer">
-              Show All
-            </Button>
-          </Link>
+          <button role="button" type="button" className="heading-button border-foreground hover:border-primary text-foreground hover:text-white transition-colors">
+            <Link href="/popular-colleges">Show All</Link>
+          </button>
         </div>
 
         {/* Grid - Responsive: 1 col mobile, 2 cols tablet, 4 cols desktop */}
