@@ -457,7 +457,230 @@ const allColleges: CollegeCardData[] = [
   description:
     "JSS Academy of Higher Education & Research (JSS University) is a reputed deemed-to-be university known for excellence in medical sciences, pharmacy, health sciences, management, and life sciences programs. The institution focuses on research, innovation, and quality education with strong academic standards.",
   tags: ["Deemed University", "Health Sciences", "NAAC A+"],
-}
+},
+{
+  name: "XIMB University",
+  location: "Bhubaneswar, Odisha | UGC",
+  duration: "2-4 Years",
+  students: "3,000+ Students",
+  salary: "Avg. 8-18 LPA",
+  image: "/popular-colleges/ximb.png",
+  slug: "ximb-university",
+  country: "india",
+  type: "university",
+  rating: 4.5,
+  affiliation: "NAAC A++",
+  description:
+    "Xavier Institute of Management, Bhubaneswar (XIMB) is one of India’s premier management institutions, known for excellence in MBA and executive programs with strong corporate placements.",
+  tags: ["Private University", "Top MBA College", "NAAC A++"],
+},
+{
+  name: "Dreams University",
+  location: "Cuttack, Odisha | UGC",
+  duration: "3-4 Years",
+  students: "2,000+ Students",
+  salary: "Avg. 4-7 LPA",
+  image: "/popular-colleges/dreams.png",
+  slug: "dreams-university",
+  country: "india",
+  type: "university",
+  rating: 3.9,
+  affiliation: "UGC Approved",
+  description:
+    "Dreams University offers engineering, management and applied science programs with a focus on career-oriented education and industry exposure.",
+  tags: ["Private University", "Engineering", "Management"],
+},
+{
+  name: "RCM Bhubaneswar",
+  location: "Bhubaneswar, Odisha | UGC",
+  duration: "3 Years",
+  students: "1,500+ Students",
+  salary: "Avg. 4-8 LPA",
+  image: "/popular-colleges/rcm.png",
+  slug: "rcm-bhubaneswar",
+  country: "india",
+  type: "institute",
+  rating: 4.0,
+  affiliation: "UGC Approved",
+  description:
+    "Regional College of Management (RCM) Bhubaneswar is known for quality management and IT programs with strong placement assistance.",
+  tags: ["Management College", "MBA", "IT Programs"],
+},
+{
+  name: "GITA University",
+  location: "Bhubaneswar, Odisha | UGC Approved",
+  duration: "4 Years",
+  students: "4,500+ Students",
+  salary: "Avg. 4-8 LPA",
+  image: "/popular-colleges/gita-university.png",
+  slug: "gita-university",
+  country: "india",
+  type: "university",
+  rating: 4.2,
+  affiliation: "UGC | NAAC Accredited",
+  description:
+    "GITA University, Bhubaneswar is a leading private university offering undergraduate and postgraduate programs in engineering, management, computer applications, and sciences. The university is known for its modern campus infrastructure, industry-oriented curriculum, and strong placement support.",
+  tags: ["Private University", "Engineering", "NAAC Accredited"],
+},
+{
+  name: "Sparsh Hospital",
+  location: "Bhubaneswar, Odisha",
+  duration: "Medical Programs",
+  students: "500+ Students",
+  salary: "Industry Based",
+  image: "/popular-colleges/sparsh.png",
+  slug: "sparsh-hospital",
+  country: "india",
+  type: "medical",
+  rating: 4.1,
+  affiliation: "Healthcare Institution",
+  description:
+    "Sparsh Hospital provides advanced healthcare services and practical medical training facilities.",
+  tags: ["Healthcare", "Medical", "Hospital Training"],
+},
+{
+  name: "KIT Berhampur",
+  location: "Berhampur, Odisha | BPUT",
+  duration: "4 Years",
+  students: "2,500+ Students",
+  salary: "Avg. 4-8 LPA",
+  image: "/popular-colleges/kit-berhampur.png",
+  slug: "kit-berhampur",
+  country: "india",
+  type: "college",
+  rating: 4.0,
+  affiliation: "BPUT Affiliated",
+  description:
+    "Kalam Institute of Technology (KIT), Berhampur offers engineering and technical education with modern campus facilities.",
+  tags: ["Engineering College", "BPUT", "Technical Education"],
+},
+{
+  name: "Srusti Academy of Management",
+  location: "Bhubaneswar, Odisha | UGC",
+  duration: "2-3 Years",
+  students: "1,200+ Students",
+  salary: "Avg. 4-8 LPA",
+  image: "/popular-colleges/srusti-academy.png",
+  slug: "srusti-academy-of-management",
+  country: "india",
+  type: "institute",
+  rating: 4.1,
+  affiliation: "UGC Approved",
+  description:
+    "Srusti Academy of Management is a reputed institute in Bhubaneswar offering MBA and management programs with industry-oriented curriculum and strong placement support.",
+  tags: ["Management Institute", "MBA", "UGC Approved"],
+},
+{
+  name: "Einstein Academy of Technology and Management",
+  location: "Bhubaneswar, Odisha | BPUT",
+  duration: "4 Years",
+  students: "1,000+ Students",
+  salary: "Avg. 3-6 LPA",
+  image: "/popular-colleges/einstein-academy.png",
+  slug: "einstein-academy-of-technology-and-management",
+  country: "india",
+  type: "college",
+  rating: 3.9,
+  affiliation: "BPUT Affiliated",
+  description:
+    "Einstein Academy of Technology and Management is a technical institution in Bhubaneswar offering undergraduate engineering programs with a focus on practical learning, skill development, and industry exposure.",
+  tags: ["Engineering College", "BPUT Affiliated", "Technical Institute"],
+},
+{
+  name: "GITA Autonomous College",
+  location: "Bhubaneswar, Odisha | Autonomous",
+  duration: "4 Years",
+  students: "3,000+ Students",
+  salary: "Avg. 4-8 LPA",
+  image: "/popular-colleges/gita-autonomous.png",
+  slug: "gita-autonomous-college",
+  country: "india",
+  type: "college",
+  rating: 4.2,
+  affiliation: "Autonomous | BPUT",
+  description:
+    "GITA Autonomous College (Gandhi Institute for Technological Advancement) is a reputed engineering institution in Bhubaneswar offering undergraduate and postgraduate programs with strong industry collaboration and placement support.",
+  tags: ["Autonomous College", "Engineering", "BPUT Affiliated"],
+},
+{
+  name: "Silicon Institute of Technology",
+  location: "Bhubaneswar, Odisha | Autonomous",
+  duration: "4 Years",
+  students: "4,000+ Students",
+  salary: "Avg. 5-10 LPA",
+  image: "/popular-colleges/silicon-institute.png",
+  slug: "silicon-institute-of-technology",
+  country: "india",
+  type: "college",
+  rating: 4.4,
+  affiliation: "Autonomous | NAAC A",
+  description:
+    "Silicon Institute of Technology is a leading autonomous engineering institution in Bhubaneswar known for academic excellence, strong placement records, and industry-oriented programs in engineering and technology.",
+  tags: ["Autonomous College", "Engineering", "NAAC Accredited"],
+},
+{
+  name: "NIST University, Berhampur",
+  location: "Berhampur, Odisha | Private University",
+  duration: "4 Years",
+  students: "6,000+ Students",
+  salary: "Avg. 4-9 LPA",
+  image: "/popular-colleges/nist-university.png",
+  slug: "nist-university-berhampur",
+  country: "india",
+  type: "university",
+  rating: 4.3,
+  affiliation: "UGC Approved | NAAC Accredited",
+  description:
+    "NIST University, Berhampur is a well-established private university known for its strong foundation in engineering, management, and science programs. The university emphasizes research, innovation, and industry-focused education with consistent placement performance.",
+  tags: ["Private University", "Engineering", "Research Focused"],
+},
+{
+  name: "ASBM University",
+  location: "Bhubaneswar, Odisha | Private University",
+  duration: "3-4 Years",
+  students: "2,500+ Students",
+  salary: "Avg. 4-8 LPA",
+  image: "/popular-colleges/asbm-university.png",
+  slug: "asbm-university",
+  country: "india",
+  type: "university",
+  rating: 4.2,
+  affiliation: "UGC Approved | AICTE Approved",
+  description:
+    "ASBM University, Bhubaneswar is a reputed private university known for its strong focus on management, business analytics, and commerce programs. The university emphasizes industry-oriented education, corporate exposure, and professional skill development.",
+  tags: ["Private University", "Management", "Business Analytics"],
+},
+{
+  name: "Trident Academy of Technology",
+  location: "Bhubaneswar, Odisha | AICTE Approved",
+  duration: "4 Years",
+  students: "3,000+ Students",
+  salary: "Avg. 3-7 LPA",
+  image: "/popular-colleges/trident-academy.png",
+  slug: "trident-academy-of-technology",
+  country: "india",
+  type: "college",
+  rating: 4.0,
+  affiliation: "BPUT | NAAC Accredited",
+  description:
+    "Trident Academy of Technology, Bhubaneswar is a leading private engineering college offering undergraduate and postgraduate programs in engineering and management. The institute is known for quality technical education, campus infrastructure, and placement support.",
+  tags: ["Engineering College", "Private College", "BPUT Affiliated"],
+},
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ]
 
 export default function PopularCollegesPage() {
