@@ -17,6 +17,15 @@ const abroadCenters = [
   { location: "Dubai", country: "United Arab Emirates" },
   { location: "Moscow", country: "Russia" },
   { location: "Chicago", country: "USA" },
+  { location: "Amsterdam", country: "Netherlands" },
+  { location: "London", country: "United Kingdom" },
+  { location: "Berlin", country: "Germany" },
+  { location: "Paris", country: "France" },
+  { location: "Rome", country: "Italy" },
+  { location: "Toronto", country: "Canada" },
+  { location: "Auckland", country: "New Zealand" },
+  { location: "Sydney", country: "Australia" },
+  { location: "Singapore", country: "Singapore" },
 ]
 
 export function Footer() {
