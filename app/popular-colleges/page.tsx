@@ -666,6 +666,23 @@ const allColleges: CollegeCardData[] = [
     "Trident Academy of Technology, Bhubaneswar is a leading private engineering college offering undergraduate and postgraduate programs in engineering and management. The institute is known for quality technical education, campus infrastructure, and placement support.",
   tags: ["Engineering College", "Private College", "BPUT Affiliated"],
 },
+{
+  name: "Indian Institute of Management (IIM)",
+  location: "Multiple Campuses Across India | Government of India",
+  duration: "2 Years",
+  students: "5,000+ Students",
+  salary: "Avg. 20-35 LPA",
+  image: "/popular-colleges/iim-india.png",
+  slug: "indian-institute-of-management",
+  country: "india",
+  type: "institute",
+  rating: 4.9,
+  affiliation: "Autonomous | Government Institution",
+  description:
+    "Indian Institutes of Management (IIMs) are premier public business schools in India established by the Government of India. Known for world-class faculty, global reputation, and top-tier placements, IIMs are among the most prestigious management institutions in Asia.",
+  tags: ["Government Institute", "Top MBA", "Premium Business School"],
+}
+
 
 
 
