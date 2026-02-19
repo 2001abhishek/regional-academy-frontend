@@ -215,7 +215,7 @@ export default function PrivacyPolicyPage() {
                                             <h4 className="font-semibold text-foreground">Grievance Officer Details</h4>
                                             <p className="text-sm text-muted-foreground mt-1">
                                                 Email: <a href="mailto:privacy@regionalacademy.in" className="text-primary hover:underline">privacy@regionalacademy.in</a><br />
-                                                Phone: +91 8018979222
+                                                Phone: +91 8144973237
                                             </p>
                                         </div>
                                     </section>
