@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { Card, CardContent } from "@/components/ui/card";
 import { Separator } from "@/components/ui/separator";
-import { Shield, Lock, Eye, Save, Share2, FileCheck } from "lucide-react";
+import { Shield, Lock, Eye, Save, Share2, FileCheck, Scale, Globe, AlertTriangle, UserCheck } from "lucide-react";
 
 export default function PrivacyPolicyPage() {
     const currentDate = new Date().toLocaleDateString("en-IN", {
@@ -25,7 +25,7 @@ export default function PrivacyPolicyPage() {
                                 Privacy Policy
                             </h1>
                             <p className="text-xl text-muted-foreground font-poppins max-w-2xl">
-                                We value your trust and are committed to protecting your personal data in accordance with Indian laws and global best practices.
+                                This Privacy Policy sets out how Regional Academy collects, uses, stores, and protects your personal data in accordance with Indian laws and global best practices.
                             </p>
                             <div className="flex items-center justify-center md:justify-start gap-4 text-sm text-muted-foreground">
                                 <span className="flex items-center gap-1">
@@ -66,12 +66,17 @@ export default function PrivacyPolicyPage() {
                                     <h3 className="font-heading text-lg font-semibold">Contents</h3>
                                     <nav className="flex flex-col space-y-3 text-sm text-muted-foreground font-poppins">
                                         <a href="#introduction" className="hover:text-primary transition-colors">1. Introduction</a>
-                                        <a href="#information-collection" className="hover:text-primary transition-colors">2. Information We Collect</a>
-                                        <a href="#prepose" className="hover:text-primary transition-colors">3. Purpose of Use</a>
-                                        <a href="#data-retention" className="hover:text-primary transition-colors">4. Data Retention</a>
-                                        <a href="#disclosure" className="hover:text-primary transition-colors">5. Disclosure & Sharing</a>
-                                        <a href="#security" className="hover:text-primary transition-colors">6. Data Security</a>
-                                        <a href="#rights" className="hover:text-primary transition-colors text-primary font-medium">7. Your Rights</a>
+                                        <a href="#applicability" className="hover:text-primary transition-colors">2. Applicability &amp; Legal Compliance</a>
+                                        <a href="#information-collected" className="hover:text-primary transition-colors">3. Nature of Information Collected</a>
+                                        <a href="#purpose" className="hover:text-primary transition-colors">4. Purpose Limitation &amp; Lawful Use</a>
+                                        <a href="#consent" className="hover:text-primary transition-colors">5. Consent &amp; User Acknowledgement</a>
+                                        <a href="#disclosure" className="hover:text-primary transition-colors">6. Disclosure &amp; Sharing</a>
+                                        <a href="#data-retention" className="hover:text-primary transition-colors">7. Data Retention &amp; Security</a>
+                                        <a href="#rights" className="hover:text-primary transition-colors">8. User Rights &amp; Requests</a>
+                                        <a href="#grievance" className="hover:text-primary transition-colors">9. Grievance Redressal</a>
+                                        <a href="#liability" className="hover:text-primary transition-colors">10. Limitation of Liability</a>
+                                        <a href="#third-party" className="hover:text-primary transition-colors">11. Third-Party Links</a>
+                                        <a href="#amendments" className="hover:text-primary transition-colors">12. Amendments &amp; Updates</a>
                                     </nav>
                                 </div>
                             </div>
@@ -83,53 +88,72 @@ export default function PrivacyPolicyPage() {
                                     <section id="introduction" className="scroll-mt-24">
                                         <h2 className="text-2xl font-bold font-heading mb-4">1. Introduction</h2>
                                         <p className="text-muted-foreground leading-relaxed">
-                                            <strong>Regional Academy</strong> ("we," "us," or "our") is committed to protecting the privacy of its users ("you" or "your") who visit our website, use our services, or interact with us. This Privacy Policy outlines how we collect, use, store, disclose, and protect your personal data in accordance with Indian laws, primarily the Information Technology Act, 2000, and the Digital Personal Data Protection Act, 2023 ("DPDP Act").
+                                            This Privacy Policy sets out the manner in which Regional Academy, operating through the website https://regionalacademy.co.in (hereinafter referred to as &quot;the Website&quot;, &quot;We&quot;, &quot;Us&quot; or &quot;Our&quot;), collects, receives, stores, processes, uses, discloses, and protects the personal data and information of users accessing or using the Website (hereinafter referred to as &quot;User&quot;, &quot;You&quot; or &quot;Your&quot;). This Privacy Policy forms an integral part of the Terms and Conditions governing the use of the Website.
+                                        </p>
+                                        <p className="text-muted-foreground leading-relaxed mt-4">
+                                            By accessing, browsing, submitting information on, or otherwise using the Website, the User expressly acknowledges that they have read, understood, and agreed to be bound by the terms of this Privacy Policy, and expressly consents to the collection, use, processing, storage, and disclosure of information in accordance with this Policy and applicable laws in force in India.
                                         </p>
                                     </section>
 
                                     <Separator />
 
-                                    <section id="information-collection" className="scroll-mt-24">
+                                    <section id="applicability" className="scroll-mt-24">
                                         <div className="flex items-center gap-3 mb-4">
                                             <div className="p-2 rounded-lg bg-blue-100 dark:bg-blue-900/30 text-blue-600 dark:text-blue-400">
-                                                <Eye className="w-6 h-6" />
+                                                <Scale className="w-6 h-6" />
                                             </div>
-                                            <h2 className="text-2xl font-bold font-heading m-0">2. Information We Collect</h2>
-                                        </div>
-                                        <p className="text-muted-foreground leading-relaxed mb-4">
-                                            We collect various types of information to provide and improve our educational consultancy services:
-                                        </p>
-                                        <ul className="list-disc pl-6 space-y-2 text-muted-foreground">
-                                            <li><strong>Contact Information:</strong> Name, email address, postal address, phone number.</li>
-                                            <li><strong>Educational Information:</strong> Academic records, qualifications, chosen courses, preferred institutions.</li>
-                                            <li><strong>Demographic Information:</strong> Date of birth, gender, nationality.</li>
-                                            <li><strong>Usage Data:</strong> IP addresses, browser type, pages visited, referring URLs.</li>
-                                        </ul>
-                                    </section>
-
-                                    <Separator />
-
-                                    <section id="prepose" className="scroll-mt-24">
-                                        <h2 className="text-2xl font-bold font-heading mb-4">3. Purpose of Collecting and Using Your Information</h2>
-                                        <ul className="list-disc pl-6 space-y-2 text-muted-foreground">
-                                            <li>To provide and personalize our educational consultancy services, including application assistance and career counseling.</li>
-                                            <li>To communicate with you regarding your inquiries, applications, and updates about our services.</li>
-                                            <li>To improve our website, services, and user experience.</li>
-                                            <li>To comply with legal obligations and regulations under applicable Indian laws.</li>
-                                        </ul>
-                                    </section>
-
-                                    <Separator />
-
-                                    <section id="data-retention" className="scroll-mt-24">
-                                        <div className="flex items-center gap-3 mb-4">
-                                            <div className="p-2 rounded-lg bg-amber-100 dark:bg-amber-900/30 text-amber-600 dark:text-amber-400">
-                                                <Save className="w-6 h-6" />
-                                            </div>
-                                            <h2 className="text-2xl font-bold font-heading m-0">4. Data Retention</h2>
+                                            <h2 className="text-2xl font-bold font-heading m-0">2. Applicability and Legal Compliance</h2>
                                         </div>
                                         <p className="text-muted-foreground leading-relaxed">
-                                            We retain your personal data only for as long as necessary to fulfill the purposes for which it was collected, to comply with legal obligations, resolve disputes, and enforce our agreements. Once the purpose for which the data was collected ends, you have the right to request its deletion.
+                                            This Privacy Policy is framed in accordance with and in compliance with the provisions of the Information Technology Act, 2000, the Information Technology (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011, the Digital Personal Data Protection Act, 2023, and all other applicable laws, rules, regulations, notifications, and guidelines issued by competent authorities in India from time to time. This Policy shall be interpreted in a manner consistent with the aforesaid laws, and in the event of any conflict, statutory provisions shall prevail.
+                                        </p>
+                                    </section>
+
+                                    <Separator />
+
+                                    <section id="information-collected" className="scroll-mt-24">
+                                        <div className="flex items-center gap-3 mb-4">
+                                            <div className="p-2 rounded-lg bg-green-100 dark:bg-green-900/30 text-green-600 dark:text-green-400">
+                                                <Eye className="w-6 h-6" />
+                                            </div>
+                                            <h2 className="text-2xl font-bold font-heading m-0">3. Nature of Information Collected</h2>
+                                        </div>
+                                        <p className="text-muted-foreground leading-relaxed mb-4">
+                                            The Website may collect personal information voluntarily provided by the User, including but not limited to the User&apos;s name, contact number, email address, city, state, academic qualifications, course preferences, and such other information as may be necessary for responding to enquiries or providing educational guidance. The Website may also automatically collect certain technical and usage-related information, including IP address, browser type, device information, access time, and pages visited, through cookies or similar technologies, solely for the purpose of improving website functionality and user experience.
+                                        </p>
+                                        <p className="text-muted-foreground leading-relaxed">
+                                            The Website does not knowingly or intentionally collect sensitive personal data or information such as financial information, passwords, biometric data, medical information, or any other information classified as sensitive under applicable law. Any information submitted by the User is provided voluntarily and at the User&apos;s sole discretion.
+                                        </p>
+                                    </section>
+
+                                    <Separator />
+
+                                    <section id="purpose" className="scroll-mt-24">
+                                        <div className="flex items-center gap-3 mb-4">
+                                            <div className="p-2 rounded-lg bg-amber-100 dark:bg-amber-900/30 text-amber-600 dark:text-amber-400">
+                                                <FileCheck className="w-6 h-6" />
+                                            </div>
+                                            <h2 className="text-2xl font-bold font-heading m-0">4. Purpose Limitation and Lawful Use</h2>
+                                        </div>
+                                        <p className="text-muted-foreground leading-relaxed mb-4">
+                                            The personal information collected by the Website shall be used strictly for lawful purposes, including but not limited to responding to user enquiries, providing educational information or guidance, communicating updates related to services, improving website content and functionality, maintaining internal records, and complying with legal or regulatory obligations. The information shall not be used for any unlawful, misleading, or fraudulent purpose, nor shall it be processed in a manner incompatible with the purpose for which it was collected.
+                                        </p>
+                                        <p className="text-muted-foreground leading-relaxed">
+                                            The User expressly acknowledges that the Website functions as an informational and guidance platform only and does not guarantee admissions, placements, scholarships, academic results, or outcomes of any nature whatsoever.
+                                        </p>
+                                    </section>
+
+                                    <Separator />
+
+                                    <section id="consent" className="scroll-mt-24">
+                                        <div className="flex items-center gap-3 mb-4">
+                                            <div className="p-2 rounded-lg bg-purple-100 dark:bg-purple-900/30 text-purple-600 dark:text-purple-400">
+                                                <UserCheck className="w-6 h-6" />
+                                            </div>
+                                            <h2 className="text-2xl font-bold font-heading m-0">5. Consent and User Acknowledgement</h2>
+                                        </div>
+                                        <p className="text-muted-foreground leading-relaxed">
+                                            By submitting personal information on the Website, the User expressly consents to the collection, processing, storage, and use of such information in accordance with this Privacy Policy. The User acknowledges that such consent is freely given, informed, specific, and unambiguous. The User further acknowledges that withdrawal of consent may affect the ability of the Website to provide services or respond to queries, and that certain information may be retained where required under law.
                                         </p>
                                     </section>
 
@@ -137,49 +161,105 @@ export default function PrivacyPolicyPage() {
 
                                     <section id="disclosure" className="scroll-mt-24">
                                         <div className="flex items-center gap-3 mb-4">
-                                            <div className="p-2 rounded-lg bg-purple-100 dark:bg-purple-900/30 text-purple-600 dark:text-purple-400">
+                                            <div className="p-2 rounded-lg bg-orange-100 dark:bg-orange-900/30 text-orange-600 dark:text-orange-400">
                                                 <Share2 className="w-6 h-6" />
                                             </div>
-                                            <h2 className="text-2xl font-bold font-heading m-0">5. Disclosure and Sharing</h2>
+                                            <h2 className="text-2xl font-bold font-heading m-0">6. Disclosure and Sharing of Information</h2>
                                         </div>
                                         <p className="text-muted-foreground leading-relaxed">
-                                            We may share your information with Educational Institutions (universities/colleges) to process your applications. We ensure that any third parties with whom we share your data are compliant with data protection standards. <strong>We will not sell, trade, or rent your personal information to third parties for their marketing purposes without your explicit consent.</strong>
+                                            The Website does not sell, rent, lease, or commercially exploit the personal information of Users. Disclosure of information shall be strictly limited and shall occur only where such disclosure is required by law, court order, government authority, or regulatory mandate, or where such disclosure is necessary to protect the legal rights, property, or safety of the Website, its users, or the public at large. Information may also be shared with trusted service providers strictly on a need-to-know basis, subject to confidentiality obligations and compliance with applicable laws.
                                         </p>
                                     </section>
 
                                     <Separator />
 
-                                    <section id="security" className="scroll-mt-24">
+                                    <section id="data-retention" className="scroll-mt-24">
                                         <div className="flex items-center gap-3 mb-4">
-                                            <div className="p-2 rounded-lg bg-red-100 dark:bg-red-900/30 text-red-600 dark:text-red-400">
-                                                <Lock className="w-6 h-6" />
+                                            <div className="p-2 rounded-lg bg-teal-100 dark:bg-teal-900/30 text-teal-600 dark:text-teal-400">
+                                                <Save className="w-6 h-6" />
                                             </div>
-                                            <h2 className="text-2xl font-bold font-heading m-0">6. Data Security</h2>
+                                            <h2 className="text-2xl font-bold font-heading m-0">7. Data Retention and Security Measures</h2>
                                         </div>
                                         <p className="text-muted-foreground leading-relaxed">
-                                            We implement robust security measures, including physical, technical, and administrative safeguards, to protect your personal data from unauthorized access, disclosure, alteration, and destruction.
+                                            Personal information shall be retained only for such duration as is reasonably necessary to fulfil the purpose for which it was collected or as required under applicable law. The Website adopts reasonable security practices and procedures to safeguard personal data against unauthorized access, alteration, disclosure, or destruction. However, the User expressly acknowledges that no method of transmission over the internet or electronic storage is completely secure, and therefore absolute security cannot be guaranteed.
                                         </p>
                                     </section>
 
                                     <Separator />
 
-                                    <section id="rights" className="scroll-mt-24 bg-primary/5 p-6 rounded-xl border border-primary/10">
+                                    <section id="rights" className="scroll-mt-24">
+                                        <div className="flex items-center gap-3 mb-4">
+                                            <div className="p-2 rounded-lg bg-indigo-100 dark:bg-indigo-900/30 text-indigo-600 dark:text-indigo-400">
+                                                <Shield className="w-6 h-6" />
+                                            </div>
+                                            <h2 className="text-2xl font-bold font-heading m-0">8. User Rights and Requests</h2>
+                                        </div>
+                                        <p className="text-muted-foreground leading-relaxed">
+                                            The User shall have the right to access, review, correct, or request deletion of their personal information, subject to applicable legal obligations. Any such request shall be made in writing to the designated Grievance Officer. The Website reserves the right to verify the identity of the User before acting upon such requests and to retain such information as may be required for legal compliance or dispute resolution.
+                                        </p>
+                                    </section>
+
+                                    <Separator />
+
+                                    <section id="grievance" className="scroll-mt-24 bg-primary/5 p-6 rounded-xl border border-primary/10">
                                         <div className="flex items-center gap-3 mb-4">
                                             <div className="p-2 rounded-lg bg-primary/10 text-primary">
                                                 <Shield className="w-6 h-6" />
                                             </div>
-                                            <h2 className="text-2xl font-bold font-heading m-0 text-primary">7. Your Rights</h2>
+                                            <h2 className="text-2xl font-bold font-heading m-0 text-primary">9. Grievance Redressal and Dispute Resolution</h2>
                                         </div>
                                         <p className="text-muted-foreground leading-relaxed mb-4">
-                                            As a data principal, you have the right to access, correct, erasure, and withdraw consent regarding your personal data. To exercise any of these rights, please contact our Grievance Officer.
+                                            In compliance with applicable laws, the Website has appointed a Grievance Officer to address any complaints, grievances, or concerns relating to personal data, privacy violations, or misuse of information. Any grievance raised by a User shall be acknowledged within forty-eight hours of receipt and shall be resolved within fifteen working days from the date of receipt, subject to the nature of the grievance and legal requirements.
                                         </p>
                                         <div className="mt-4">
-                                            <h4 className="font-semibold text-foreground">Contact Us / Grievance Redressal</h4>
+                                            <h4 className="font-semibold text-foreground">Grievance Officer Details</h4>
                                             <p className="text-sm text-muted-foreground mt-1">
                                                 Email: <a href="mailto:privacy@regionalacademy.in" className="text-primary hover:underline">privacy@regionalacademy.in</a><br />
                                                 Phone: +91 8018979222
                                             </p>
                                         </div>
+                                    </section>
+
+                                    <Separator />
+
+                                    <section id="liability" className="scroll-mt-24">
+                                        <div className="flex items-center gap-3 mb-4">
+                                            <div className="p-2 rounded-lg bg-red-100 dark:bg-red-900/30 text-red-600 dark:text-red-400">
+                                                <Lock className="w-6 h-6" />
+                                            </div>
+                                            <h2 className="text-2xl font-bold font-heading m-0">10. Limitation of Liability</h2>
+                                        </div>
+                                        <p className="text-muted-foreground leading-relaxed">
+                                            To the maximum extent permitted by law, the Website, its owners, operators, affiliates, and employees shall not be liable for any direct, indirect, incidental, consequential, or special damages arising out of or in connection with the use of the Website, reliance on information provided therein, unauthorized access to data, or any third-party actions beyond the reasonable control of the Website.
+                                        </p>
+                                    </section>
+
+                                    <Separator />
+
+                                    <section id="third-party" className="scroll-mt-24">
+                                        <div className="flex items-center gap-3 mb-4">
+                                            <div className="p-2 rounded-lg bg-cyan-100 dark:bg-cyan-900/30 text-cyan-600 dark:text-cyan-400">
+                                                <Globe className="w-6 h-6" />
+                                            </div>
+                                            <h2 className="text-2xl font-bold font-heading m-0">11. Third-Party Links and External Websites</h2>
+                                        </div>
+                                        <p className="text-muted-foreground leading-relaxed">
+                                            The Website may contain links to third-party websites for informational purposes. The Website shall not be responsible for the privacy practices, content, or security of such external websites. Accessing third-party websites shall be entirely at the User&apos;s own risk.
+                                        </p>
+                                    </section>
+
+                                    <Separator />
+
+                                    <section id="amendments" className="scroll-mt-24">
+                                        <div className="flex items-center gap-3 mb-4">
+                                            <div className="p-2 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">
+                                                <AlertTriangle className="w-6 h-6" />
+                                            </div>
+                                            <h2 className="text-2xl font-bold font-heading m-0">12. Amendments and Updates</h2>
+                                        </div>
+                                        <p className="text-muted-foreground leading-relaxed">
+                                            The Website reserves the right to amend, modify, or update this Privacy Policy at any time without prior notice. Continued use of the Website after such modification shall constitute deemed acceptance of the revised Privacy Policy.
+                                        </p>
                                     </section>
 
                                 </div>

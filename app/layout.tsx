@@ -38,15 +38,23 @@ const montserrat = Montserrat({
 })
 
 export const metadata: Metadata = {
-  title: "Regional Academy - Your Gateway to Top Colleges",
-  description: "Career counseling and admission guidance for top colleges in India & Abroad",
+  metadataBase: new URL('https://regionalacademy.co.in'),
+  title: {
+    default: "Regional Academy - Your Gateway to Top Colleges",
+    template: "%s | Regional Academy"
+  },
+  description: "Premier career counseling & admission guidance for Engineering, Medical, Management & Law colleges in India & Abroad. Your gateway to top institutions.",
+  keywords: ["Regional Academy", "Career Counseling", "College Admission", "Engineering Admission", "Medical Admission", "Study Abroad", "Education Consultants", "Direct Admission"],
+  authors: [{ name: "Regional Academy Team" }],
+  creator: "Regional Academy",
+  publisher: "Regional Academy",
   icons: {
     icon: '/favicon.png',
     apple: '/apple-icon.png',
   },
   openGraph: {
     title: "Regional Academy - Your Gateway to Top Colleges",
-    description: "Career counseling and admission guidance for top colleges in India & Abroad",
+    description: "Premier career counseling & admission guidance for Engineering, Medical, Management & Law colleges in India & Abroad. Your gateway to top institutions.",
     url: 'https://regionalacademy.co.in',
     siteName: 'Regional Academy',
     images: [
@@ -54,6 +62,7 @@ export const metadata: Metadata = {
         url: '/opengraph-image.png',
         width: 1200,
         height: 630,
+        alt: "Regional Academy - Gateway to Success",
       },
     ],
     locale: 'en_US',
@@ -61,8 +70,20 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: "Regional Academy",
-    description: "Career counseling and admission guidance for top colleges in India & Abroad",
+    title: "Regional Academy - Your Gateway to Top Colleges",
+    description: "Premier career counseling & admission guidance for Engineering, Medical, Management & Law colleges in India & Abroad.",
+    images: ['/opengraph-image.png'],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-video-preview': -1,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
   },
 }
 
