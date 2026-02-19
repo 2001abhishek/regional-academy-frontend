@@ -112,10 +112,10 @@ export function UnderDevelopment({
                         <Phone className="w-4 h-4 text-[#5b72ee]" />
                         <span className="text-sm font-medium">Contact us:</span>
                         <a
-                            href="tel:+918018979222"
+                            href="tel:+918144973237"
                             className="text-sm font-semibold text-[#5b72ee] hover:text-[#4a61dd] transition-colors"
                         >
-                            +91 8018979222
+                            +91 8144973237
                         </a>
                     </div>
                 </div>
