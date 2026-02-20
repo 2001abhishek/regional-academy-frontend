@@ -666,22 +666,6 @@ const allColleges: CollegeCardData[] = [
     "Indian Institutes of Management (IIMs) are premier public business schools in India established by the Government of India. Known for world-class faculty, global reputation, and top-tier placements, IIMs are among the most prestigious management institutions in Asia.",
   tags: ["Government Institute", "Top MBA", "Premium Business School"],
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ]
 
 export default function PopularCollegesPage() {

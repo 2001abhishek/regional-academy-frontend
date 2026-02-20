@@ -9,6 +9,7 @@ import { NewsBlogs } from "@/components/home/news-blogs"
 import CompareColleges from "@/components/home/compare-colleges"
 import { StudentsReview } from "@/components/home/students-review"
 import { CareerPlacements } from "@/components/home/career-placements"
+import { SponsorsSection } from "@/components/home/sponsors-section"
 
 export default function HomePage() {
     return (
@@ -23,6 +24,7 @@ export default function HomePage() {
             <Subscribe />
             <AdmissionGuide />
             <StudentsReview />
+            <SponsorsSection />
             <NewsBlogs />
         </>
     )
