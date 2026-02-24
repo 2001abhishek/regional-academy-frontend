@@ -67,11 +67,11 @@ export default function LegalPage() {
                                     <nav className="flex flex-col space-y-3 text-sm text-muted-foreground font-poppins">
                                         <a href="#introduction" className="hover:text-primary transition-colors">1. Introduction</a>
                                         <a href="#no-authority" className="hover:text-primary transition-colors">2. No Statutory or Institutional Authority</a>
-                                        <a href="#no-guarantee" className="hover:text-primary transition-colors">3. No Admission or Outcome Guarantee</a>
+                                        <a href="#no-guarantee" className="hover:text-primary transition-colors">3. No Admission ,Placement or Outcome Guarantee</a>
                                         <a href="#informational" className="hover:text-primary transition-colors">4. Informational Purpose Only</a>
-                                        <a href="#accuracy" className="hover:text-primary transition-colors">5. Accuracy &amp; Completeness</a>
+                                        <a href="#accuracy" className="hover:text-primary transition-colors">5. Accuracy &amp; Completeness Disclaimer</a>
                                         <a href="#liability" className="hover:text-primary transition-colors">6. Limitation of Liability</a>
-                                        <a href="#third-party" className="hover:text-primary transition-colors">7. Third-Party Links</a>
+                                        <a href="#third-party" className="hover:text-primary transition-colors">7. Third-Party Links &amp; External Content </a>
                                         <a href="#user-responsibility" className="hover:text-primary transition-colors">8. User Responsibility</a>
                                         <a href="#no-waiver" className="hover:text-primary transition-colors">9. No Waiver</a>
                                         <a href="#amendments" className="hover:text-primary transition-colors">10. Amendments</a>

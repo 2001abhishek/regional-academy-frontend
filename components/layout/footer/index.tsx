@@ -65,8 +65,13 @@ export function Footer() {
                 <span>06743586108</span>
               </p>
               <p className="flex items-center gap-3">
-                <span className="text-base bg-white/5 p-1 rounded-full">✉️</span>
-                <span>regionalacademyedu@gmail.com</span>
+                <span className="text-base bg-white/5 p-1 rounded-full ">✉️</span>
+                <a
+  href="mailto:regionalacademyedu@gmail.com"
+  className="break-all text-white/60 hover:text-indigo-400 transition"
+>
+  regionalacademyedu@gmail.com
+</a>
               </p>
             </div>
           </div>
@@ -111,33 +116,18 @@ export function Footer() {
             </div>
           </div>
 
-          {/* Information & Socials */}
-          <div className="space-y-10 lg:pt-2">
-            <div>
-              <h3 className="font-heading font-semibold text-xl mb-8 text-primary-foreground border-b border-white/10 pb-3 w-fit">Information</h3>
-              <ul className="space-y-4 text-sm text-white/70">
-                {[
-                  { name: "Privacy policy", icon: Shield, href: "/privacy-policy" },
-                  { name: "Terms & conditions", icon: FileText, href: "/terms&conditions" },
-                  { name: "Legal", icon: Scale, href: "/legal" },
-                ].map((item) => (
-                  <li key={item.name}>
-                    <Link href={item.href} className="hover:text-primary transition-colors flex items-center gap-3 group">
-                      <span className="p-1.5 rounded-md bg-white/5 group-hover:bg-primary/20 transition-colors">
-                        <item.icon className="w-4 h-4 text-white/70 group-hover:text-primary" />
-                      </span>
-                      {item.name}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
             {/* Socials */}
-            <div>
-              <h4 className="font-bold text-white mb-4 text-lg">Follow Us</h4>
-              <div className="flex items-center gap-4">
-                {[
+           {/* Social + App Column */}
+<div className="space-y-8">
+
+  {/* Follow Us */}
+  <div>
+    <h4 className="font-bold text-white mb-4 text-lg">
+      Follow Us
+    </h4>
+
+    <div className="flex items-center gap-4">
+      {[
                   {
                     name: "facebook",
                     path: "M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z",
@@ -163,40 +153,50 @@ export function Footer() {
                     href: "https://www.linkedin.com/company/regionalacademy/"
                   },
                 ].map((social) => (
-                  <Link
-                    key={social.name}
-                    href={social.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="w-11 h-11 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-white/10 transition-all hover:scale-110 hover:shadow-lg hover:shadow-primary/20"
-                    style={{ color: social.color }}
-                  >
-                    <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                      <path d={social.path} />
-                    </svg>
-                  </Link>
-                ))}
-              </div>
-            </div>
+        <Link
+          key={social.name}
+          href={social.href}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="w-11 h-11 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-white/10 transition-all hover:scale-110 hover:shadow-lg"
+          style={{ color: social.color }}
+        >
+          <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+            <path d={social.path} />
+          </svg>
+        </Link>
+      ))}
+    </div>
+  </div>
+    {/* Get App */}
+    <h4 className="font-bold text-white mb-4 text-lg">
+      Get App
+    </h4>
 
-            <div className="mt-8 pt-6 border-t border-white/10">
-              <h4 className="font-bold text-white mb-3 text-lg">Get App</h4>
-              <div className="bg-black/80 border border-white/20 rounded-xl p-3 w-[160px] cursor-pointer hover:bg-black transition-all hover:scale-105 shadow-lg group">
-                {/* Placeholder for Google Play Badge logic or Image */}
-                <div className="flex items-center gap-3">
-                  <svg viewBox="0 0 24 24" className="w-8 h-8 text-green-500 fill-current group-hover:animate-pulse">
-                    <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm11.397 11.396L22.25 5.965c.426-.239.529-.813.2-1.18l-7.445 8.425zM15.007 13.21l7.444 8.425c.329-.367.226-.94-.2-1.18L15.007 13.21zM4.793 23.23l16.148-9.083L14.49 7.7 4.793.77A1.996 1.996 0 0 0 2 2.734v18.532c0 .937.644 1.765 1.543 2.734l1.25-1.77z" />
-                  </svg>
-                  <div className="text-[10px] leading-tight text-white">
-                    <span className="block uppercase tracking-wider opacity-70 mb-0.5">Get it on</span>
-                    <span className="text-base font-bold font-heading">Google Play</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+    <div className="bg-black/80 border border-white/20 rounded-xl p-3 w-[170px] cursor-pointer hover:bg-black transition-all hover:scale-105 shadow-lg group">
+      <div className="flex items-center gap-3">
+        <svg
+          viewBox="0 0 24 24"
+          className="w-8 h-8 text-green-500 fill-current group-hover:animate-pulse"
+        >
+          <path d="M3.609 1.814L13.792 12 3.61 22.186..." />
+        </svg>
+
+        <div className="text-[10px] leading-tight text-white">
+          <span className="block uppercase tracking-wider opacity-70">
+            Get it on
+          </span>
+          <span className="text-base font-bold">
+            Google Play
+          </span>
         </div>
       </div>
+    </div>
+
+  </div>
+</div>
+</div>
+            
       {/* FULL WIDTH SATELLITE MAP (REDUCED HEIGHT) */}
       <div className="w-full h-[240px] md:h-[300px] relative">
         <iframe
@@ -209,10 +209,29 @@ export function Footer() {
       </div>
 
       {/* COPYRIGHT */}
-      <div className="border-t border-white/10 py-5 bg-black/30 backdrop-blur-sm">
-        <p className="text-white/40 text-sm text-center px-4">
-          Copyright © 2026 Regional Academy. All rights reserved.
-        </p>
+<div className="border-t border-white/10 py-4 bg-[#0b0f2a]">
+  <p className="text-white/50 text-sm text-center flex flex-wrap justify-center items-center gap-3 px-4">
+    <span>© 2026 Regional Academy. All rights reserved.</span>
+
+    <span className="text-white/20">|</span>
+
+    <a href="/privacy-policy" className="hover:text-indigo-400 transition">
+      Privacy Policy
+    </a>
+
+    <span className="text-white/20">|</span>
+
+    <a href="/terms-and-conditions" className="hover:text-indigo-400 transition">
+      Terms & Conditions
+    </a>
+
+    <span className="text-white/20">|</span>
+
+    <a href="/legal" className="hover:text-indigo-400 transition">
+      Legal
+    </a>
+  </p>
+  
       </div>
     </footer>
   )

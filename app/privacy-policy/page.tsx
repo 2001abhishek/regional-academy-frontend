@@ -70,12 +70,12 @@ export default function PrivacyPolicyPage() {
                                         <a href="#information-collected" className="hover:text-primary transition-colors">3. Nature of Information Collected</a>
                                         <a href="#purpose" className="hover:text-primary transition-colors">4. Purpose Limitation &amp; Lawful Use</a>
                                         <a href="#consent" className="hover:text-primary transition-colors">5. Consent &amp; User Acknowledgement</a>
-                                        <a href="#disclosure" className="hover:text-primary transition-colors">6. Disclosure &amp; Sharing</a>
-                                        <a href="#data-retention" className="hover:text-primary transition-colors">7. Data Retention &amp; Security</a>
+                                        <a href="#disclosure" className="hover:text-primary transition-colors">6. Disclosure &amp; Sharing of Information</a>
+                                        <a href="#data-retention" className="hover:text-primary transition-colors">7. Data Retention &amp; Security Measures</a>
                                         <a href="#rights" className="hover:text-primary transition-colors">8. User Rights &amp; Requests</a>
-                                        <a href="#grievance" className="hover:text-primary transition-colors">9. Grievance Redressal</a>
+                                        <a href="#grievance" className="hover:text-primary transition-colors">9. Grievance Redressal &amp; Dispute Resolution</a>
                                         <a href="#liability" className="hover:text-primary transition-colors">10. Limitation of Liability</a>
-                                        <a href="#third-party" className="hover:text-primary transition-colors">11. Third-Party Links</a>
+                                        <a href="#third-party" className="hover:text-primary transition-colors">11. Third-Party Link &amp; External Websites  </a>
                                         <a href="#amendments" className="hover:text-primary transition-colors">12. Amendments &amp; Updates</a>
                                     </nav>
                                 </div>
