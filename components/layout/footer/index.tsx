@@ -65,13 +65,8 @@ export function Footer() {
                 <span>06743586108</span>
               </p>
               <p className="flex items-center gap-3">
-                <span className="text-base bg-white/5 p-1 rounded-full ">✉️</span>
-                <a
-  href="mailto:regionalacademyedu@gmail.com"
-  className="break-all text-white/60 hover:text-indigo-400 transition"
->
-  regionalacademyedu@gmail.com
-</a>
+                <span className="text-base bg-white/5 p-1 rounded-full break-all">✉️</span>
+                <span>regionalacademyedu@gmail.com</span>
               </p>
             </div>
           </div>
