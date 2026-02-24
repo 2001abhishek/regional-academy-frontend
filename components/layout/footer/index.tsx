@@ -170,12 +170,10 @@ export function Footer() {
 
     <div className="bg-black/80 border border-white/20 rounded-xl p-3 w-[170px] cursor-pointer hover:bg-black transition-all hover:scale-105 shadow-lg group">
       <div className="flex items-center gap-3">
-        <svg
-          viewBox="0 0 24 24"
-          className="w-8 h-8 text-green-500 fill-current group-hover:animate-pulse"
-        >
-          <path d="M3.609 1.814L13.792 12 3.61 22.186..." />
-        </svg>
+        <svg viewBox="0 0 24 24"
+         className="w-8 h-8 text-green-500 fill-current group-hover:animate-pulse"> 
+         <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm11.397 11.396L22.25 5.965c.426-.239.529-.813.2-1.18l-7.445 8.425zM15.007 13.21l7.444 8.425c.329-.367.226-.94-.2-1.18L15.007 13.21zM4.793 23.23l16.148-9.083L14.49 7.7 4.793.77A1.996 1.996 0 0 0 2 2.734v18.532c0 .937.644 1.765 1.543 2.734l1.25-1.77z" /> 
+         </svg>
 
         <div className="text-[10px] leading-tight text-white">
           <span className="block uppercase tracking-wider opacity-70">
