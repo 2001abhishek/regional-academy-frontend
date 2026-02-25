@@ -1,6 +1,6 @@
 import Link from "next/link"
 import Image from "next/image"
-import { MapPin, Shield, FileText, Scale, HelpCircle } from "lucide-react"
+import { MapPin, Shield, FileText, Scale } from "lucide-react"
 
 const regionalCenters = [
   { location: "Mumbai, Maharashtra", region: "Regional Center - West" },
@@ -36,113 +36,93 @@ export function Footer() {
         background: "linear-gradient(180deg, var(--dark-blue) 0%, #000431 100%)",
       }}
     >
-      <div className="w-full px-6 md:px-12 lg:px-24 py-10 md:py-16 flex-1">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[1.4fr_1.2fr_0.8fr_1fr] gap-8 lg:gap-12 mb-2 pt-6">
+      {/* MAIN FOOTER CONTENT */}
+      <div className="w-full px-6 md:px-12 lg:px-24 py-8 md:py-12 flex-1">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 pt-6">
 
-          {/* About & Address */}
-          <div className="space-y-6">
-            <div className="mb-8 -mt-24 relative z-10 w-fit">
+          {/* ABOUT */}
+          <div className="space-y-5">
+            <div className="mb-6 -mt-20 relative z-10 w-fit">
               <Image
                 src="/trademarks/regional_academy_illustrator.svg"
                 alt="Regional Academy Trademark"
                 width={400}
                 height={120}
-                className="h-auto w-[300px] md:w-[350px] min-w-[300px] md:min-w-[350px] max-w-none object-contain brightness-0 invert filter drop-shadow-lg"
+                className="h-auto w-[280px] md:w-[320px] object-contain brightness-0 invert drop-shadow-lg"
               />
             </div>
 
-            <h3 className="font-heading font-semibold text-xl mb-4 text-primary-foreground hidden">Main headquarters</h3>
-            <div className="flex gap-4 text-white/70 text-sm leading-relaxed pl-2">
-              <MapPin className="w-5 h-5 shrink-0 text-primary mt-1" />
-              <p className="max-w-[280px]">
+            <div className="flex gap-3 text-white/70 text-sm leading-6 pl-1">
+              <MapPin className="w-4 h-4 shrink-0 text-primary mt-1" />
+              <p className="max-w-[260px]">
                 613/5636, Shining Villa, 1st Floor Jagamara, Bhubaneswar, Odisha 751030, India
               </p>
             </div>
 
-            {/* Direct Contact Info */}
-            <div className="space-y-3 text-sm text-white/60 pl-2">
-              <p className="flex items-center gap-3"><span className="text-lg bg-white/5 p-1.5 rounded-full">📞</span> <span className="text-base">06743586108</span></p>
-              <p className="flex items-center gap-3"><span className="text-lg bg-white/5 p-1.5 rounded-full">✉️</span> <span className="text-base">regionalacademyedu@gmail.com</span></p>
-            </div>
-
-            {/* Google Map */}
-            <div className="pt-4 pl-2 w-full">
-              <div className="rounded-xl overflow-hidden border border-white/10 shadow-lg h-[160px] w-full relative group">
-                <iframe
-                  width="100%"
-                  height="100%"
-                  id="gmap_canvas"
-                  src="https://maps.google.com/maps?q=Regional%20Academy%2C%20613%2F5636%2C%20Shining%20Villa%2C%201st%20Floor%20Jagamara%2C%20Bhubaneswar%2C%20Odisha%20751030&t=&z=15&ie=UTF8&iwloc=&output=embed"
-                  frameBorder="0"
-                  scrolling="no"
-                  marginHeight={0}
-                  marginWidth={0}
-                  loading="lazy"
-                  className="filter grayscale-[20%] hover:grayscale-0 transition-all duration-500 opacity-90 hover:opacity-100"
-                  title="Regional Academy Location"
-                />
-                <div className="absolute inset-0 pointer-events-none border border-white/5 rounded-xl ring-1 ring-white/5"></div>
-              </div>
+            <div className="space-y-2 text-sm text-white/60 pl-1">
+              <p className="flex items-center gap-3">
+                <span className="text-base bg-white/5 p-1 rounded-full">📞</span>
+                <span>06743586108</span>
+              </p>
+              <p className="flex items-center gap-3">
+                <span className="text-base bg-white/5 p-1 rounded-full break-all">✉️</span>
+                <span>regionalacademyedu@gmail.com</span>
+              </p>
             </div>
           </div>
 
-          {/* Regional Centers */}
-          <div className="lg:pt-2">
-            <h3 className="font-heading font-semibold text-xl mb-8 text-primary-foreground flex items-center gap-2 border-b border-white/10 pb-3 w-fit">
+          {/* REGIONAL CENTERS */}
+          <div>
+            <h3 className="font-heading font-semibold text-lg mb-5 border-b border-white/10 pb-2 w-fit">
               Regional Centers
             </h3>
-            <div className="space-y-6 text-sm text-white/70">
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-y-4 gap-x-6 text-sm text-white/70">
               {regionalCenters.map((center, idx) => (
-                <div key={idx} className="space-y-1">
-                  <p className="font-bold text-white text-base">{center.location}</p>
-                  <p>{center.region}</p>
+                <div key={idx} className="space-y-0.5">
+                  <p className="font-medium text-white text-sm">
+                    {center.location}
+                  </p>
+                  <p className="text-white/60 text-xs">
+                    {center.region}
+                  </p>
                 </div>
               ))}
             </div>
           </div>
 
-          {/* Abroad Centers */}
-          <div className="lg:pt-2">
-            <h3 className="font-heading font-semibold text-xl mb-8 text-primary-foreground flex items-center gap-2 border-b border-white/10 pb-3 w-fit">
+          {/* ABROAD CENTERS */}
+          <div>
+            <h3 className="font-heading font-semibold text-lg mb-5 border-b border-white/10 pb-2 w-fit">
               Abroad Centers
             </h3>
-            <div className="space-y-6 text-sm text-white/70">
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-y-4 gap-x-6 text-sm text-white/70">
               {abroadCenters.map((center, idx) => (
-                <div key={idx} className="space-y-1">
-                  <p className="font-bold text-white text-base">{center.location}</p>
-                  <p>{center.country}</p>
+                <div key={idx} className="space-y-0.5">
+                  <p className="font-medium text-white text-sm">
+                    {center.location}
+                  </p>
+                  <p className="text-white/60 text-xs">
+                    {center.country}
+                  </p>
                 </div>
               ))}
             </div>
           </div>
 
-          {/* Information & Socials */}
-          <div className="space-y-10 lg:pt-2">
-            <div>
-              <h3 className="font-heading font-semibold text-xl mb-8 text-primary-foreground border-b border-white/10 pb-3 w-fit">Information</h3>
-              <ul className="space-y-4 text-sm text-white/70">
-                {[
-                  { name: "Privacy policy", icon: Shield, href: "/privacy-policy" },
-                  { name: "Terms & conditions", icon: FileText, href: "/terms&conditions" },
-                  { name: "Legal", icon: Scale, href: "/legal" },
-                ].map((item) => (
-                  <li key={item.name}>
-                    <Link href={item.href} className="hover:text-primary transition-colors flex items-center gap-3 group">
-                      <span className="p-1.5 rounded-md bg-white/5 group-hover:bg-primary/20 transition-colors">
-                        <item.icon className="w-4 h-4 text-white/70 group-hover:text-primary" />
-                      </span>
-                      {item.name}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-
             {/* Socials */}
-            <div>
-              <h4 className="font-bold text-white mb-4 text-lg">Follow Us</h4>
-              <div className="flex items-center gap-4">
-                {[
+           {/* Social + App Column */}
+<div className="space-y-8">
+
+  {/* Follow Us */}
+  <div>
+    <h4 className="font-bold text-white mb-4 text-lg">
+      Follow Us
+    </h4>
+
+    <div className="flex items-center gap-4">
+      {[
                   {
                     name: "facebook",
                     path: "M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z",
@@ -168,46 +148,83 @@ export function Footer() {
                     href: "https://www.linkedin.com/company/regionalacademy/"
                   },
                 ].map((social) => (
-                  <Link
-                    key={social.name}
-                    href={social.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="w-11 h-11 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-white/10 transition-all hover:scale-110 hover:shadow-lg hover:shadow-primary/20"
-                    style={{ color: social.color }}
-                  >
-                    <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-                      <path d={social.path} />
-                    </svg>
-                  </Link>
-                ))}
-              </div>
-            </div>
+        <Link
+          key={social.name}
+          href={social.href}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="w-11 h-11 rounded-full bg-white/5 border border-white/10 flex items-center justify-center hover:bg-white/10 transition-all hover:scale-110 hover:shadow-lg"
+          style={{ color: social.color }}
+        >
+          <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+            <path d={social.path} />
+          </svg>
+        </Link>
+      ))}
+    </div>
+  </div>
+    {/* Get App */}
+    <h4 className="font-bold text-white mb-4 text-lg">
+      Get App
+    </h4>
 
-            <div className="mt-8 pt-6 border-t border-white/10">
-              <h4 className="font-bold text-white mb-3 text-lg">Get App</h4>
-              <div className="bg-black/80 border border-white/20 rounded-xl p-3 w-[160px] cursor-pointer hover:bg-black transition-all hover:scale-105 shadow-lg group">
-                {/* Placeholder for Google Play Badge logic or Image */}
-                <div className="flex items-center gap-3">
-                  <svg viewBox="0 0 24 24" className="w-8 h-8 text-green-500 fill-current group-hover:animate-pulse">
-                    <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm11.397 11.396L22.25 5.965c.426-.239.529-.813.2-1.18l-7.445 8.425zM15.007 13.21l7.444 8.425c.329-.367.226-.94-.2-1.18L15.007 13.21zM4.793 23.23l16.148-9.083L14.49 7.7 4.793.77A1.996 1.996 0 0 0 2 2.734v18.532c0 .937.644 1.765 1.543 2.734l1.25-1.77z" />
-                  </svg>
-                  <div className="text-[10px] leading-tight text-white">
-                    <span className="block uppercase tracking-wider opacity-70 mb-0.5">Get it on</span>
-                    <span className="text-base font-bold font-heading">Google Play</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+    <div className="bg-black/80 border border-white/20 rounded-xl p-3 w-[170px] cursor-pointer hover:bg-black transition-all hover:scale-105 shadow-lg group">
+      <div className="flex items-center gap-3">
+        <svg viewBox="0 0 24 24"
+         className="w-8 h-8 text-green-500 fill-current group-hover:animate-pulse"> 
+         <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm11.397 11.396L22.25 5.965c.426-.239.529-.813.2-1.18l-7.445 8.425zM15.007 13.21l7.444 8.425c.329-.367.226-.94-.2-1.18L15.007 13.21zM4.793 23.23l16.148-9.083L14.49 7.7 4.793.77A1.996 1.996 0 0 0 2 2.734v18.532c0 .937.644 1.765 1.543 2.734l1.25-1.77z" /> 
+         </svg>
+
+        <div className="text-[10px] leading-tight text-white">
+          <span className="block uppercase tracking-wider opacity-70">
+            Get it on
+          </span>
+          <span className="text-base font-bold">
+            Google Play
+          </span>
         </div>
       </div>
+    </div>
 
-      {/* Copyright */}
-      <div className="border-t border-white/10 py-6 bg-black/20 backdrop-blur-sm">
-        <p className="text-white/40 text-sm text-center px-4">
-          Copyright © 2026 Regional Academy. All rights reserved.
-        </p>
+  </div>
+</div>
+</div>
+            
+      {/* FULL WIDTH SATELLITE MAP (REDUCED HEIGHT) */}
+      <div className="w-full h-[240px] md:h-[300px] relative">
+        <iframe
+          src="https://maps.google.com/maps?q=Regional%20Academy%2C%20613%2F5636%2C%20Shining%20Villa%2C%201st%20Floor%20Jagamara%2C%20Bhubaneswar%2C%20Odisha%20751030&t=k&z=18&ie=UTF8&iwloc=&output=embed"
+          className="absolute inset-0 w-full h-full"
+          loading="lazy"
+          title="Regional Academy Location"
+        />
+        <div className="absolute inset-0 bg-black/40"></div>
+      </div>
+
+      {/* COPYRIGHT */}
+<div className="border-t border-white/10 py-4 bg-[#0b0f2a]">
+  <p className="text-white/50 text-sm text-center flex flex-wrap justify-center items-center gap-3 px-4">
+    <span>© 2026 Regional Academy. All rights reserved.</span>
+
+    <span className="text-white/20">|</span>
+
+    <a href="/privacy-policy" className="hover:text-indigo-400 transition">
+      Privacy Policy
+    </a>
+
+    <span className="text-white/20">|</span>
+
+    <a href="/terms-and-conditions" className="hover:text-indigo-400 transition">
+      Terms & Conditions
+    </a>
+
+    <span className="text-white/20">|</span>
+
+    <a href="/legal" className="hover:text-indigo-400 transition">
+      Legal
+    </a>
+  </p>
+  
       </div>
     </footer>
   )

@@ -71,7 +71,7 @@ export default function TermsAndConditionsPage() {
                                         <a href="#no-advice" className="hover:text-primary transition-colors">4. No Professional or Statutory Advice</a>
                                         <a href="#ip-rights" className="hover:text-primary transition-colors">5. Intellectual Property Rights</a>
                                         <a href="#privacy" className="hover:text-primary transition-colors">6. Privacy &amp; Data Protection</a>
-                                        <a href="#third-party" className="hover:text-primary transition-colors">7. Third-Party Links</a>
+                                        <a href="#third-party" className="hover:text-primary transition-colors">7. Third-Party Links &amp; Content </a>
                                         <a href="#disclaimer" className="hover:text-primary transition-colors">8. Disclaimer of Warranties</a>
                                         <a href="#liability" className="hover:text-primary transition-colors">9. Limitation of Liability</a>
                                         <a href="#indemnity" className="hover:text-primary transition-colors">10. Indemnity</a>

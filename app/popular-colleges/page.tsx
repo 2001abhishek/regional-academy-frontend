@@ -475,22 +475,6 @@ const allColleges: CollegeCardData[] = [
   tags: ["Private University", "Top MBA College", "NAAC A++"],
 },
 {
-  name: "Dreams University",
-  location: "Cuttack, Odisha | UGC",
-  duration: "3-4 Years",
-  students: "2,000+ Students",
-  salary: "Avg. 4-7 LPA",
-  image: "/popular-colleges/dreams.png",
-  slug: "dreams-university",
-  country: "india",
-  type: "university",
-  rating: 3.9,
-  affiliation: "UGC Approved",
-  description:
-    "Dreams University offers engineering, management and applied science programs with a focus on career-oriented education and industry exposure.",
-  tags: ["Private University", "Engineering", "Management"],
-},
-{
   name: "RCM Bhubaneswar",
   location: "Bhubaneswar, Odisha | UGC",
   duration: "3 Years",
@@ -682,22 +666,6 @@ const allColleges: CollegeCardData[] = [
     "Indian Institutes of Management (IIMs) are premier public business schools in India established by the Government of India. Known for world-class faculty, global reputation, and top-tier placements, IIMs are among the most prestigious management institutions in Asia.",
   tags: ["Government Institute", "Top MBA", "Premium Business School"],
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ]
 
 export default function PopularCollegesPage() {
