@@ -51,10 +51,15 @@ export function NewsBlogs() {
             </p>
           </div>
 
-          <Button variant="outline" className="hidden md:flex gap-2 group">
-            View All News
-            <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-          </Button>
+          <Link href="/news">
+  <Button
+    variant="outline"
+    className="hidden md:flex gap-2 group"
+  >
+    View All News
+    <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+  </Button>
+</Link>
         </div>
 
         {/* Cards */}

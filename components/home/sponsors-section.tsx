@@ -4,10 +4,10 @@ import { ChevronLeft, ChevronRight, Play } from "lucide-react"
 import { useRef } from "react"
 
 const sponsors = [
-  { name: "Sponsor 1", video: "" },
-  { name: "Sponsor 2", video: "" },
-  { name: "Sponsor 3", video: "" },
-  { name: "Sponsor 4", video: "" },
+  { name: " Parents Review", video: "" },
+  { name: "Student Review", video: "" },
+  { name: "Institute Review", video: "" },
+  { name: "Others Review", video: "" },
 ]
 
 function SponsorCard({ item }: { item: typeof sponsors[0] }) {

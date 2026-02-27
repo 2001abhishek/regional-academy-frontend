@@ -82,15 +82,15 @@ export default function PrivacyPolicyPage() {
                             </div>
 
                             {/* Main Text */}
-                            <div className="flex-1 prose prose-slate dark:prose-invert max-w-none font-poppins">
+                          <div className="flex-1 prose max-w-none font-poppins text-black dark:text-white">
                                 <div className="space-y-12">
 
                                     <section id="introduction" className="scroll-mt-24">
                                         <h2 className="text-2xl font-bold font-heading mb-4">1. Introduction</h2>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed">
                                             This Privacy Policy sets out the manner in which Regional Academy, operating through the website https://regionalacademy.co.in (hereinafter referred to as &quot;the Website&quot;, &quot;We&quot;, &quot;Us&quot; or &quot;Our&quot;), collects, receives, stores, processes, uses, discloses, and protects the personal data and information of users accessing or using the Website (hereinafter referred to as &quot;User&quot;, &quot;You&quot; or &quot;Your&quot;). This Privacy Policy forms an integral part of the Terms and Conditions governing the use of the Website.
                                         </p>
-                                        <p className="text-muted-foreground leading-relaxed mt-4">
+                                        <p className="text-black leading-relaxed mt-4">
                                             By accessing, browsing, submitting information on, or otherwise using the Website, the User expressly acknowledges that they have read, understood, and agreed to be bound by the terms of this Privacy Policy, and expressly consents to the collection, use, processing, storage, and disclosure of information in accordance with this Policy and applicable laws in force in India.
                                         </p>
                                     </section>
@@ -104,7 +104,7 @@ export default function PrivacyPolicyPage() {
                                             </div>
                                             <h2 className="text-2xl font-bold font-heading m-0">2. Applicability and Legal Compliance</h2>
                                         </div>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed">
                                             This Privacy Policy is framed in accordance with and in compliance with the provisions of the Information Technology Act, 2000, the Information Technology (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011, the Digital Personal Data Protection Act, 2023, and all other applicable laws, rules, regulations, notifications, and guidelines issued by competent authorities in India from time to time. This Policy shall be interpreted in a manner consistent with the aforesaid laws, and in the event of any conflict, statutory provisions shall prevail.
                                         </p>
                                     </section>
@@ -118,10 +118,10 @@ export default function PrivacyPolicyPage() {
                                             </div>
                                             <h2 className="text-2xl font-bold font-heading m-0">3. Nature of Information Collected</h2>
                                         </div>
-                                        <p className="text-muted-foreground leading-relaxed mb-4">
+                                        <p className="text-black leading-relaxed mb-4">
                                             The Website may collect personal information voluntarily provided by the User, including but not limited to the User&apos;s name, contact number, email address, city, state, academic qualifications, course preferences, and such other information as may be necessary for responding to enquiries or providing educational guidance. The Website may also automatically collect certain technical and usage-related information, including IP address, browser type, device information, access time, and pages visited, through cookies or similar technologies, solely for the purpose of improving website functionality and user experience.
                                         </p>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed">
                                             The Website does not knowingly or intentionally collect sensitive personal data or information such as financial information, passwords, biometric data, medical information, or any other information classified as sensitive under applicable law. Any information submitted by the User is provided voluntarily and at the User&apos;s sole discretion.
                                         </p>
                                     </section>
@@ -135,10 +135,10 @@ export default function PrivacyPolicyPage() {
                                             </div>
                                             <h2 className="text-2xl font-bold font-heading m-0">4. Purpose Limitation and Lawful Use</h2>
                                         </div>
-                                        <p className="text-muted-foreground leading-relaxed mb-4">
+                                        <p className="text-black leading-relaxed mb-4">
                                             The personal information collected by the Website shall be used strictly for lawful purposes, including but not limited to responding to user enquiries, providing educational information or guidance, communicating updates related to services, improving website content and functionality, maintaining internal records, and complying with legal or regulatory obligations. The information shall not be used for any unlawful, misleading, or fraudulent purpose, nor shall it be processed in a manner incompatible with the purpose for which it was collected.
                                         </p>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed">
                                             The User expressly acknowledges that the Website functions as an informational and guidance platform only and does not guarantee admissions, placements, scholarships, academic results, or outcomes of any nature whatsoever.
                                         </p>
                                     </section>
@@ -152,7 +152,7 @@ export default function PrivacyPolicyPage() {
                                             </div>
                                             <h2 className="text-2xl font-bold font-heading m-0">5. Consent and User Acknowledgement</h2>
                                         </div>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed">
                                             By submitting personal information on the Website, the User expressly consents to the collection, processing, storage, and use of such information in accordance with this Privacy Policy. The User acknowledges that such consent is freely given, informed, specific, and unambiguous. The User further acknowledges that withdrawal of consent may affect the ability of the Website to provide services or respond to queries, and that certain information may be retained where required under law.
                                         </p>
                                     </section>
@@ -166,7 +166,7 @@ export default function PrivacyPolicyPage() {
                                             </div>
                                             <h2 className="text-2xl font-bold font-heading m-0">6. Disclosure and Sharing of Information</h2>
                                         </div>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed">
                                             The Website does not sell, rent, lease, or commercially exploit the personal information of Users. Disclosure of information shall be strictly limited and shall occur only where such disclosure is required by law, court order, government authority, or regulatory mandate, or where such disclosure is necessary to protect the legal rights, property, or safety of the Website, its users, or the public at large. Information may also be shared with trusted service providers strictly on a need-to-know basis, subject to confidentiality obligations and compliance with applicable laws.
                                         </p>
                                     </section>
@@ -180,7 +180,7 @@ export default function PrivacyPolicyPage() {
                                             </div>
                                             <h2 className="text-2xl font-bold font-heading m-0">7. Data Retention and Security Measures</h2>
                                         </div>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed">
                                             Personal information shall be retained only for such duration as is reasonably necessary to fulfil the purpose for which it was collected or as required under applicable law. The Website adopts reasonable security practices and procedures to safeguard personal data against unauthorized access, alteration, disclosure, or destruction. However, the User expressly acknowledges that no method of transmission over the internet or electronic storage is completely secure, and therefore absolute security cannot be guaranteed.
                                         </p>
                                     </section>
@@ -194,7 +194,7 @@ export default function PrivacyPolicyPage() {
                                             </div>
                                             <h2 className="text-2xl font-bold font-heading m-0">8. User Rights and Requests</h2>
                                         </div>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed">
                                             The User shall have the right to access, review, correct, or request deletion of their personal information, subject to applicable legal obligations. Any such request shall be made in writing to the designated Grievance Officer. The Website reserves the right to verify the identity of the User before acting upon such requests and to retain such information as may be required for legal compliance or dispute resolution.
                                         </p>
                                     </section>
@@ -208,12 +208,12 @@ export default function PrivacyPolicyPage() {
                                             </div>
                                             <h2 className="text-2xl font-bold font-heading m-0 text-primary">9. Grievance Redressal and Dispute Resolution</h2>
                                         </div>
-                                        <p className="text-muted-foreground leading-relaxed mb-4">
+                                        <p className="text-black leading-relaxed mb-4">
                                             In compliance with applicable laws, the Website has appointed a Grievance Officer to address any complaints, grievances, or concerns relating to personal data, privacy violations, or misuse of information. Any grievance raised by a User shall be acknowledged within forty-eight hours of receipt and shall be resolved within fifteen working days from the date of receipt, subject to the nature of the grievance and legal requirements.
                                         </p>
                                         <div className="mt-4">
                                             <h4 className="font-semibold text-foreground">Grievance Officer Details</h4>
-                                            <p className="text-sm text-muted-foreground mt-1">
+                                            <p className="text-sm text-black leading-relaxed mt-1">
                                                 Email: <a href="mailto:privacy@regionalacademy.in" className="text-primary hover:underline">privacy@regionalacademy.in</a><br />
                                                 Phone: +91 8018979222
                                             </p>
@@ -229,7 +229,7 @@ export default function PrivacyPolicyPage() {
                                             </div>
                                             <h2 className="text-2xl font-bold font-heading m-0">10. Limitation of Liability</h2>
                                         </div>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed">
                                             To the maximum extent permitted by law, the Website, its owners, operators, affiliates, and employees shall not be liable for any direct, indirect, incidental, consequential, or special damages arising out of or in connection with the use of the Website, reliance on information provided therein, unauthorized access to data, or any third-party actions beyond the reasonable control of the Website.
                                         </p>
                                     </section>
@@ -243,7 +243,7 @@ export default function PrivacyPolicyPage() {
                                             </div>
                                             <h2 className="text-2xl font-bold font-heading m-0">11. Third-Party Links and External Websites</h2>
                                         </div>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed">
                                             The Website may contain links to third-party websites for informational purposes. The Website shall not be responsible for the privacy practices, content, or security of such external websites. Accessing third-party websites shall be entirely at the User&apos;s own risk.
                                         </p>
                                     </section>
@@ -257,7 +257,7 @@ export default function PrivacyPolicyPage() {
                                             </div>
                                             <h2 className="text-2xl font-bold font-heading m-0">12. Amendments and Updates</h2>
                                         </div>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed">
                                             The Website reserves the right to amend, modify, or update this Privacy Policy at any time without prior notice. Continued use of the Website after such modification shall constitute deemed acceptance of the revised Privacy Policy.
                                         </p>
                                     </section>

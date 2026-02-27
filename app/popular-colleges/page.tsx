@@ -3,7 +3,7 @@ import { Search, SlidersHorizontal, GraduationCap } from "lucide-react"
 import { CollegeWideCard, CollegeCardData } from "@/components/popular-colleges/college-wide-card"
 
 export const metadata: Metadata = {
-    title: "Popular Colleges & Universities | Regional Academy",
+    title: "Colleges & Universities | Regional Academy",
     description:
         "Explore top colleges and universities across India. Compare courses, fees, placements, and more. Find the right institution for your career.",
 }
@@ -681,14 +681,8 @@ export default function PopularCollegesPage() {
 
                 <div className="container max-w-screen-xl mx-auto px-4 py-16 md:py-24 relative z-10">
                     <div className="max-w-3xl">
-                        <div className="flex items-center gap-2 mb-4">
-                            <GraduationCap className="w-5 h-5 text-secondary" />
-                            <span className="text-secondary text-sm font-medium tracking-wide uppercase">
-                                College Directory
-                            </span>
-                        </div>
                         <h1 className="font-heading text-3xl md:text-4xl lg:text-5xl text-white font-bold mb-4 leading-tight">
-                            Popular Colleges &amp; Universities
+                            Colleges &amp; Universities
                         </h1>
                         <p className="text-white/70 text-base md:text-lg max-w-2xl leading-relaxed">
                             Discover top institutions across India. Compare courses, fees,

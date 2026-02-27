@@ -136,12 +136,6 @@ export function Footer() {
                     href: "https://www.instagram.com/explore/locations/105783167627444/regional-academy/"
                   },
                   {
-                    name: "x",
-                    path: "M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z",
-                    color: "#FFFFFF",
-                    href: "#"
-                  },
-                  {
                     name: "linkedin",
                     path: "M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z",
                     color: "#0A66C2",
@@ -162,28 +156,6 @@ export function Footer() {
         </Link>
       ))}
     </div>
-  </div>
-    {/* Get App */}
-    <h4 className="font-bold text-white mb-4 text-lg">
-      Get App
-    </h4>
-
-    <div className="bg-black/80 border border-white/20 rounded-xl p-3 w-[170px] cursor-pointer hover:bg-black transition-all hover:scale-105 shadow-lg group">
-      <div className="flex items-center gap-3">
-        <svg viewBox="0 0 24 24"
-         className="w-8 h-8 text-green-500 fill-current group-hover:animate-pulse"> 
-         <path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm11.397 11.396L22.25 5.965c.426-.239.529-.813.2-1.18l-7.445 8.425zM15.007 13.21l7.444 8.425c.329-.367.226-.94-.2-1.18L15.007 13.21zM4.793 23.23l16.148-9.083L14.49 7.7 4.793.77A1.996 1.996 0 0 0 2 2.734v18.532c0 .937.644 1.765 1.543 2.734l1.25-1.77z" /> 
-         </svg>
-
-        <div className="text-[10px] leading-tight text-white">
-          <span className="block uppercase tracking-wider opacity-70">
-            Get it on
-          </span>
-          <span className="text-base font-bold">
-            Google Play
-          </span>
-        </div>
-      </div>
     </div>
 
   </div>
@@ -214,7 +186,7 @@ export function Footer() {
 
     <span className="text-white/20">|</span>
 
-    <a href="/terms-and-conditions" className="hover:text-indigo-400 transition">
+    <a href="/terms&conditions" className="hover:text-indigo-400 transition">
       Terms & Conditions
     </a>
 

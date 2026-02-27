@@ -71,7 +71,7 @@ export function CollegesSection() {
             </p>
           </div>
           <button role="button" type="button" className="heading-button border-foreground hover:border-primary text-foreground hover:text-white transition-colors">
-            <Link href="/popular-colleges">Show All</Link>
+            <Link href="/popular-colleges">View All</Link>
           </button>
         </div>
 
