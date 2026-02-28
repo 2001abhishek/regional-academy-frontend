@@ -1,25 +1,5 @@
 import Link from "next/link"
 
-// Exam categories data
-export const examCategories = [
-    { name: "Engineering", href: "/exams/engineering" },
-    { name: "Management", href: "/exams/management" },
-    { name: "Commerce & Banking", href: "/exams/commerce" },
-    { name: "Medical", href: "/exams/medical" },
-    { name: "Sciences", href: "/exams/sciences" },
-    { name: "Hotel Management", href: "/exams/hotel-management" },
-    { name: "Information Technology", href: "/exams/it" },
-    { name: "Arts & Humanities", href: "/exams/arts" },
-    { name: "Mass Communication", href: "/exams/mass-comm" },
-    { name: "Agriculture", href: "/exams/agriculture" },
-    { name: "Design", href: "/exams/design" },
-    { name: "Law", href: "/exams/law" },
-    { name: "Pharmacy", href: "/exams/pharmacy" },
-    { name: "Dental", href: "/exams/dental" },
-    { name: "Performing Arts", href: "/exams/performing-arts" },
-    { name: "Education", href: "/exams/education" },
-]
-
 // Popular exams data
 export const popularExams = [
     {
@@ -77,6 +57,39 @@ export const popularExams = [
             { label: "Previous Year Papers", href: "/exams/cat/papers" },
         ],
     },
+    {
+        name: "OJEE",
+        href: "/exams/ojee",
+        links: [
+            { label: "Eligibility", href: "/exams/ojee/eligibility" },
+            { label: "Syllabus", href: "/exams/ojee/syllabus" },
+            { label: "Exam Pattern", href: "/exams/ojee/pattern" },
+            { label: "How to Prepare", href: "/exams/ojee/prepare" },
+            { label: "Previous Year Papers", href: "/exams/ojee/papers" },
+        ],
+    },
+    {
+        name: "CUET",
+        href: "/exams/cuet",
+        links: [
+            { label: "Eligibility", href: "/exams/cuet/eligibility" },
+            { label: "Syllabus", href: "/exams/cuet/syllabus" },
+            { label: "Exam Pattern", href: "/exams/cuet/pattern" },
+            { label: "How to Prepare", href: "/exams/cuet/prepare" },
+            { label: "Previous Year Papers", href: "/exams/cuet/papers" },
+        ],
+    },
+    {
+        name: "CLAT",
+        href: "/exams/clat",
+        links: [
+            { label: "Eligibility", href: "/exams/clat/eligibility" },
+            { label: "Syllabus", href: "/exams/clat/syllabus" },
+            { label: "Exam Pattern", href: "/exams/clat/pattern" },
+            { label: "How to Prepare", href: "/exams/clat/prepare" },
+            { label: "Previous Year Papers", href: "/exams/clat/papers" },
+        ],
+    },
 ]
 
 // Mega Menu Component
@@ -86,14 +99,12 @@ import { MegaMenu } from "../../mega-menu-modal-desktop"
 export function ExamsMegaMenu() {
     return (
         <MegaMenu
-            sidebarTitle="Categories"
-            sidebarItems={examCategories}
             contentTitle="Popular Exams"
             viewAllHref="/exams"
             viewAllLabel="View all Exams"
             minWidth="900px"
         >
-            <div className="grid grid-cols-5 gap-6">
+            <div className="grid grid-cols-4 gap-6">
                 {popularExams.map((exam) => (
                     <div key={exam.name}>
                         <Link

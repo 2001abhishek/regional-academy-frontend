@@ -1,328 +1,271 @@
 import Image from "next/image"
+import Link from "next/link"
 import { Metadata } from "next"
 import {
-  ArrowRight,
+  TrendingUp,
   Globe,
-  MapPin,
-  GraduationCap,
+  Zap,
 } from "lucide-react"
-
 import { Button } from "@/components/ui/button"
-import {
-  Card,
-  CardContent,
-  CardHeader,
-  CardTitle,
-  CardDescription,
-} from "@/components/ui/card"
-import { Badge } from "@/components/ui/badge"
 
 export const metadata: Metadata = {
   title: "Arts & Humanities | Regional Academy",
   description:
-    "Explore Arts & Humanities courses, career opportunities, specializations, and top colleges in India and abroad.",
+    "Explore Arts & Humanities courses, top specializations, entrance exams, and career opportunities in India and abroad.",
 }
 
-/* =========================
-   DATA
-========================= */
-
-type Specialization = {
-  title: string
-  description: string
-  image: string
-}
-
-const specializations: Specialization[] = [
+const programs = [
   {
-    title: "BA in English Literature",
-    description:
-      "Study classical and modern literature, critical theory, writing, and cultural studies.",
-    image: "/courses/arts-humanities/english.svg",
+    title: "BA English",
+    image: "/courses/arts-humanities/ba-english.png",
+    salary: "₹3–8 LPA",
+    exam: "CUET / State CET",
   },
   {
-    title: "BA in History",
-    description:
-      "Explore ancient to modern civilizations, political movements, and historical research.",
-    image: "/courses/arts-humanities/history.svg",
+    title: "BA Psychology",
+    image: "/courses/arts-humanities/ba-psychology.png",
+    salary: "₹4–10 LPA",
+    exam: "CUET / State CET",
   },
   {
-    title: "BA in Political Science",
-    description:
-      "Understand governance, public policy, international relations, and political ideologies.",
-    image: "/courses/arts-humanities/political-science.svg",
+    title: "BA Political Science",
+    image: "/courses/arts-humanities/ba-political-science.png",
+    salary: "₹3–9 LPA",
+    exam: "CUET / DUET",
   },
   {
-    title: "BA in Sociology",
-    description:
-      "Study social behavior, institutions, culture, and societal change.",
-    image: "/courses/arts-humanities/sociology.svg",
-  },
-  {
-    title: "BA in Philosophy",
-    description:
-      "Explore ethics, logic, metaphysics, and critical reasoning traditions.",
-    image: "/courses/arts-humanities/philosophy.svg",
-  },
-  {
-    title: "BA in Psychology",
-    description:
-      "Understand human behavior, cognition, emotions, and mental processes.",
-    image: "/courses/arts-humanities/psychology.svg",
-  },
-  {
-    title: "BA in Languages",
-    description:
-      "Study national and foreign languages with cultural immersion.",
-    image: "/courses/arts-humanities/languages.svg",
-  },
-  {
-    title: "Fine Arts & Visual Arts",
-    description:
-      "Develop creativity in painting, sculpture, design, and visual expression.",
-    image: "/courses/arts-humanities/fine-arts.svg",
+    title: "Journalism & Mass Comm",
+    image: "/courses/arts-humanities/journalism.png",
+    salary: "₹4–12 LPA",
+    exam: "CUET / University Exam",
   },
 ]
-/* =========================
-   PAGE
-========================= */
 
-export default function ArtsHumanitiesPage() {
+export default function ArtsPage() {
   return (
     <main className="min-h-screen bg-background">
 
-      {/* Hero */}
-      <section className="relative py-20 md:py-32 overflow-hidden bg-primary/5">
-        <div className="container px-4 md:px-6 mx-auto text-center max-w-3xl space-y-6">
-          <Badge
-            variant="outline"
-            className="px-4 py-1.5 text-sm border-primary/20 bg-primary/10 text-primary rounded-full"
-          >
-            Creativity & Critical Thinking
-          </Badge>
+      {/* ================= HERO ================= */}
+      <section className="relative min-h-screen flex items-center justify-center text-white overflow-hidden">
 
-          <h1 className="text-4xl md:text-6xl font-heading font-bold">
-            Shaping <span className="text-primary">Thinkers & Creators</span> of Tomorrow
+        <Image
+          src="/courses/arts-humanities/arts-hero.png"
+          alt="Arts & Humanities Students"
+          fill
+          priority
+          className="object-cover object-center"
+        />
+
+        <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/70" />
+
+        <div className="relative z-10 text-center max-w-4xl px-6">
+
+          <span className="inline-block mb-6 px-4 py-1.5 rounded-full bg-white/20 backdrop-blur-md text-sm">
+            Arts & Humanities 2026 Admissions
+          </span>
+
+          <h1 className="text-5xl md:text-7xl font-extrabold tracking-tight leading-[1.1] mb-6">
+            Shape Society with{" "}
+            <span className="text-blue-400">Arts & Humanities</span>
           </h1>
 
-          <p className="text-lg md:text-xl text-muted-foreground">
-            Arts & Humanities explore culture, expression, history, language,
-            and ideas that shape human society.
+          <p className="text-lg md:text-xl text-white/80 mb-10">
+            Discover creative careers, civil services pathways, and global opportunities.
           </p>
 
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="rounded-full px-8">
-              Explore Courses <ArrowRight className="ml-2 h-4 w-4" />
+          <div className="flex flex-col sm:flex-row justify-center gap-6">
+            <Button className="rounded-full px-8 bg-gradient-to-r from-blue-600 to-indigo-600 text-white">
+              Explore Specializations
             </Button>
-            <Button size="lg" variant="outline" className="rounded-full px-8">
-              Get Counseling
+
+            <Button asChild className="rounded-full px-8 bg-white text-primary hover:bg-gray-200">
+              <Link href="/get-free-counselling">
+                Get Free Counseling
+              </Link>
             </Button>
           </div>
+
         </div>
       </section>
 
-      {/* About */}
-      <section className="py-16 md:py-24">
-        <div className="container px-4 md:px-6 mx-auto grid md:grid-cols-2 gap-12 items-center">
-          <div className="space-y-6">
-            <h2 className="text-3xl md:text-4xl font-heading font-bold">
-              What are Arts & Humanities?
-            </h2>
-            <p className="text-muted-foreground text-lg">
-              These disciplines focus on understanding human culture, values,
-              creativity, and social systems across time.
-            </p>
-            <p className="text-muted-foreground text-lg">
-              They develop critical thinking, communication, ethical reasoning,
-              and global awareness.
-            </p>
-          </div>
+      {/* ================= WHY CHOOSE ================= */}
+      <section className="relative py-24 overflow-hidden bg-gradient-to-b from-gray-50 via-white to-gray-100">
 
-          <div className="relative h-[380px] rounded-2xl overflow-hidden shadow-2xl">
-            <div className="absolute inset-0 bg-gradient-to-br from-purple-600 to-indigo-900 flex items-center justify-center">
-              <GraduationCap className="w-64 h-64 text-white/20" />
-              <div className="absolute inset-0 bg-black/10" />
-              <div className="relative text-white text-center">
-                <p className="text-5xl font-bold">4M+</p>
-                <p className="text-xl opacity-80">Graduates Worldwide</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(99,102,241,0.08),transparent_60%)] pointer-events-none" />
 
-      {/* Scope */}
-      <section className="py-16 bg-muted/30">
-        <div className="container px-4 md:px-6 mx-auto">
-          <div className="text-center max-w-2xl mx-auto mb-16">
-            <h2 className="text-3xl md:text-4xl font-heading font-bold mb-4">
-              Global Scope & Opportunities
-            </h2>
-            <p className="text-muted-foreground">
-              Arts graduates build impactful careers across education, media,
-              research, and global organizations.
-            </p>
-          </div>
+        <div className="relative container mx-auto px-4 text-center">
+          <h2 className="text-4xl font-bold mb-16 tracking-tight">
+            Why Choose Arts & Humanities?
+          </h2>
 
-          <div className="grid md:grid-cols-2 gap-8">
-            <Card>
-              <CardHeader>
-                <MapPin className="w-10 h-10 text-orange-600 mb-4" />
-                <CardTitle className="text-2xl font-bold">Opportunities in India</CardTitle>
-                <CardDescription>Education, Media & Public Services</CardDescription>
-              </CardHeader>
-              <CardContent className="text-muted-foreground space-y-2">
-                <p>Teaching, journalism, civil services, NGOs.</p>
-                <p>Research, publishing, cultural institutions.</p>
-              </CardContent>
-            </Card>
+          <div className="grid md:grid-cols-3 gap-10">
 
-            <Card>
-              <CardHeader>
-                <Globe className="w-10 h-10 text-blue-600 mb-4" />
-                <CardTitle className="text-2xl font-bold">Opportunities Worldwide</CardTitle>
-                <CardDescription>Academia & Global Organizations</CardDescription>
-              </CardHeader>
-              <CardContent className="text-muted-foreground space-y-2">
-                <p>Universities, think tanks, diplomacy.</p>
-                <p>Museums, international NGOs, research bodies.</p>
-              </CardContent>
-            </Card>
-          </div>
-        </div>
-      </section>
-
-      {/* Specializations */}
-      <section className="py-20 md:py-32">
-        <div className="container px-4 md:px-6 mx-auto grid lg:grid-cols-2 gap-8">
-          {specializations.map((spec, index) => (
-            <Card
-              key={index}
-              className="flex flex-col sm:flex-row overflow-hidden hover:shadow-lg transition-all"
-            >
-              <div className="w-full sm:w-2/5 bg-muted/30 flex items-center justify-center p-6">
-                <div className="relative w-[180px] h-[180px]">
-                  <Image
-                    src={spec.image}
-                    alt={spec.title}
-                    fill
-                    className="object-contain"
-                  />
+            {[
+              {
+                icon: TrendingUp,
+                title: "Diverse Career Paths",
+                desc: "Careers in civil services, media, teaching, law, psychology & more.",
+              },
+              {
+                icon: Globe,
+                title: "Global Opportunities",
+                desc: "Study & work in global universities and international NGOs.",
+              },
+              {
+                icon: Zap,
+                title: "Creative & Analytical Growth",
+                desc: "Enhance communication, research, leadership & critical thinking skills.",
+              },
+            ].map((item, index) => (
+              <div
+                key={index}
+                className="group relative p-10 rounded-2xl bg-white shadow-md hover:shadow-2xl transition-all duration-500 hover:-translate-y-3"
+              >
+                <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-primary/5 to-indigo-500/10 opacity-0 group-hover:opacity-100 transition duration-500" />
+                <div className="relative z-10">
+                  <item.icon className="mx-auto w-12 h-12 text-primary mb-6 transition-transform duration-300 group-hover:scale-110" />
+                  <h3 className="text-xl font-bold mb-4">{item.title}</h3>
+                  <p className="text-muted-foreground leading-relaxed">
+                    {item.desc}
+                  </p>
                 </div>
               </div>
+            ))}
 
-              <div className="px-6 py-8 sm:w-3/5">
-                <h3 className="text-2xl font-bold mb-3">{spec.title}</h3>
-                <p className="text-muted-foreground">{spec.description}</p>
-              </div>
-            </Card>
-          ))}
+          </div>
         </div>
       </section>
-         {/* Top Colleges */}
-<section className="py-20 bg-primary text-primary-foreground relative overflow-hidden">
-  {/* Background image layer (same style as Engineering) */}
-  <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center opacity-10 mix-blend-overlay" />
 
-  <div className="container px-4 md:px-6 mx-auto relative z-10">
-    {/* Heading */}
-    <div className="text-center mb-16">
-      <h2 className="text-3xl md:text-5xl font-heading font-bold mb-6">
-        World-Class Education
-      </h2>
-      <p className="text-primary-foreground/80 max-w-2xl mx-auto text-lg">
-        Study Arts & Humanities at globally renowned institutions.
-      </p>
-    </div>
+      {/* ================= SALARY ================= */}
+      <section className="relative py-24 overflow-hidden bg-gradient-to-b from-gray-50 via-white to-gray-100">
 
-    <div className="grid md:grid-cols-2 gap-12 lg:gap-24">
-      
-      {/* INDIA CARD */}
-      <div className="bg-white/10 backdrop-blur-md rounded-2xl p-8 border border-white/20">
-        <div className="flex items-center gap-3 mb-8">
-          <div className="p-3 bg-white/20 rounded-lg">
-            <span className="text-2xl">🇮🇳</span>
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_bottom,rgba(99,102,241,0.08),transparent_60%)] pointer-events-none" />
+
+        <div className="relative container mx-auto px-4 text-center">
+          <h2 className="text-4xl font-bold mb-16 tracking-tight">
+            Arts & Humanities Salary Insights
+          </h2>
+
+          <div className="grid md:grid-cols-3 gap-10">
+
+            {[
+              { value: "₹3–8 LPA", label: "Average Graduate Salary" },
+              { value: "₹10+ LPA", label: "Experienced Professionals" },
+              { value: "$60,000+", label: "Global Career Average" },
+            ].map((item, i) => (
+              <div
+                key={i}
+                className="group relative p-10 rounded-2xl bg-white shadow-md hover:shadow-2xl transition-all duration-500 hover:-translate-y-3"
+              >
+                <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-primary/5 to-indigo-500/10 opacity-0 group-hover:opacity-100 transition duration-500" />
+                <div className="relative z-10">
+                  <p className="text-4xl font-bold text-primary mb-3 group-hover:scale-105 transition">
+                    {item.value}
+                  </p>
+                  <p className="text-muted-foreground">
+                    {item.label}
+                  </p>
+                </div>
+              </div>
+            ))}
+
           </div>
-          <h3 className="text-2xl font-bold">Top Colleges in India</h3>
         </div>
+      </section>
 
-        <ul className="grid gap-3">
-          {[
-            "University of Delhi",
-            "Jawaharlal Nehru University (JNU)",
-            "Banaras Hindu University (BHU)",
-            "University of Hyderabad",
-            "St. Stephen’s College, Delhi",
-            "Loyola College, Chennai",
-            "Presidency University, Kolkata",
-            "Christ University, Bangalore",
-          ].map((college, idx) => (
-            <li
-              key={idx}
-              className="flex items-center gap-3 text-lg font-medium"
-            >
-              <div className="h-1.5 w-1.5 rounded-full bg-white/80" />
-              {college}
-            </li>
-          ))}
-        </ul>
-      </div>
+      {/* ================= PROGRAMS ================= */}
+      <section className="py-24">
+        <div className="container mx-auto px-4">
+          <h2 className="text-4xl font-bold text-center mb-16">
+            Popular Arts & Humanities Programs
+          </h2>
 
-      {/* WORLD CARD */}
-      <div className="bg-white/10 backdrop-blur-md rounded-2xl p-8 border border-white/20">
-        <div className="flex items-center gap-3 mb-8">
-          <div className="p-3 bg-white/20 rounded-lg">
-            <span className="text-2xl">🌍</span>
-          </div>
-          <h3 className="text-2xl font-bold">Top Colleges Worldwide</h3>
-        </div>
+          <div className="grid md:grid-cols-2 gap-10">
+            {programs.map((program, i) => (
+              <div key={i} className="group overflow-hidden rounded-2xl bg-white shadow-md hover:shadow-xl transition">
 
-        <ul className="grid gap-3">
-          {[
-            "University of Oxford, UK",
-            "University of Cambridge, UK",
-            "Harvard University, USA",
-            "Stanford University, USA",
-            "University of California, Berkeley, USA",
-            "London School of Economics (LSE), UK",
-            "University of Toronto, Canada",
-            "Australian National University, Australia",
-          ].map((college, idx) => (
-            <li
-              key={idx}
-              className="flex items-center gap-3 text-lg font-medium"
-            >
-              <div className="h-1.5 w-1.5 rounded-full bg-white/80" />
-              {college}
-            </li>
-          ))}
-        </ul>
-      </div>
+                <div className="relative h-64 w-full overflow-hidden">
+                  <Image
+                    src={program.image}
+                    alt={program.title}
+                    fill
+                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                </div>
 
-    </div>
-  </div>
-</section>
-{/* CTA */} <section className="py-24"> 
-  <div className="container px-4 md:px-6 mx-auto">
-     <div className="bg-[var(--dark-blue)] rounded-3xl p-12 md:p-16 text-center text-white relative overflow-hidden"> 
-      <div className="absolute top-0 right-0 p-16 opacity-10"> 
-        <GraduationCap className="w-64 h-64" />
-         </div> <div className="relative z-10 max-w-3xl mx-auto space-y-8">
-           <h2 className="text-3xl md:text-5xl font-bold font-heading"> 
-            Ready to Shape Your Creative Future? 
-            </h2>
-             <p className="text-lg md:text-xl text-white/80"> 
-             Get expert guidance on Arts & Humanities colleges and career paths. 
-             </p>
-              <Button size="lg" className="bg-white text-[var(--dark-blue)] hover:bg-gray-100 font-bold px-8 py-6 text-lg rounded-full" >
-                 Book Free Counseling 
-                 </Button>
-                  </div> 
+                <div className="p-6 space-y-4">
+                  <h3 className="text-2xl font-bold">{program.title}</h3>
+
+                  <div className="flex gap-6 text-sm text-muted-foreground">
+                    <span>📝 {program.exam}</span>
+                    <span>💰 {program.salary}</span>
+                    <span>⏳ 3 Years</span>
                   </div>
-                   </div>
-                    </section> 
-                    </main>
-                     )
-                     }
-      
-    
+
+                  <Button variant="outline" className="mt-4">
+                    Explore {program.title.split(" ")[0]}
+                  </Button>
+                </div>
+
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ================= ENTRANCE EXAMS ================= */}
+      <section className="relative py-24 overflow-hidden bg-gradient-to-b from-white via-gray-50 to-gray-100">
+
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(99,102,241,0.08),transparent_60%)] pointer-events-none" />
+
+        <div className="relative container mx-auto px-4 text-center">
+          <h2 className="text-4xl font-bold mb-16 tracking-tight">
+            Top Arts Entrance Exams
+          </h2>
+
+          <div className="grid md:grid-cols-4 gap-8">
+            {["CUET", "DUET", "IPU CET", "Christ University Test"].map((exam, i) => (
+              <div
+                key={i}
+                className="group relative p-10 rounded-2xl bg-white shadow-md hover:shadow-2xl transition-all duration-500 hover:-translate-y-3 cursor-pointer"
+              >
+                <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-primary/5 to-indigo-500/10 opacity-0 group-hover:opacity-100 transition duration-500" />
+
+                <div className="relative z-10">
+                  <h3 className="text-lg font-bold tracking-wide group-hover:scale-105 transition">
+                    {exam}
+                  </h3>
+                  <div className="mt-4 h-1 w-10 bg-primary mx-auto rounded-full group-hover:w-20 transition-all duration-300" />
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ================= FINAL CTA ================= */}
+      <section className="py-24 bg-gray-50">
+        <div className="container mx-auto px-4">
+          <div className="relative rounded-3xl bg-gradient-to-r from-indigo-200 via-purple-200 to-indigo-300 px-8 py-20 text-center shadow-lg">
+
+            <h2 className="text-4xl font-bold text-gray-900 mb-6 tracking-tight">
+              Confused About Choosing the Right Course?
+            </h2>
+
+            <p className="text-lg text-gray-700 max-w-2xl mx-auto mb-10 leading-relaxed">
+              Talk to our expert counselors and get personalized admission guidance tailored to your career goals.
+            </p>
+
+            <Link href="/get-free-counselling">
+              <button className="px-10 py-4 rounded-full bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-semibold shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300">
+                Get Free Counselling
+              </button>
+            </Link>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+  )
+}

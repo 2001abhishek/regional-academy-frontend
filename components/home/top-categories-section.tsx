@@ -4,14 +4,14 @@ import Link from "next/link"
 
 export function CategoriesSection() {
  const categories = [
-  { name: "Management", slug: "management", colleges: 42, image: "/management-img.png" },
-  { name: "Engineering", slug: "engineering", colleges: 42, image: "/engineering-img.png" },
-  { name: "Law", slug: "law", colleges: 42, image: "/law-img.png" },
-  { name: "Medical", slug: "medical", colleges: 42, image: "/medical-img.png" },
-  { name: "Agriculture", slug: "agriculture", colleges: 42, image: "/agriculture-img.png" },
-  { name: "Mass Communication", slug: "mass-communication", colleges: 42, image: "/mass-communication-img.png" },
-  { name: "Hospitality", slug: "hospitality", colleges: 42, image: "/hospitality-img.png" },
-  { name: "Humanities & Social Sciences", slug: "humanities", colleges: 42, image: "/humanities-img.png" },
+  { name: "Management", slug: "management",  image: "/management-img.png" },
+  { name: "Engineering", slug: "engineering",  image: "/engineering-img.png" },
+  { name: "Law", slug: "law",  image: "/law-img.png" },
+  { name: "Medical", slug: "medical",  image: "/medical-img.png" },
+  { name: "Agriculture", slug: "agriculture",  image: "/agriculture-img.png" },
+  { name: "Mass Communication", slug: "mass-communication",  image: "/mass-communication-img.png" },
+  { name: "Hospitality", slug: "hospitality", image: "/hospitality-img.png" },
+  { name: "Humanities & Social Sciences", slug: "humanities", image: "/humanities-img.png" },
 ]
 
   return (
@@ -19,7 +19,11 @@ export function CategoriesSection() {
       <div className="container max-w-screen-xl mx-auto px-4">
         <div className="flex items-center justify-between mb-8">
           <div>
-            <h2 className="font-heading text-foreground">Top Courses</h2>
+            <Link href="/courses">
+  <h2 className="font-heading text-foreground cursor-pointer hover:text-primary transition-colors">
+    Top Courses
+  </h2>
+</Link>
             <p className="text-muted-foreground mt-1">Explore our Popular Courses </p>
           </div>
           <button role="button" type="button" className="heading-button border-foreground hover:border-primary text-foreground hover:text-white transition-colors">
@@ -47,9 +51,6 @@ export function CategoriesSection() {
         <h3 className="font-medium text-foreground">
           {category.name}
         </h3>
-        <p className="text-sm text-muted-foreground">
-          {category.colleges} Colleges
-        </p>
       </div>
 
       <div className="w-8 h-8 rounded-full border border-primary flex items-center justify-center group-hover:bg-primary transition-colors">

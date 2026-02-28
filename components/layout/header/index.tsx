@@ -2,20 +2,22 @@
 
 import { useState } from "react"
 import Link from "next/link"
+import { usePathname } from "next/navigation"
 import { Menu, X, ChevronDown } from "lucide-react"
 import { ExamsMegaMenu } from "../header-items/exams/exams-mega-menu"
-import { CoursesMenu } from "../header-items/courses/courses-mega-menu"
 import { MobileMenu } from "../header-items/mega-menu-modal-mobile"
 import { Button } from "../../ui/button"
 
 import { LatestUpdatesMegaMenu } from "../header-items/latest-updates/latest-updates-mega-menu"
+import StudyAbroad from "@/app/home/study-abroad/page"
 
 // Navigation items - can be moved to a constants file later
 const navItems = [
-  { label: "Home", href: "/home", active: true },
+  { label: "Home", href: "/home" },
   { label: "Exams", href: "/exams", hasMegaMenu: true },
-  { label: "Courses", href: "/courses", hasMegaMenu: true },
-  { label: "Categories", href: "/categories" },
+  { label: "Courses", href: "/courses" },
+  { label: "Colleges", href: "/popular-colleges" },
+  { label: "Study Abroad", href: "/home/study-abroad" },
   { label: "Latest updates", href: "/news-blogs", hasMegaMenu: true },
   { label: "About Us", href: "/about-regional-academy" },
 ]
@@ -23,13 +25,20 @@ const navItems = [
 export function Header() {
   const [isOpen, setIsOpen] = useState(false)
   const [activeMenu, setActiveMenu] = useState<string | null>(null)
+  const pathname = usePathname()
+
+  // Check if current path matches the nav item
+  const isActive = (href: string) => {
+    if (href === "/home") {
+      return pathname === "/" || pathname === "/home"
+    }
+    return pathname?.startsWith(href)
+  }
 
   const getMegaMenu = (label: string) => {
     switch (label) {
       case "Exams":
         return <ExamsMegaMenu />
-      case "Courses":
-        return <CoursesMenu />
       case "Latest updates":
         return <LatestUpdatesMegaMenu />
       default:
@@ -60,15 +69,20 @@ export function Header() {
                   onMouseLeave={() => setActiveMenu(null)}
                 >
                   <button
-                    className={`text-base font-poppins transition-colors py-4 flex items-center gap-1 text-foreground hover-theme-primary ${activeMenu === item.label ? "text-theme-primary" : ""
+                    className={`text-base font-poppins transition-all duration-200 py-4 flex items-center gap-1 relative group ${
+                      activeMenu === item.label || isActive(item.href)
+                        ? "text-[#5b72ee] font-semibold"
+                        : "text-foreground hover:text-[#5b72ee]"
                       }`}
                     aria-expanded={activeMenu === item.label}
                     aria-haspopup="true"
                   >
                     {item.label}
                     <ChevronDown
-                      className={`h-4 w-4 transition-transform ${activeMenu === item.label ? "rotate-180" : ""}`}
+                      className={`h-4 w-4 transition-transform duration-200 ${activeMenu === item.label ? "rotate-180" : ""}`}
                     />
+                    {/* Hover underline effect */}
+                    <span className="absolute bottom-2 left-0 w-0 h-0.5 bg-[#5b72ee] transition-all duration-200 group-hover:w-full"></span>
                   </button>
 
                   {/* Mega Menu Dropdown */}
@@ -84,10 +98,15 @@ export function Header() {
               ) : (
                 <Link
                   href={item.href}
-                  className={`text-base font-poppins transition-colors py-4 block text-foreground hover-theme-primary ${item.active ? "text-theme-primary font-semibold" : ""
+                  className={`text-base font-poppins transition-all duration-200 py-4 block relative group ${
+                    isActive(item.href)
+                      ? "text-[#5b72ee] font-semibold"
+                      : "text-foreground hover:text-[#5b72ee]"
                     }`}
                 >
                   {item.label}
+                  {/* Hover underline effect */}
+                  <span className="absolute bottom-2 left-0 w-0 h-0.5 bg-[#5b72ee] transition-all duration-200 group-hover:w-full"></span>
                 </Link>
               )}
             </div>

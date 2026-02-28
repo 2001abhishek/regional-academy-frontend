@@ -39,7 +39,7 @@ export default function CoursesPage() {
               { name: "Engineering", slug: "engineering", img: "engineering-img.png" },
               { name: "Management", slug: "management", img: "management-img.png" },
               { name: "Medical", slug: "medical", img: "medical-img.png" },
-              { name: "Commerce & Banking", slug: "commerce", img: "commerce-img.png" },
+              { name: "Commerce & Banking", slug: "commerce-banking", img: "commerce-img.png" },
               { name: "Sciences", slug: "science", img: "science-img.png" },
               { name: "Arts & Humanities", slug: "arts-humanities", img: "arts-img.png" },
               { name: "Mass Communication", slug: "mass-communication", img: "mass-communication-img.png" },

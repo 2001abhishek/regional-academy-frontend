@@ -3,8 +3,7 @@
 import { useState } from "react"
 import Link from "next/link"
 import { X, ChevronDown } from "lucide-react"
-import { examCategories, popularExams } from "../exams/exams-mega-menu"
-import { courseCategories, popularCourses } from "../courses/courses-mega-menu"
+import { popularExams } from "../exams/exams-mega-menu"
 import { latestUpdates } from "../latest-updates/latest-updates-mega-menu"
 import { Button } from "@/components/ui/button"
 
@@ -27,23 +26,6 @@ export function MobileMenu({ isOpen, onClose, navItems }: MobileMenuProps) {
 
     const renderExamsContent = () => (
         <div className="pl-4 pb-4 space-y-4">
-            {/* Categories */}
-            <div>
-                <h4 className="text-sm font-semibold text-[#252641] mb-2">Categories</h4>
-                <div className="flex flex-wrap gap-2">
-                    {examCategories.slice(0, 6).map((cat) => (
-                        <Link
-                            key={cat.name}
-                            href={cat.href}
-                            onClick={onClose}
-                            className="category-pill"
-                        >
-                            {cat.name}
-                        </Link>
-                    ))}
-                </div>
-            </div>
-
             {/* Popular Exams */}
             <div>
                 <h4 className="text-sm font-semibold text-[#252641] mb-2">Popular Exams</h4>
@@ -58,50 +40,6 @@ export function MobileMenu({ isOpen, onClose, navItems }: MobileMenuProps) {
                             {exam.name}
                         </Link>
                     ))}
-                </div>
-            </div>
-        </div>
-    )
-
-    const renderCoursesContent = () => (
-        <div className="pl-4 pb-4 space-y-4">
-            {/* Categories */}
-            <div>
-                <h4 className="text-sm font-semibold text-[#252641] mb-2">Course Streams</h4>
-                <div className="flex flex-wrap gap-2">
-                    {courseCategories.slice(0, 8).map((cat) => (
-                        <Link
-                            key={cat.name}
-                            href={cat.href}
-                            onClick={onClose}
-                            className="category-pill"
-                        >
-                            {cat.name}
-                        </Link>
-                    ))}
-                </div>
-            </div>
-
-            {/* Popular Courses */}
-            <div>
-                <h4 className="text-sm font-semibold text-[#252641] mb-2">Popular Courses</h4>
-                {/* Flattening the grouped courses for mobile view or just showing top ones */}
-                {/* For mobile, let's show a simplified list or just links to categories. 
-                     Let's show a few top categories' courses. */}
-                <div className="grid grid-cols-2 gap-2">
-                    {popularCourses.slice(0, 4).flatMap(g => g.courses.slice(0, 2)).map((course) => (
-                        <Link
-                            key={course.name}
-                            href={course.href}
-                            onClick={onClose}
-                            className="mega-menu-exam-link"
-                        >
-                            {course.name}
-                        </Link>
-                    ))}
-                    <Link href="/courses" onClick={onClose} className="text-sm text-primary underline col-span-2">
-                        View All Courses
-                    </Link>
                 </div>
             </div>
         </div>
@@ -172,7 +110,6 @@ export function MobileMenu({ isOpen, onClose, navItems }: MobileMenuProps) {
                                         {activeSubMenu === item.label && (
                                             <>
                                                 {item.label === "Exams" && renderExamsContent()}
-                                                {item.label === "Courses" && renderCoursesContent()}
                                                 {item.label === "Latest updates" && renderLatestUpdatesContent()}
                                             </>
                                         )}

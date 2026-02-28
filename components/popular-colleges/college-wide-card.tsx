@@ -22,13 +22,11 @@ export interface CollegeCardData {
     description?: string
     tags?: string[]
 }
-
 interface CollegeWideCardProps {
     college: CollegeCardData
-    index: number
 }
 
-export function CollegeWideCard({ college, index }: CollegeWideCardProps) {
+export function CollegeWideCard({ college }: CollegeWideCardProps) {
     const detailLink = college.slug && college.country && college.type
         ? `/${college.country}/${college.type}/${college.slug}`
         : "#"
@@ -47,14 +45,6 @@ export function CollegeWideCard({ college, index }: CollegeWideCardProps) {
                     />
                     {/* Overlay gradient */}
                     <div className="absolute inset-0 bg-gradient-to-t md:bg-gradient-to-r from-black/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
-
-                    {/* Rank badge */}
-                    <div className="absolute top-3 left-3">
-                        <Badge className="bg-white/90 backdrop-blur-sm text-foreground shadow-md border-none font-bold text-sm px-3 py-1">
-                            #{index + 1}
-                        </Badge>
-                    </div>
-
                     {/* Download brochure button */}
                     <Button
                         size="sm"
@@ -148,10 +138,7 @@ export function CollegeWideCard({ college, index }: CollegeWideCardProps) {
                                     <ArrowRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5" />
                                 </Button>
                             </Link>
-                            <Button variant="outline" className="rounded-full px-5 hidden sm:flex cursor-pointer">
-                                Compare
-                            </Button>
-                        </div>
+                            </div>
                     </div>
                 </div>
             </div>

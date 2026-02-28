@@ -1,337 +1,287 @@
 import Image from "next/image"
-import { Metadata } from "next"
+import Link from "next/link"
+import type { Metadata } from "next"
 import {
-  ArrowRight,
+  TrendingUp,
   Globe,
-  MapPin,
-  GraduationCap,
   Briefcase,
+  DollarSign,
+  LineChart,
+  GraduationCap,
 } from "lucide-react"
-
 import { Button } from "@/components/ui/button"
-import {
-  Card,
-  CardContent,
-  CardHeader,
-  CardTitle,
-  CardDescription,
-} from "@/components/ui/card"
-import { Badge } from "@/components/ui/badge"
+import { Card, CardContent } from "@/components/ui/card"
 
 export const metadata: Metadata = {
   title: "Management | Regional Academy",
   description:
-    "Explore Management studies, career opportunities, top specializations, and best MBA colleges in India and abroad.",
+    "Explore Management courses, MBA specializations, entrance exams, and high-paying career opportunities in India and abroad.",
 }
 
-/* =========================
-   DATA
-========================= */
-
-type Specialization = {
-  title: string
-  description: string
-  image: string
-}
-
-const specializations: Specialization[] = [
+const programs = [
   {
-    title: "MBA in Finance",
-    description:
-      "Master financial planning, investment analysis, corporate finance, and wealth management.",
-    image: "/courses/management/finance.svg",
+    title: "MBA (Master of Business Administration)",
+    image: "/courses/management/mba.png",
+    salary: "₹8–30 LPA",
+    exam: "CAT / XAT / GMAT",
   },
   {
-    title: "MBA in Marketing",
-    description:
-      "Learn branding, digital marketing, consumer behavior, and strategic communication.",
-    image: "/courses/management/marketing.svg",
+    title: "BBA (Bachelor of Business Administration)",
+    image: "/courses/management/bba.png",
+    salary: "₹4–10 LPA",
+    exam: "CUET / IPMAT",
   },
   {
-    title: "MBA in Human Resource Management",
-    description:
-      "Manage talent, leadership development, organizational culture, and people analytics.",
-    image: "/courses/management/hr.svg",
+    title: "PGDM",
+    image: "/courses/management/pgdm.png",
+    salary: "₹7–25 LPA",
+    exam: "CAT / MAT / CMAT",
   },
   {
-    title: "MBA in Operations",
-    description:
-      "Optimize supply chains, logistics, production systems, and process efficiency.",
-    image: "/courses/management/operations.svg",
-  },
-  {
-    title: "MBA in International Business",
-    description:
-      "Understand global markets, international trade, and cross-border management.",
-    image: "/courses/management/international.svg",
-  },
-  {
-    title: "MBA in Business Analytics",
-    description:
-      "Use data, statistics, and AI-driven insights to make strategic business decisions.",
-    image: "/courses/management/analytics.svg",
-  },
-  {
-    title: "MBA in Entrepreneurship",
-    description:
-      "Build startups, manage innovation, and scale new business ventures.",
-    image: "/courses/management/entrepreneurship.svg",
-  },
-  {
-    title: "MBA in Banking & Insurance",
-    description:
-      "Specialize in banking operations, risk management, and financial services.",
-    image: "/courses/management/banking.svg",
+    title: "Executive MBA",
+    image: "/courses/management/executive-mba.png",
+    salary: "₹15–40 LPA",
+    exam: "GMAT / Work Experience",
   },
 ]
-
-const topCollegesIndia = [
-  "IIM Ahmedabad",
-  "IIM Bangalore",
-  "IIM Calcutta",
-  "XLRI Jamshedpur",
-  "SPJIMR Mumbai",
-  "IIM Lucknow",
-  "IIM Indore",
-  "NMIMS Mumbai",
-  "MDI Gurgaon",
-  "Symbiosis Pune",
-]
-
-const topCollegesWorld = [
-  "Harvard Business School, USA",
-  "Stanford Graduate School of Business, USA",
-  "Wharton School – University of Pennsylvania, USA",
-  "London Business School, UK",
-  "INSEAD, France / Singapore",
-  "MIT Sloan School of Management, USA",
-  "Chicago Booth School of Business, USA",
-  "HEC Paris, France",
-]
-
-/* =========================
-   PAGE
-========================= */
 
 export default function ManagementPage() {
   return (
     <main className="min-h-screen bg-background">
 
-      {/* Hero */}
-      <section className="relative py-20 md:py-32 bg-primary/5 overflow-hidden">
-        <div className="container px-4 md:px-6 mx-auto text-center max-w-3xl space-y-6">
-          <Badge
-            variant="outline"
-            className="px-4 py-1.5 text-sm border-primary/20 bg-primary/10 text-primary rounded-full"
-          >
-            Leadership & Strategy
-          </Badge>
+      {/* HERO */}
+      <section className="relative min-h-screen flex items-center justify-center text-white overflow-hidden">
 
-          <h1 className="text-4xl md:text-6xl font-heading font-bold">
-            Shaping <span className="text-primary">Business Leaders</span> of Tomorrow
+        <Image
+          src="/courses/management/management-hero.png"
+          alt="Management Students"
+          fill
+          priority
+          className="object-cover object-center"
+        />
+
+        <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/70" />
+
+        <div className="relative z-10 text-center max-w-4xl px-6">
+
+          <span className="inline-block mb-6 px-4 py-1.5 rounded-full bg-white/20 backdrop-blur-md text-sm">
+            Management 2026 Admissions
+          </span>
+
+          <h1 className="text-5xl md:text-7xl font-extrabold tracking-tight leading-[1.1] mb-6">
+            Lead the Future with{" "}
+            <span className="text-blue-400">Management</span>
           </h1>
 
-          <p className="text-lg md:text-xl text-muted-foreground">
-            Management is about leadership, strategy, and decision-making.
-            From boardrooms to startups, managers drive growth and innovation.
+          <p className="text-lg md:text-xl text-white/80 mb-10">
+            Discover top B-Schools, entrance exams, and high-paying leadership careers.
           </p>
 
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="rounded-full px-8">
-              Explore Courses <ArrowRight className="ml-2 h-4 w-4" />
+          <div className="flex flex-col sm:flex-row justify-center gap-6">
+
+            <Button className="rounded-full px-8 bg-gradient-to-r from-blue-600 to-indigo-600 text-white">
+               Explore Specializations
             </Button>
-            <Button size="lg" variant="outline" className="rounded-full px-8">
-              Get Counseling
+
+            <Button asChild className="rounded-full px-8 bg-white text-primary hover:bg-gray-200">
+              <Link href="/get-free-counselling">
+                Get Free Counseling
+              </Link>
             </Button>
+
+          </div>
+
+        </div>
+      </section>
+
+      {/* WHY MANAGEMENT */}
+      <section className="relative py-24 overflow-hidden bg-gradient-to-b from-gray-50 via-white to-gray-100">
+
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(99,102,241,0.08),transparent_60%)] pointer-events-none" />
+
+        <div className="relative container mx-auto px-4 text-center">
+
+          <h2 className="text-4xl font-bold mb-16 tracking-tight">
+            Why Choose Management?
+          </h2>
+
+          <div className="grid md:grid-cols-3 gap-10">
+
+            {[
+              {
+                icon: TrendingUp,
+                title: "High Growth Careers",
+                desc: "Management professionals drive business growth and strategy worldwide.",
+              },
+              {
+                icon: Globe,
+                title: "Global Opportunities",
+                desc: "Work in multinational companies across the globe.",
+              },
+              {
+                icon: Briefcase,
+                title: "Leadership Roles",
+                desc: "Build strong leadership, analytical, and decision-making skills.",
+              },
+            ].map((item, index) => {
+              const Icon = item.icon
+              return (
+                <div
+                  key={index}
+                  className="group relative p-10 rounded-2xl bg-white shadow-md hover:shadow-2xl transition-all duration-500 hover:-translate-y-3"
+                >
+                  <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-primary/5 to-indigo-500/10 opacity-0 group-hover:opacity-100 transition duration-500" />
+
+                  <div className="relative z-10">
+                    <Icon className="mx-auto w-12 h-12 text-primary mb-6 transition-transform duration-300 group-hover:scale-110" />
+
+                    <h3 className="text-xl font-bold mb-4">
+                      {item.title}
+                    </h3>
+
+                    <p className="text-muted-foreground leading-relaxed">
+                      {item.desc}
+                    </p>
+                  </div>
+                </div>
+              )
+            })}
+
           </div>
         </div>
       </section>
 
-      {/* About */}
-      <section className="py-16 md:py-24">
-        <div className="container px-4 md:px-6 mx-auto grid md:grid-cols-2 gap-12 items-center">
-          <div className="space-y-6">
-            <h2 className="text-3xl md:text-4xl font-heading font-bold">
-              What is Management?
-            </h2>
-            <p className="text-muted-foreground text-lg">
-              Management is the art and science of planning, organizing, leading,
-              and controlling resources to achieve organizational goals efficiently.
-            </p>
-            <p className="text-muted-foreground text-lg">
-              Modern management integrates innovation, analytics, and global strategy.
-            </p>
-          </div>
+      {/* SALARY SECTION */}
+      <section className="relative py-24 overflow-hidden bg-gradient-to-b from-gray-50 via-white to-gray-100">
 
-          <div className="relative h-[380px] rounded-2xl overflow-hidden shadow-2xl">
-            <div className="absolute inset-0 bg-gradient-to-br from-emerald-600 to-teal-900 flex items-center justify-center">
-              <Briefcase className="w-64 h-64 text-white/20" />
-              <div className="absolute inset-0 bg-black/10" />
-              <div className="relative text-white text-center">
-                <p className="text-5xl font-bold">5M+</p>
-                <p className="text-xl opacity-80">Professionals Worldwide</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      {/* Global Scope & Opportunities */}
-<section className="py-16 bg-muted/30">
-  <div className="container px-4 md:px-6 mx-auto">
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_bottom,rgba(99,102,241,0.08),transparent_60%)] pointer-events-none" />
 
-    {/* Section Heading */}
-    <div className="text-center max-w-2xl mx-auto mb-16">
-      <h2 className="text-3xl md:text-4xl font-heading font-bold mb-4">
-        Global Scope & Opportunities
-      </h2>
-      <p className="text-muted-foreground">
-        Management professionals are needed across industries, countries, and business sizes.
-      </p>
-    </div>
+        <div className="relative container mx-auto px-4 text-center">
 
-    {/* Cards */}
-    <div className="grid md:grid-cols-2 gap-8">
+          <h2 className="text-4xl font-bold mb-16 tracking-tight">
+            Management Salary Insights
+          </h2>
 
-      {/* India */}
-      <Card className="border-primary/10 shadow-lg hover:shadow-xl transition-all">
-        <CardHeader>
-          <MapPin className="w-10 h-10 text-orange-600 mb-4" />
-          <CardTitle className="text-2xl font-bold">
-            Opportunities in India
-          </CardTitle>
-          <CardDescription>
-            Corporate, Startup & Consulting Growth
-          </CardDescription>
-        </CardHeader>
+          <div className="grid md:grid-cols-3 gap-10">
 
-        <CardContent className="space-y-3 text-muted-foreground">
-          <p>High demand for MBAs in IT, Banking, Consulting, FMCG.</p>
-          <p>Strong startup ecosystem & leadership roles.</p>
-          <p>Top salaries ₹10–35 LPA from Tier-1 institutes.</p>
-        </CardContent>
-      </Card>
+            {[
+              { value: "₹6–12 LPA", label: "Average MBA in India" },
+              { value: "₹25+ LPA", label: "Top IIM Graduates" },
+              { value: "$100,000+", label: "Global MBA Salary" },
+            ].map((item, index) => (
+              <div
+                key={index}
+                className="group relative p-10 rounded-2xl bg-white shadow-md hover:shadow-2xl transition-all duration-500 hover:-translate-y-3"
+              >
+                <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-primary/5 to-indigo-500/10 opacity-0 group-hover:opacity-100 transition duration-500" />
 
-      {/* Worldwide */}
-      <Card className="border-blue-500/10 shadow-lg hover:shadow-xl transition-all">
-        <CardHeader>
-          <Globe className="w-10 h-10 text-blue-600 mb-4" />
-          <CardTitle className="text-2xl font-bold">
-            Opportunities Worldwide
-          </CardTitle>
-          <CardDescription>
-            Strategy, Consulting & Global Leadership
-          </CardDescription>
-        </CardHeader>
-
-        <CardContent className="space-y-3 text-muted-foreground">
-          <p>Strong demand in USA, UK, Europe & Middle East.</p>
-          <p>Roles in consulting, finance, analytics, leadership.</p>
-          <p>Global salaries often exceed $120,000/year.</p>
-        </CardContent>
-      </Card>
-
-    </div>
-  </div>
-</section>
-      {/* Specializations */}
-      <section className="py-20 md:py-32">
-        <div className="container px-4 md:px-6 mx-auto grid lg:grid-cols-2 gap-8">
-          {specializations.map((spec, index) => (
-            <Card
-              key={index}
-              className="flex flex-col sm:flex-row overflow-hidden hover:shadow-lg transition-all"
-            >
-              <div className="w-full sm:w-2/5 bg-muted/30 flex items-center justify-center p-6">
-                 <div className="relative w-[180px] h-[180px]">
-                  <Image
-                    src={spec.image}
-                    alt={spec.title}
-                    fill
-                    className="object-contain"
-                  />
+                <div className="relative z-10">
+                  <p className="text-4xl font-bold text-primary mb-3 transition-transform duration-300 group-hover:scale-105">
+                    {item.value}
+                  </p>
+                  <p className="text-muted-foreground leading-relaxed">
+                    {item.label}
+                  </p>
                 </div>
               </div>
+            ))}
 
-              <div className="px-6 py-8 sm:w-3/5">
-                <h3 className="text-2xl font-bold mb-3">{spec.title}</h3>
-                <p className="text-muted-foreground">{spec.description}</p>
-              </div>
-            </Card>
-          ))}
+          </div>
         </div>
       </section>
-         {/* Top Colleges */}
-<section className="relative py-24 bg-gradient-to-br from-indigo-500 via-blue-500 to-blue-600 text-white overflow-hidden">
-  <div className="absolute inset-0 bg-black/10" />
 
-  <div className="container px-4 md:px-6 mx-auto relative z-10">
-    <div className="text-center mb-16">
-      <h2 className="text-3xl md:text-5xl font-heading font-bold mb-4">
-        World-Class Education
-      </h2>
-      <p className="text-white/80 max-w-2xl mx-auto text-lg">
-        Learn from the most prestigious management institutions in India and across the globe.
-      </p>
-    </div>
-
-    <div className="grid md:grid-cols-2 gap-10">
-      {/* India */}
-      <div className="bg-white/15 backdrop-blur-xl rounded-3xl p-8 border border-white/20">
-        <div className="flex items-center gap-4 mb-8">
-          <div className="w-12 h-12 rounded-xl bg-white/20 flex items-center justify-center font-bold">
-            IN
-          </div>
-          <h3 className="text-2xl font-bold">Top Colleges in India</h3>
-        </div>
-
-        <ul className="space-y-4 text-lg">
-          {topCollegesIndia.map((college, idx) => (
-            <li key={idx} className="flex items-start gap-3">
-              <span className="mt-2 h-2 w-2 rounded-full bg-white" />
-              {college}
-            </li>
-          ))}
-        </ul>
-      </div>
-
-      {/* Worldwide */}
-      <div className="bg-white/15 backdrop-blur-xl rounded-3xl p-8 border border-white/20">
-        <div className="flex items-center gap-4 mb-8">
-          <div className="w-12 h-12 rounded-xl bg-white/20 flex items-center justify-center text-xl">
-            🌍
-          </div>
-          <h3 className="text-2xl font-bold">Top Colleges Worldwide</h3>
-        </div>
-
-        <ul className="space-y-4 text-lg">
-          {topCollegesWorld.map((college, idx) => (
-            <li key={idx} className="flex items-start gap-3">
-              <span className="mt-2 h-2 w-2 rounded-full bg-white" />
-              {college}
-            </li>
-          ))}
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-      {/* CTA */}
+      {/* PROGRAMS */}
       <section className="py-24">
-        <div className="container px-4 md:px-6 mx-auto">
-          <div className="bg-[var(--dark-blue)] rounded-3xl p-12 text-center text-white relative">
-            <GraduationCap className="absolute top-6 right-6 w-32 h-32 opacity-10" />
-            <h2 className="text-4xl font-bold mb-4">
-              Ready to Lead the Business World?
+        <div className="container mx-auto px-4">
+          <h2 className="text-4xl font-bold text-center mb-16">
+            Popular Management Programs
+          </h2>
+
+          <div className="grid md:grid-cols-2 gap-10">
+            {programs.map((program, i) => (
+              <Card key={i} className="overflow-hidden group hover:shadow-xl transition">
+
+                <div className="relative h-64 w-full overflow-hidden rounded-t-xl">
+                  <Image
+                    src={program.image}
+                    alt={program.title}
+                    fill
+                    className="object-cover transition-transform duration-500 hover:scale-105"
+                  />
+                </div>
+
+                <CardContent className="p-6 space-y-4">
+                  <h3 className="text-2xl font-bold">{program.title}</h3>
+
+                  <div className="flex gap-6 text-sm text-muted-foreground">
+                    <span>📝 {program.exam}</span>
+                    <span>💰 {program.salary}</span>
+                  </div>
+
+                  <Button variant="outline" className="mt-4">
+                    Explore {program.title.split(" ")[0]}
+                  </Button>
+                </CardContent>
+
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ENTRANCE EXAMS */}
+      <section className="relative py-24 overflow-hidden bg-gradient-to-b from-white via-gray-50 to-gray-100">
+
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(99,102,241,0.08),transparent_60%)] pointer-events-none" />
+
+        <div className="relative container mx-auto px-4 text-center">
+
+          <h2 className="text-4xl font-bold mb-16 tracking-tight">
+            Top Management Entrance Exams
+          </h2>
+
+          <div className="grid md:grid-cols-4 gap-8">
+
+            {["CAT", "XAT", "GMAT", "CMAT"].map((exam, index) => (
+              <div
+                key={index}
+                className="group relative p-10 rounded-2xl bg-white shadow-md hover:shadow-2xl transition-all duration-500 hover:-translate-y-3 cursor-pointer"
+              >
+                <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-primary/5 to-indigo-500/10 opacity-0 group-hover:opacity-100 transition duration-500" />
+
+                <div className="relative z-10">
+                  <h3 className="text-lg font-bold tracking-wide transition-transform duration-300 group-hover:scale-105">
+                    {exam}
+                  </h3>
+
+                  <div className="mt-4 h-1 w-10 bg-primary mx-auto rounded-full transition-all duration-300 group-hover:w-20" />
+                </div>
+              </div>
+            ))}
+
+          </div>
+        </div>
+      </section>
+
+      {/* FINAL CTA */}
+      <section className="py-24 bg-gray-50">
+        <div className="container mx-auto px-4">
+          <div className="relative rounded-3xl bg-gradient-to-r from-indigo-200 via-purple-200 to-indigo-300 px-8 py-20 text-center shadow-lg">
+
+            <h2 className="text-4xl font-bold text-gray-900 mb-6 tracking-tight">
+              Confused About Choosing the Right Management Course?
             </h2>
-            <p className="text-white/80 mb-8">
-              Get expert guidance for MBA admissions and career planning.
+
+            <p className="text-lg text-gray-700 max-w-2xl mx-auto mb-10 leading-relaxed">
+              Talk to our expert counselors and get personalized guidance for MBA, BBA, and other programs.
             </p>
-            <Button
-              size="lg"
-              className="bg-white text-[var(--dark-blue)] rounded-full px-10 py-6 text-lg"
-            >
-              Book Free Counseling
-            </Button>
+
+            <Link href="/get-free-counselling">
+              <button className="px-10 py-4 rounded-full bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-semibold shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300">
+                Get Free Counselling
+              </button>
+            </Link>
+
           </div>
         </div>
       </section>
