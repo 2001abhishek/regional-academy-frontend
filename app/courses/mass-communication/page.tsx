@@ -1,5 +1,6 @@
 import Image from "next/image"
 import Link from "next/link"
+import { ArrowRight } from "lucide-react"
 import { Metadata } from "next"
 import { TrendingUp, Globe, Zap } from "lucide-react"
 import { Button } from "@/components/ui/button"
@@ -170,9 +171,19 @@ export default function MassCommunicationPage() {
       {/* ================= PROGRAMS ================= */}
       <section className="py-24">
         <div className="container mx-auto px-4">
-          <h2 className="text-4xl font-bold text-center mb-16">
-            Popular Mass Communication Programs
-          </h2>
+          <div className="flex items-center justify-between mb-16">
+  <h2 className="text-4xl font-bold tracking-tight">
+    Popular Mass Communication Programs
+  </h2>
+
+  <Link
+    href="/mass-communication/programs"
+    className="flex items-center gap-2 text-primary font-semibold hover:underline transition"
+  >
+    View All
+    <ArrowRight className="w-4 h-4" />
+  </Link>
+</div>
 
           <div className="grid md:grid-cols-2 gap-10">
             {programs.map((program, i) => (

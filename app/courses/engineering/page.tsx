@@ -240,10 +240,19 @@ export default function EngineeringPage() {
       {/* SPECIALIZATIONS */}
       <section className="py-24">
         <div className="container mx-auto px-4">
-          <h2 className="text-4xl font-bold text-center mb-16">
-            Popular Engineering Branches
-          </h2>
+          <div className="flex items-center justify-between mb-16">
+  <h2 className="text-4xl font-bold tracking-tight">
+    Popular Engineering Branches
+  </h2>
 
+  <Link
+    href="/engineering/all-branches"
+    className="flex items-center gap-2 text-primary font-semibold hover:underline transition"
+  >
+    View All
+    <ArrowRight className="w-4 h-4" />
+  </Link>
+</div>
           <div className="grid md:grid-cols-2 gap-10">
             {specializations.map((spec, i) => (
               <Card key={i} className="overflow-hidden group hover:shadow-xl transition">
