@@ -42,7 +42,20 @@ const EXAMS = [
   { name: "OJEE", slug: "ojee", description: "Odisha Joint Entrance Examination for B.Pharm, MBA, MCA, M.Tech, and Lateral Entry programmes.", examDate: "May 2026", deadline: "Mar 2026", mode: "Online", state: "Odisha", grade: "Undergraduate" },
   { name: "KEAM", slug: "keam", description: "Kerala Engineering Architecture Medical Entrance Examination for professional degree courses.", examDate: "May 2026", deadline: "Apr 2026", mode: "Offline", state: "Kerala", grade: "12th Pass" },
   { name: "TANCET", slug: "tancet", description: "Tamil Nadu Common Entrance Test for MBA, MCA, and M.E/M.Tech degree programme admissions.", examDate: "Mar 2026", deadline: "Feb 2026", mode: "Offline", state: "Tamil Nadu", grade: "Undergraduate" },
+  { name: "Odisha CPET", slug: "odisha-cpet", description: "Common PG Entrance Test for admission into postgraduate courses in Odisha state universities.", examDate: "Jun 2026", deadline: "May 2026", mode: "Computer-Based Test", state: "Odisha", grade: "Postgraduate" },
+  { name: "Odisha B.Ed Entrance Exam", slug: "odisha-bed-entrance", description: "State-level entrance exam for admission into B.Ed courses in Odisha.", examDate: "Jun 2026", deadline: "May 2026", mode: "Offline", state: "Odisha", grade: "Postgraduate" },
+  { name: "BCECE", slug: "bcece", description: "Bihar Combined Entrance Competitive Examination conducted by Bihar Government for admission into Engineering, Medical and Agriculture courses.", examDate: "Jun 2026", deadline: "May 2026", mode: "Offline", state: "Bihar", grade: "Undergraduate" },
+  { name: "GUJCET", slug: "gujcet", description: "Gujarat Common Entrance Test conducted for admission into UG Engineering and Pharmacy courses in Gujarat.", examDate: "Apr 2026", deadline: "Jan 2026", mode: "Offline", state: "Gujarat", grade: "Undergraduate" },
+  { name: "REAP", slug: "reap", description: "Rajasthan Engineering Admission Process for admission into UG Engineering (B.Tech) courses in Rajasthan.", examDate: "Jul 2026", deadline: "Jun 2026", mode: "Online Counselling", state: "Rajasthan", grade: "Undergraduate" },
+  { name: "RMAT", slug: "rmat", description: "Rajasthan Management Aptitude Test conducted for admission into MBA programmes in Rajasthan (conducted in selected years).", examDate: "Varies", deadline: "Varies", mode: "Offline", state: "Rajasthan", grade: "Postgraduate" },
+  { name: "MP PPT", slug: "mp-ppt", description: "Madhya Pradesh Pre Polytechnic Test conducted for admission into diploma polytechnic engineering courses in Madhya Pradesh.", examDate: "Jun 2026", deadline: "May 2026", mode: "Offline", state: "Madhya Pradesh", grade: "Undergraduate" },
+  { name: "CUET-UG", slug: "cuet-ug", description: "Common University Entrance Test (UG) used by many Uttar Pradesh state universities for admission into undergraduate programmes.", examDate: "May 2026", deadline: "Mar 2026", mode: "Computer-Based Test", state: "Uttar Pradesh", grade: "Undergraduate" },
+  { name: "JCECE", slug: "jcece", description: "Jharkhand Combined Entrance Competitive Examination conducted for admission into UG Engineering and Agriculture courses in Jharkhand.", examDate: "May 2026", deadline: "Apr 2026", mode: "Offline", state: "Jharkhand", grade: "Undergraduate" },
+  { name: "CG PET", slug: "cg-pet", description: "Chhattisgarh Pre Engineering Test conducted for admission into UG Engineering (B.Tech) courses in Chhattisgarh.", examDate: "May 2026", deadline: "Apr 2026", mode: "Offline", state: "Chhattisgarh", grade: "Undergraduate" },
+  { name: "CG PPHT", slug: "cg-ppht", description: "Chhattisgarh Pre Pharmacy Test conducted for admission into B.Pharm and D.Pharm courses in Chhattisgarh.", examDate: "May 2026", deadline: "Apr 2026", mode: "Offline", state: "Chhattisgarh", grade: "Undergraduate" },
 ]
+
+
 
 const GRADE_COLORS: Record<string, string> = {
   "12th Pass": "bg-violet-50 text-violet-700 border-violet-100",

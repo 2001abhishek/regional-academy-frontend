@@ -10,6 +10,7 @@ import CompareColleges from "@/components/home/compare-colleges"
 import { StudentsReview } from "@/components/home/students-review"
 import { CareerPlacements } from "@/components/home/career-placements"
 import { getInstitutionsList } from "@/app/api/institutions"
+import { SponsorsSection } from "@/components/home/sponsors-section"
 
 export default function HomePage() {
     // Fetch data on the server
@@ -27,6 +28,7 @@ export default function HomePage() {
             <Subscribe />
             <AdmissionGuide />
             <StudentsReview />
+            <SponsorsSection />
             <NewsBlogs />
         </>
     )

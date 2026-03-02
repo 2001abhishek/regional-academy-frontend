@@ -35,7 +35,37 @@ export function NewsBlogs() {
       image: "/news/cat-exam.png",
       link: "/news/cat-2024-result",
     },
-  ]
+
+  // ✅ NEW ITEMS ADDED BELOW
+
+  {
+    title: "CUET UG 2026 Registration to Begin in March",
+    category: "University Entrance",
+    date: "Mar 05, 2026",
+    description:
+      "CUET UG 2026 application window expected to open in mid-March.",
+    image: "/news/cuet.png",
+    link: "/news/cuet-ug-2026",
+  },
+  {
+    title: "GATE 2026 Application Form Released by IIT Bombay",
+    category: "Engineering Entrance",
+    date: "Aug 20, 2026",
+    description:
+      "IIT Bombay opens GATE 2026 application portal. Exam scheduled for February 2026.",
+    image: "/news/gate.png",
+    link: "/news/gate-2026-registration",
+  },
+  {
+    title: "CLAT 2026 Registration Window Opens",
+    category: "Law Entrance",
+    date: "Aug 01, 2026",
+    description:
+      "Consortium of NLUs opens CLAT 2026 registration for law aspirants.",
+    image: "/news/clat.png",
+    link: "/news/clat-2026-registration",
+  },
+]
 
   return (
     <section className="py-16 md:py-24 bg-muted/40">
@@ -43,18 +73,25 @@ export function NewsBlogs() {
         {/* Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
           <div>
-            <h2 className="text-3xl md:text-4xl font-bold font-heading text-foreground mb-3">
-              Top News & Updates
-            </h2>
+           <Link href="/news">
+  <h2 className="text-3xl md:text-4xl font-bold font-heading text-foreground mb-3 cursor-pointer hover:text-primary transition-colors">
+    Top News & Updates
+  </h2>
+</Link>
             <p className="text-muted-foreground text-lg">
               Stay informed with the latest exam alerts and educational news
             </p>
           </div>
 
-          <Button variant="outline" className="hidden md:flex gap-2 group">
-            View All News
-            <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-          </Button>
+          <Link href="/news">
+  <Button
+    variant="outline"
+    className="hidden md:flex gap-2 group"
+  >
+    View All News
+    <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+  </Button>
+</Link>
         </div>
 
         {/* Cards */}

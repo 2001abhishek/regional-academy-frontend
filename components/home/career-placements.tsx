@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link"
 import { Button } from "@/components/ui/button";
 import { Target, GraduationCap, Briefcase, Rocket, ArrowRight } from "lucide-react";
 
@@ -42,9 +43,11 @@ export function CareerPlacements() {
             </p>
 
             {/* Heading */}
-            <h2 className="font-heading text-4xl md:text-5xl font-bold text-foreground mb-4">
-              Career <span className="text-primary">Placements</span>
-            </h2>
+           <Link href="/career-support">
+  <h2 className="font-heading text-4xl md:text-5xl font-bold text-foreground mb-4 hover:text-primary transition-colors duration-300 cursor-pointer">
+    Career <span className="text-primary">Placements</span>
+  </h2>
+</Link>
 
             {/* Subtitle */}
             <p className="text-muted-foreground text-lg mb-10">
@@ -84,14 +87,17 @@ export function CareerPlacements() {
 
             {/* CTA */}
             <div className="mt-12">
-              <Button
-                size="lg"
-                className="font-semibold gap-2 shadow-lg hover:shadow-xl"
-              >
-                Explore Career Support
-                <ArrowRight className="w-5 h-5" />
-              </Button>
-            </div>
+  <Button
+    asChild
+    size="lg"
+    className="font-semibold gap-2 shadow-lg hover:shadow-xl"
+  >
+    <Link href="/career-support">
+      Explore Career Support
+      <ArrowRight className="w-5 h-5" />
+    </Link>
+  </Button>
+</div>
           </div>
 
           {/* RIGHT IMAGE */}

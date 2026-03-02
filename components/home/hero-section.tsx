@@ -115,19 +115,18 @@ export function HeroSection() {
               }
             />
 
-            <a
-              href="/home/study-abroad"
-              className="flex items-center justify-center md:justify-between gap-1.5 md:gap-2 flex-1 md:flex-none md:w-[240px] px-4 py-2.5 md:px-7 md:py-4 cursor-pointer group rounded-full bg-gradient-to-r from-[var(--study-abroad-primary)] to-[var(--study-abroad-secondary)] border-[1.5px] md:border-[3px] border-white/30 shadow-lg hover:shadow-xl transition-all active:scale-95"
-            >
-              <div className="flex items-center gap-1.5 md:gap-2">
-                <svg className="w-3.5 h-3.5 md:w-5 md:h-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                </svg>
-                <span className="text-white font-semibold md:font-medium text-xs md:text-base whitespace-nowrap">Study Abroad</span>
-              </div>
-              <ArrowUpRight className="h-3.5 w-3.5 md:h-5 md:w-5 text-white group-hover:translate-x-1 group-hover:-translate-y-1 transition-transform" />
-            </a>
-          </div>
+      
+     <a
+  href="/programmes"
+  className="flex items-center justify-center md:justify-between gap-1.5 md:gap-2 flex-1 md:flex-none md:w-[240px] px-4 py-2.5 md:px-7 md:py-4 cursor-pointer group rounded-full bg-gradient-to-r from-[var(--study-abroad-primary)] to-[var(--study-abroad-secondary)] border-[1.5px] md:border-[3px] border-white/30 shadow-lg hover:shadow-xl transition-all active:scale-95"
+>
+  <span className="text-white font-semibold md:font-medium text-xs md:text-base whitespace-nowrap">
+    Programmes
+  </span>
+<ArrowUpRight
+  className="h-4 w-4 md:h-5 md:w-5 text-white transition-transform group-hover:translate-x-1 group-hover:-translate-y-1"
+/>
+</a>
         </div>
       </div>
 
@@ -145,6 +144,7 @@ export function HeroSection() {
             `}
           />
         ))}
+              </div>
       </div>
     </section>
   )

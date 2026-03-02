@@ -202,11 +202,22 @@
 
   /* Navigation Link Styles */
   .nav-link {
-    @apply text-base font-poppins transition-colors py-4 block text-[#252641] hover:text-[#5b72ee];
+    @apply text-base font-poppins transition-all duration-200 py-4 block text-[#252641] hover:text-[#5b72ee];
   }
 
   .nav-link-active {
     @apply text-[#5b72ee] font-semibold;
+  }
+
+  /* Header Navigation Hover Effects */
+  header nav a,
+  header nav button {
+    position: relative;
+  }
+
+  header nav a:hover,
+  header nav button:hover {
+    transform: translateY(-1px);
   }
 
   /* Mega Menu Styles */

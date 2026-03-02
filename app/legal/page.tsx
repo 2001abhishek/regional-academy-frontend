@@ -67,11 +67,11 @@ export default function LegalPage() {
                                     <nav className="flex flex-col space-y-3 text-sm text-muted-foreground font-poppins">
                                         <a href="#introduction" className="hover:text-primary transition-colors">1. Introduction</a>
                                         <a href="#no-authority" className="hover:text-primary transition-colors">2. No Statutory or Institutional Authority</a>
-                                        <a href="#no-guarantee" className="hover:text-primary transition-colors">3. No Admission or Outcome Guarantee</a>
+                                        <a href="#no-guarantee" className="hover:text-primary transition-colors">3. No Admission ,Placement or Outcome Guarantee</a>
                                         <a href="#informational" className="hover:text-primary transition-colors">4. Informational Purpose Only</a>
-                                        <a href="#accuracy" className="hover:text-primary transition-colors">5. Accuracy &amp; Completeness</a>
+                                        <a href="#accuracy" className="hover:text-primary transition-colors">5. Accuracy &amp; Completeness Disclaimer</a>
                                         <a href="#liability" className="hover:text-primary transition-colors">6. Limitation of Liability</a>
-                                        <a href="#third-party" className="hover:text-primary transition-colors">7. Third-Party Links</a>
+                                        <a href="#third-party" className="hover:text-primary transition-colors">7. Third-Party Links &amp; External Content </a>
                                         <a href="#user-responsibility" className="hover:text-primary transition-colors">8. User Responsibility</a>
                                         <a href="#no-waiver" className="hover:text-primary transition-colors">9. No Waiver</a>
                                         <a href="#amendments" className="hover:text-primary transition-colors">10. Amendments</a>
@@ -80,15 +80,15 @@ export default function LegalPage() {
                             </div>
 
                             {/* Main Text */}
-                            <div className="flex-1 prose prose-slate dark:prose-invert max-w-none font-poppins">
+                           <div className="flex-1 prose max-w-none font-poppins text-black dark:text-white">
                                 <div className="space-y-12">
 
                                     <section id="introduction" className="scroll-mt-24">
                                         <h2 className="text-2xl font-bold font-heading mb-4">1. Introduction</h2>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed">
                                             This Legal Disclaimer governs the use of the website https://regionalacademy.co.in (hereinafter referred to as &quot;the Website&quot;), operated by Regional Academy (hereinafter referred to as &quot;We&quot;, &quot;Us&quot;, or &quot;Our&quot;). This Disclaimer shall be read in conjunction with and as an integral part of the Website&apos;s Privacy Policy and Terms and Conditions.
                                         </p>
-                                        <p className="text-muted-foreground leading-relaxed mt-4">
+                                        <p className="text-black leading-relaxed mt-4">
                                             By accessing, browsing, or using the Website in any manner whatsoever, the User expressly acknowledges that they have read, understood, and agreed to be bound by this Legal Disclaimer. If the User does not agree with any part of this Disclaimer, the User must immediately discontinue use of the Website.
                                         </p>
                                     </section>
@@ -102,7 +102,7 @@ export default function LegalPage() {
                                             </div>
                                             <h2 className="text-2xl font-bold font-heading m-0">2. No Statutory or Institutional Authority</h2>
                                         </div>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed">
                                             The Website is a privately operated informational and guidance platform. It is not affiliated with, recognised by, or acting on behalf of any university, college, statutory authority, regulatory body, examination authority, or government institution unless expressly stated in writing. Nothing contained on the Website shall be construed as creating any partnership, agency, joint venture, or statutory relationship.
                                         </p>
                                     </section>
@@ -116,10 +116,10 @@ export default function LegalPage() {
                                             </div>
                                             <h2 className="text-2xl font-bold font-heading m-0">3. No Admission, Placement, or Outcome Guarantee</h2>
                                         </div>
-                                        <p className="text-muted-foreground leading-relaxed mb-4">
+                                        <p className="text-black leading-relaxed mb-4">
                                             The Website does not guarantee admission, enrollment, placement, scholarship, academic success, ranking, or any specific educational or career outcome. All information provided on the Website is indicative and general in nature and is subject to change without notice.
                                         </p>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed">
                                             The User expressly acknowledges that final decisions regarding admissions, eligibility, fees, counselling, examinations, and approvals are taken solely by the respective educational institutions or competent authorities, and the Website has no control over such decisions.
                                         </p>
                                     </section>
@@ -133,10 +133,10 @@ export default function LegalPage() {
                                             </div>
                                             <h2 className="text-2xl font-bold font-heading m-0">4. Informational Purpose Only</h2>
                                         </div>
-                                        <p className="text-muted-foreground leading-relaxed mb-4">
+                                        <p className="text-black leading-relaxed mb-4">
                                             All content, including text, data, graphics, listings, comparisons, and guidance available on the Website is provided strictly for general informational purposes only. The information shall not be construed as legal advice, academic advice, professional counselling, statutory advice, or authoritative guidance.
                                         </p>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed">
                                             Users are strongly advised to independently verify information directly from official sources, including university websites, regulatory bodies, and government notifications, before taking any decision.
                                         </p>
                                     </section>
@@ -150,7 +150,7 @@ export default function LegalPage() {
                                             </div>
                                             <h2 className="text-2xl font-bold font-heading m-0">5. Accuracy and Completeness Disclaimer</h2>
                                         </div>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed">
                                             While reasonable efforts are made to keep the information accurate and up to date, the Website makes no representations or warranties, express or implied, regarding the accuracy, completeness, reliability, suitability, or availability of the information contained on the Website. The Website shall not be responsible for any errors, omissions, delays, or inaccuracies in the information provided.
                                         </p>
                                     </section>
@@ -164,10 +164,10 @@ export default function LegalPage() {
                                             </div>
                                             <h2 className="text-2xl font-bold font-heading m-0">6. Limitation of Liability</h2>
                                         </div>
-                                        <p className="text-muted-foreground leading-relaxed mb-4">
+                                        <p className="text-black leading-relaxed mb-4">
                                             To the maximum extent permitted under applicable law, the Website, its owners, operators, affiliates, officers, employees, and agents shall not be liable for any direct, indirect, incidental, consequential, special, punitive, or exemplary damages arising out of or in connection with the use of, reliance upon, or inability to use the Website or its content.
                                         </p>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed">
                                             The User expressly agrees that use of the Website is entirely at their own risk and discretion.
                                         </p>
                                     </section>
@@ -181,7 +181,7 @@ export default function LegalPage() {
                                             </div>
                                             <h2 className="text-2xl font-bold font-heading m-0">7. Third-Party Links and External Content</h2>
                                         </div>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed">
                                             The Website may contain links to third-party websites, advertisements, or external resources for informational convenience. The Website does not control, endorse, or assume responsibility for the content, accuracy, legality, privacy practices, or availability of such external websites. Accessing third-party links shall be solely at the User&apos;s own risk.
                                         </p>
                                     </section>
@@ -195,7 +195,7 @@ export default function LegalPage() {
                                             </div>
                                             <h2 className="text-2xl font-bold font-heading m-0">8. User Responsibility</h2>
                                         </div>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed">
                                             The User is solely responsible for evaluating the accuracy, usefulness, and suitability of any information available on the Website. Any action taken by the User based on the information provided on the Website shall be strictly at the User&apos;s own discretion and risk.
                                         </p>
                                     </section>
@@ -209,7 +209,7 @@ export default function LegalPage() {
                                             </div>
                                             <h2 className="text-2xl font-bold font-heading m-0">9. No Waiver</h2>
                                         </div>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed">
                                             Failure or delay by the Website to enforce any right or provision under this Disclaimer shall not constitute a waiver of such right or provision.
                                         </p>
                                     </section>
@@ -218,13 +218,13 @@ export default function LegalPage() {
 
                                     <section id="amendments" className="scroll-mt-24">
                                         <h2 className="text-2xl font-bold font-heading mb-4">10. Amendments</h2>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed">
                                             The Website reserves the right to amend, modify, or update this Legal Disclaimer at any time without prior notice. Continued use of the Website after such amendment shall constitute deemed acceptance of the revised Disclaimer.
                                         </p>
                                     </section>
 
                                     <div className="bg-muted/50 p-6 rounded-xl border border-border mt-8">
-                                        <p className="text-sm text-center text-muted-foreground">
+                                        <p className="text-sm text-center text-black leading-relaxed">
                                             If you have any questions regarding this Legal Disclaimer, please contact us at <a href="mailto:support@regionalacademy.in" className="text-primary hover:underline">support@regionalacademy.in</a>.
                                         </p>
                                     </div>

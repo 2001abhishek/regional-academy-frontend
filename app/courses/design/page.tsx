@@ -1,344 +1,259 @@
-import { Metadata } from "next"
 import Image from "next/image"
-
-import {
-  ArrowRight,
-  Globe,
-  MapPin,
-  GraduationCap,
-  PenTool,
-  Palette,
-  LayoutGrid,
-  Box,
-  Shirt,
-  Monitor,
-  Camera
-} from "lucide-react"
-
+import Link from "next/link"
+import { Metadata } from "next"
+import { TrendingUp, Globe, Zap } from "lucide-react"
 import { Button } from "@/components/ui/button"
-import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card"
-import { Badge } from "@/components/ui/badge"
 
 export const metadata: Metadata = {
   title: "Design | Regional Academy",
   description:
-    "Explore Design courses, career opportunities, specializations, and top design colleges in India and abroad.",
+    "Explore Design courses, top specializations, entrance exams, and creative career opportunities in India and abroad.",
 }
-const specializations = [
-  {
-    title: "Graphic Design",
-    description:
-      "Visual communication, branding, typography, and digital creatives.",
-    icon: "/courses/design/graphic-design.svg",
-  },
-  {
-    title: "UI / UX Design",
-    description:
-      "User experience design, interfaces, interaction, and usability.",
-    icon: "/courses/design/ui-ux-design.svg",
-  },
+
+const programs = [
   {
     title: "Fashion Design",
-    description:
-      "Clothing design, textiles, styling, and fashion technology.",
-    icon: "/courses/design/fashion-design.svg",
+    image: "/courses/design/fashion-design.png",
+    salary: "₹4–12 LPA",
+    exam: "NIFT / UCEED",
   },
   {
     title: "Interior Design",
-    description:
-      "Residential and commercial space planning and aesthetics.",
-    icon: "/courses/design/interior-design.svg",
+    image: "/courses/design/interior-design.png",
+    salary: "₹5–15 LPA",
+    exam: "NID / CEED",
   },
   {
-    title: "Product Design",
-    description:
-      "Designing consumer products with usability and innovation.",
-    icon: "/courses/design/product-design.svg",
+    title: "Graphic Design",
+    image: "/courses/design/graphic-design.png",
+    salary: "₹4–10 LPA",
+    exam: "Private University Tests",
   },
   {
-    title: "Animation & Multimedia",
-    description:
-      "2D/3D animation, visual effects, and digital storytelling.",
-    icon: "/courses/design/animation-multimedia.svg",
-  },
-  {
-    title: "Photography",
-    description:
-      "Commercial, fashion, and creative photography.",
-    icon: "/courses/design/photography.svg",
-  },
-  {
-    title: "Visual Communication",
-    description:
-      "Creative storytelling through visuals and media.",
-    icon: "/courses/design/visual-communication.svg",
+    title: "UX/UI Design",
+    image: "/courses/design/ui-ux.png",
+    salary: "₹6–20 LPA",
+    exam: "Portfolio / Entrance Test",
   },
 ]
-
 
 export default function DesignPage() {
   return (
     <main className="min-h-screen bg-background">
 
-      {/* Hero Section */}
-      <section className="relative py-20 md:py-32 overflow-hidden bg-primary/5">
-        <div className="absolute inset-0 bg-grid-black/[0.02] -z-10" />
-        <div className="container px-4 md:px-6 mx-auto">
-          <div className="flex flex-col items-center text-center max-w-3xl mx-auto space-y-6">
-            <Badge
-              variant="outline"
-              className="px-4 py-1.5 text-sm border-primary/20 bg-primary/10 text-primary rounded-full"
-            >
-              Creativity • Innovation • Aesthetics
-            </Badge>
+      {/* ================= HERO ================= */}
+      <section className="relative min-h-screen flex items-center justify-center text-white overflow-hidden">
 
-            <h1 className="text-4xl md:text-6xl font-heading font-bold tracking-tight text-foreground">
-              Shaping <span className="text-primary">Design Thinkers</span> of Tomorrow
-            </h1>
+        <Image
+          src="/courses/design/design-hero.png"
+          alt="Design Students Working on Creative Projects"
+          fill
+          priority
+          className="object-cover object-center"
+        />
 
-            <p className="text-lg md:text-xl text-muted-foreground leading-relaxed">
-              Design blends creativity, technology, and problem-solving to create
-              meaningful products, experiences, and visuals.
-            </p>
+        <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/70" />
 
-            <div className="flex flex-col sm:flex-row gap-4 pt-4">
-              <Button size="lg" className="rounded-full px-8">
-                Explore Courses <ArrowRight className="ml-2 h-4 w-4" />
-              </Button>
-              <Button size="lg" variant="outline" className="rounded-full px-8">
-                Get Counseling
-              </Button>
-            </div>
+        <div className="relative z-10 text-center max-w-4xl px-6">
+
+          <span className="inline-block mb-6 px-4 py-1.5 rounded-full bg-white/20 backdrop-blur-md text-sm">
+            Design 2026 Admissions
+          </span>
+
+          <h1 className="text-5xl md:text-7xl font-extrabold tracking-tight leading-[1.1] mb-6">
+            Create the Future with{" "}
+            <span className="text-blue-400">Design</span>
+          </h1>
+
+          <p className="text-lg md:text-xl text-white/80 mb-10">
+            Explore creative careers, top institutes, and global design opportunities.
+          </p>
+
+          <div className="flex flex-col sm:flex-row justify-center gap-6">
+            <Button className="rounded-full px-8 bg-gradient-to-r from-blue-600 to-indigo-600 text-white">
+              Explore Specializations
+            </Button>
+
+            <Button asChild className="rounded-full px-8 bg-white text-primary hover:bg-gray-200">
+              <Link href="/get-free-counselling">
+                Get Free Counseling
+              </Link>
+            </Button>
           </div>
         </div>
       </section>
 
-      {/* About Design */}
-      <section className="py-16 md:py-24">
-        <div className="container px-4 md:px-6 mx-auto">
-          <div className="grid md:grid-cols-2 gap-12 items-center">
-            <div className="space-y-6">
-              <h2 className="text-3xl md:text-4xl font-heading font-bold">
-                What is Design?
-              </h2>
+      {/* ================= WHY CHOOSE DESIGN ================= */}
+      <section className="relative py-24 overflow-hidden bg-gradient-to-b from-gray-50 via-white to-gray-100">
 
-              <div className="space-y-4 text-muted-foreground text-lg leading-relaxed">
-                <p>
-                  Design is the process of creating solutions that balance
-                  aesthetics, functionality, and user experience.
-                </p>
-                <p>
-                  Modern design spans digital products, fashion, interiors,
-                  media, branding, and emerging creative technologies.
-                </p>
-              </div>
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(99,102,241,0.08),transparent_60%)] pointer-events-none" />
 
-              <div className="flex gap-4 pt-2">
-                <div className="flex items-center gap-2 text-sm font-medium">
-                  <div className="h-2 w-2 rounded-full bg-primary" />
-                  Creativity
-                </div>
-                <div className="flex items-center gap-2 text-sm font-medium">
-                  <div className="h-2 w-2 rounded-full bg-primary" />
-                  Innovation
-                </div>
-                <div className="flex items-center gap-2 text-sm font-medium">
-                  <div className="h-2 w-2 rounded-full bg-primary" />
-                  User Experience
-                </div>
-              </div>
-            </div>
+        <div className="relative container mx-auto px-4 text-center">
+          <h2 className="text-4xl font-bold mb-16 tracking-tight">
+            Why Choose Design?
+          </h2>
 
-            <div className="relative h-[400px] w-full rounded-2xl overflow-hidden bg-muted shadow-2xl skew-y-1">
-              <div className="absolute inset-0 bg-gradient-to-br from-fuchsia-600 to-indigo-900 flex items-center justify-center p-8">
-                <Palette className="text-white/20 w-64 h-64" />
-                <div className="absolute inset-0 bg-black/10 backdrop-blur-[1px]" />
-                <div className="relative z-10 text-white text-center">
-                  <p className="text-5xl font-bold">2M+</p>
-                  <p className="text-xl opacity-80">Design Professionals Worldwide</p>
-                </div>
-              </div>
-            </div>
+          <div className="grid md:grid-cols-3 gap-10">
 
-          </div>
-        </div>
-      </section>
-
-      {/* Scope & Opportunities */}
-      <section className="py-16 bg-muted/30">
-        <div className="container px-4 md:px-6 mx-auto">
-          <div className="text-center max-w-2xl mx-auto mb-16">
-            <h2 className="text-3xl md:text-4xl font-heading font-bold mb-4">
-              Global Scope & Opportunities
-            </h2>
-            <p className="text-muted-foreground">
-              Designers are in demand across industries, from startups to global brands.
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-2 gap-8">
-            <Card className="border-primary/10 shadow-lg hover:shadow-xl transition-all">
-              <CardHeader>
-                <MapPin className="w-10 h-10 text-orange-600 mb-4" />
-                <CardTitle className="text-2xl font-bold">
-                  Opportunities in India
-                </CardTitle>
-                <CardDescription>
-                  Creative, Digital & Fashion Industries
-                </CardDescription>
-              </CardHeader>
-              <CardContent className="space-y-3 text-muted-foreground">
-                <p>Design studios, startups, media & fashion houses.</p>
-                <p>UI/UX, branding, animation, and advertising.</p>
-              </CardContent>
-            </Card>
-
-            <Card className="border-blue-500/10 shadow-lg hover:shadow-xl transition-all">
-              <CardHeader>
-                <Globe className="w-10 h-10 text-blue-600 mb-4" />
-                <CardTitle className="text-2xl font-bold">
-                  Opportunities Worldwide
-                </CardTitle>
-                <CardDescription>
-                  Global Design & Tech Companies
-                </CardDescription>
-              </CardHeader>
-              <CardContent className="space-y-3 text-muted-foreground">
-                <p>Global brands, tech firms, animation studios.</p>
-                <p>High demand for UX/UI & product designers.</p>
-              </CardContent>
-            </Card>
-          </div>
-        </div>
-      </section>
-            {/* Specializations */}
-           <section className="py-20 md:py-32">
-             <div className="container px-4 md:px-6 mx-auto">
-               <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-                 {specializations.map((spec, index) => (
-                   <Card
-                     key={index}
-                     className="group flex flex-col sm:flex-row overflow-hidden hover:shadow-lg transition-all"
-                   >
-                     {/* Image */}
-                     <div className="w-full sm:w-2/5 bg-muted/30 flex items-center justify-center p-6">
-                       <div className="relative w-60 h-60">
-                         <Image
-                           src={spec.icon}
-                           alt={spec.title}
-                           fill
-                           className="object-contain"
-                         />
-                       </div>
-                     </div>
-           
-                     {/* Text */}
-                     <div className="px-6 py-8 sm:w-3/5">
-                       <h3 className="text-2xl font-bold mb-3">
-                         {spec.title}
-                       </h3>
-                       <p className="text-muted-foreground">
-                         {spec.description}
-                       </p>
-                     </div>
-                   </Card>
-                 ))}
-               </div>
-             </div>
-           </section>
-
-      {/* Top Colleges */}
-      <section className="py-20 bg-primary text-primary-foreground relative overflow-hidden">
-        <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center opacity-10 mix-blend-overlay" />
-
-        <div className="container px-4 md:px-6 mx-auto relative z-10">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-5xl font-heading font-bold mb-6">
-              World-Class Education
-            </h2>
-            <p className="text-primary-foreground/80 max-w-2xl mx-auto text-lg">
-              Study Design at leading institutions fostering creativity and innovation.
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-2 gap-12 lg:gap-24">
-
-            {/* India */}
-            <div className="bg-white/10 backdrop-blur-md rounded-2xl p-8 border border-white/20">
-              <div className="flex items-center gap-3 mb-8">
-                <div className="p-3 bg-white/20 rounded-lg">
-                  <span className="text-2xl">🇮🇳</span>
-                </div>
-                <h3 className="text-2xl font-bold">Top Colleges in India</h3>
-              </div>
-
-              <ul className="grid gap-3">
-                {[
-                  "National Institute of Design (NID)",
-                  "NIFT – National Institute of Fashion Technology",
-                  "IIT Bombay – IDC School of Design",
-                  "Srishti Institute of Art, Design & Technology",
-                  "MIT Institute of Design, Pune",
-                ].map((college, idx) => (
-                  <li key={idx} className="flex items-center gap-3 text-lg font-medium">
-                    <div className="h-1.5 w-1.5 rounded-full bg-white/80" />
-                    {college}
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            {/* World */}
-            <div className="bg-white/10 backdrop-blur-md rounded-2xl p-8 border border-white/20">
-              <div className="flex items-center gap-3 mb-8">
-                <div className="p-3 bg-white/20 rounded-lg">
-                  <span className="text-2xl">🌍</span>
-                </div>
-                <h3 className="text-2xl font-bold">Top Colleges Worldwide</h3>
-              </div>
-
-              <ul className="grid gap-3">
-                {[
-                  "Rhode Island School of Design (RISD), USA",
-                  "Parsons School of Design, USA",
-                  "Royal College of Art, UK",
-                  "Savannah College of Art & Design (SCAD), USA",
-                  "Politecnico di Milano, Italy",
-                ].map((college, idx) => (
-                  <li key={idx} className="flex items-center gap-3 text-lg font-medium">
-                    <div className="h-1.5 w-1.5 rounded-full bg-white/80" />
-                    {college}
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-          </div>
-        </div>
-      </section>
-
-      {/* CTA */}
-      <section className="py-24">
-        <div className="container px-4 md:px-6 mx-auto">
-          <div className="bg-[var(--dark-blue)] rounded-3xl p-12 md:p-16 text-center text-white relative overflow-hidden">
-            <div className="absolute top-0 right-0 p-16 opacity-10">
-              <GraduationCap className="w-64 h-64" />
-            </div>
-
-            <div className="relative z-10 max-w-3xl mx-auto space-y-8">
-              <h2 className="text-3xl md:text-5xl font-bold font-heading">
-                Ready to Design Your Creative Career?
-              </h2>
-              <p className="text-lg md:text-xl text-white/80">
-                Get expert guidance on Design colleges and career paths.
-              </p>
-              <Button
-                size="lg"
-                className="bg-white text-[var(--dark-blue)] hover:bg-gray-100 font-bold px-8 py-6 text-lg rounded-full"
+            {[
+              {
+                icon: TrendingUp,
+                title: "High Demand Industry",
+                desc: "Creative professionals are in demand across fashion, tech, media & branding.",
+              },
+              {
+                icon: Globe,
+                title: "Global Creative Scope",
+                desc: "Opportunities in global design studios, startups & MNCs.",
+              },
+              {
+                icon: Zap,
+                title: "Innovation & Creativity",
+                desc: "Turn ideas into impactful designs that shape industries.",
+              },
+            ].map((item, index) => (
+              <div
+                key={index}
+                className="group relative p-10 rounded-2xl bg-white shadow-md hover:shadow-2xl transition-all duration-500 hover:-translate-y-3"
               >
-                Book Free Counseling
-              </Button>
-            </div>
+                <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-primary/5 to-indigo-500/10 opacity-0 group-hover:opacity-100 transition duration-500" />
+                <div className="relative z-10">
+                  <item.icon className="mx-auto w-12 h-12 text-primary mb-6 transition-transform duration-300 group-hover:scale-110" />
+                  <h3 className="text-xl font-bold mb-4">{item.title}</h3>
+                  <p className="text-muted-foreground leading-relaxed">
+                    {item.desc}
+                  </p>
+                </div>
+              </div>
+            ))}
+
+          </div>
+        </div>
+      </section>
+
+      {/* ================= SALARY SECTION ================= */}
+      <section className="relative py-24 overflow-hidden bg-gradient-to-b from-gray-50 via-white to-gray-100">
+
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_bottom,rgba(99,102,241,0.08),transparent_60%)] pointer-events-none" />
+
+        <div className="relative container mx-auto px-4 text-center">
+          <h2 className="text-4xl font-bold mb-16 tracking-tight">
+            Design Salary Insights
+          </h2>
+
+          <div className="grid md:grid-cols-3 gap-10">
+
+            {[
+              { value: "₹4–10 LPA", label: "Average Designer in India" },
+              { value: "₹20+ LPA", label: "Experienced Designers" },
+              { value: "$85,000+", label: "Global Average Salary" },
+            ].map((item, i) => (
+              <div
+                key={i}
+                className="group relative p-10 rounded-2xl bg-white shadow-md hover:shadow-2xl transition-all duration-500 hover:-translate-y-3"
+              >
+                <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-primary/5 to-indigo-500/10 opacity-0 group-hover:opacity-100 transition duration-500" />
+                <div className="relative z-10">
+                  <p className="text-4xl font-bold text-primary mb-3 group-hover:scale-105 transition">
+                    {item.value}
+                  </p>
+                  <p className="text-muted-foreground">{item.label}</p>
+                </div>
+              </div>
+            ))}
+
+          </div>
+        </div>
+      </section>
+
+      {/* ================= PROGRAMS ================= */}
+      <section className="py-24">
+        <div className="container mx-auto px-4">
+          <h2 className="text-4xl font-bold text-center mb-16">
+            Popular Design Programs
+          </h2>
+
+          <div className="grid md:grid-cols-2 gap-10">
+            {programs.map((program, i) => (
+              <div key={i} className="group overflow-hidden rounded-2xl bg-white shadow-md hover:shadow-xl transition">
+
+                <div className="relative h-64 w-full overflow-hidden">
+                  <Image
+                    src={program.image}
+                    alt={program.title}
+                    fill
+                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                </div>
+
+                <div className="p-6 space-y-4">
+                  <h3 className="text-2xl font-bold">{program.title}</h3>
+
+                  <div className="flex gap-6 text-sm text-muted-foreground">
+                    <span>📝 {program.exam}</span>
+                    <span>💰 {program.salary}</span>
+                    <span>⏳ 4 Years</span>
+                  </div>
+
+                  <Button variant="outline" className="mt-4">
+                    Explore {program.title.split(" ")[0]}
+                  </Button>
+                </div>
+
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ================= ENTRANCE EXAMS ================= */}
+      <section className="relative py-24 overflow-hidden bg-gradient-to-b from-white via-gray-50 to-gray-100">
+
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(99,102,241,0.08),transparent_60%)] pointer-events-none" />
+
+        <div className="relative container mx-auto px-4 text-center">
+          <h2 className="text-4xl font-bold mb-16 tracking-tight">
+            Top Design Entrance Exams
+          </h2>
+
+          <div className="grid md:grid-cols-4 gap-8">
+            {["NIFT", "NID", "UCEED", "CEED"].map((exam, i) => (
+              <div
+                key={i}
+                className="group relative p-10 rounded-2xl bg-white shadow-md hover:shadow-2xl transition-all duration-500 hover:-translate-y-3 cursor-pointer"
+              >
+                <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-primary/5 to-indigo-500/10 opacity-0 group-hover:opacity-100 transition duration-500" />
+                <div className="relative z-10">
+                  <h3 className="text-lg font-bold tracking-wide group-hover:scale-105 transition">
+                    {exam}
+                  </h3>
+                  <div className="mt-4 h-1 w-10 bg-primary mx-auto rounded-full group-hover:w-20 transition-all duration-300" />
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ================= FINAL CTA ================= */}
+      <section className="py-24 bg-gray-50">
+        <div className="container mx-auto px-4">
+          <div className="relative rounded-3xl bg-gradient-to-r from-indigo-200 via-purple-200 to-indigo-300 px-8 py-20 text-center shadow-lg">
+
+            <h2 className="text-4xl font-bold text-gray-900 mb-6 tracking-tight">
+              Confused About Choosing the Right Design Course?
+            </h2>
+
+            <p className="text-lg text-gray-700 max-w-2xl mx-auto mb-10 leading-relaxed">
+              Talk to our expert counselors and get personalized admission guidance tailored to your creative goals.
+            </p>
+
+            <Link href="/get-free-counselling">
+              <button className="px-10 py-4 rounded-full bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-semibold shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300">
+                Get Free Counselling
+              </button>
+            </Link>
+
           </div>
         </div>
       </section>
