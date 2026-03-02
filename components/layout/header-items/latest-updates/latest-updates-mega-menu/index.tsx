@@ -31,6 +31,7 @@ export const latestUpdates = [
     },
     {
       title: "CUET UG 2026 Registration to Begin in March",
+      category: "Exam Alerts",
       link: "/news/cuet-ug-2026",
       date: "Mar 05, 2026",
       description:
@@ -39,6 +40,7 @@ export const latestUpdates = [
     },
       {
       title: "GATE 2026 Application Form Released by IIT Bombay",
+      category: "Exam Alerts",
       link: "/news/gate-2026-registration",
       date: "Aug 20, 2026",
       description:
@@ -47,6 +49,7 @@ export const latestUpdates = [
     },
     {
       title: "CLAT 2026 Registration Window Opens",
+      category: "Exam Alerts",
       link: "/news/clat-2026-registration",
       date: "Aug 01, 2026",
       description:
