@@ -14,12 +14,12 @@ import dynamic from "next/dynamic"
 
 const OFFICE_LOCATIONS = [
     {
-        id: "noida",
-        label: "Noida, Uttar Pradesh",
+        id: "bhubaneswar",
+        label: "Bhubaneswar, Odisha",
         name: "Headquarters",
-        address: "123 Education Lane, Knowledge Park III, Greater Noida, Uttar Pradesh 201306, India",
-        lat: 28.4792,
-        lng: 77.4845,
+        address: "613/5636, Shining Villa, 1st Floor Jagamara, Bhubaneswar, Odisha 751030, India",
+        lat: 20.2376,
+        lng: 85.7740,
         phone: "+91 98765 43210",
         altPhone: "+91 12345 67890",
         email: "admissions@regionalacademy.com",
@@ -140,7 +140,7 @@ function ContactItem({ icon: Icon, title, children }: { icon: any, title: string
 }
 
 export default function GetFreeCounsellingPage() {
-    const [selectedLocId, setSelectedLocId] = useState("noida")
+    const [selectedLocId, setSelectedLocId] = useState("bhubaneswar")
     const currentLocation = OFFICE_LOCATIONS.find(l => l.id === selectedLocId) || OFFICE_LOCATIONS[0]
 
     return (
