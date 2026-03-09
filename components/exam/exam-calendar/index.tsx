@@ -53,10 +53,10 @@ const EXAMS = [
   { name: "JCECE", slug: "jcece", description: "Jharkhand Combined Entrance Competitive Examination conducted for admission into UG Engineering and Agriculture courses in Jharkhand.", examDate: "May 2026", deadline: "Apr 2026", mode: "Offline", state: "Jharkhand", grade: "Undergraduate" },
   { name: "CG PET", slug: "cg-pet", description: "Chhattisgarh Pre Engineering Test conducted for admission into UG Engineering (B.Tech) courses in Chhattisgarh.", examDate: "May 2026", deadline: "Apr 2026", mode: "Offline", state: "Chhattisgarh", grade: "Undergraduate" },
   { name: "CG PPHT", slug: "cg-ppht", description: "Chhattisgarh Pre Pharmacy Test conducted for admission into B.Pharm and D.Pharm courses in Chhattisgarh.", examDate: "May 2026", deadline: "Apr 2026", mode: "Offline", state: "Chhattisgarh", grade: "Undergraduate" },
+  {
+  name: "OUAT", slug: "ouat", description: "Odisha University of Agriculture and Technology Entrance Exam conducted for admission into UG courses in agriculture, horticulture, forestry, agricultural engineering, and related fields in Odisha.", examDate: "June 2026",deadline: "Apr 2026",mode: "Online",state: "Odisha",grade: "Undergraduate"
+}
 ]
-
-
-
 const GRADE_COLORS: Record<string, string> = {
   "12th Pass": "bg-violet-50 text-violet-700 border-violet-100",
   "Undergraduate": "bg-sky-50 text-sky-700 border-sky-100",
