@@ -1,5 +1,5 @@
 "use client"
-
+import { useSearchParams } from "next/navigation"
 import { EnquiryFormContent } from "@/components/enquiry-form"
 import { MapPin, Phone, Mail, Clock } from "lucide-react"
 import { useState } from "react"
@@ -14,15 +14,26 @@ import dynamic from "next/dynamic"
 
 const OFFICE_LOCATIONS = [
     {
-        id: "bhubaneswar",
-        label: "Bhubaneswar, Odisha",
-        name: "Headquarters",
-        address: "613/5636, Shining Villa, 1st Floor Jagamara, Bhubaneswar, Odisha 751030, India",
-        lat: 20.2376,
-        lng: 85.7740,
-        phone: "+91 98765 43210",
-        altPhone: "+91 12345 67890",
-        email: "admissions@regionalacademy.com",
+  id: "bhubaneswar",
+  label: "Bhubaneswar, Odisha",
+  name: "Regional Academy Headquarters – Bhubaneswar",
+  address: "613/5636, Shining Villa, 1st Floor, Jagamara, Bhubaneswar, Odisha 751030, India",
+  lat: 20.2599,
+  lng: 85.8040,
+  phone: "06743586108",
+  altPhone: "",
+  email: "regionalacademyedu@gmail.com"
+},
+    {
+        id: "noida",
+        label: "Noida, Uttar Pradesh",
+        name: "Regional Center - Uttar Pradesh",
+        address: "123 Education Lane, Knowledge Park III, Greater Noida, Uttar Pradesh 201306, India",
+        lat: 28.4792,
+        lng: 77.4845,
+        phone: "06743586108",
+        altPhone: "",
+        email: "regionalacademyedu@gmail.com",
     },
     {
         id: "mumbai",
@@ -31,9 +42,9 @@ const OFFICE_LOCATIONS = [
         address: "",
         lat: 19.0760,
         lng: 72.8777,
-        phone: "+91 98765 43211",
-        altPhone: "+91 12345 67891",
-        email: "mumbai@regionalacademy.com",
+        phone: "06743586108",
+        altPhone: "",
+        email: "regionalacademyedu@gmail.com",
     },
     {
         id: "visakhapatnam",
@@ -42,9 +53,9 @@ const OFFICE_LOCATIONS = [
         address: "",
         lat: 17.6868,
         lng: 83.2185,
-        phone: "+91 98765 43212",
-        altPhone: "+91 12345 67892",
-        email: "vizag@regionalacademy.com",
+        phone: "06743586108",
+        altPhone: "",
+        email: "regionalacademyedu@gmail.com",
     },
     {
         id: "delhi",
@@ -53,9 +64,9 @@ const OFFICE_LOCATIONS = [
         address: "",
         lat: 28.6139,
         lng: 77.2090,
-        phone: "+91 98765 43213",
-        altPhone: "+91 12345 67893",
-        email: "delhi@regionalacademy.com",
+        phone: "06743586108",
+        altPhone: "",
+        email: "regionalacademyedu@gmail.com",
     },
     {
         id: "patna",
@@ -64,9 +75,9 @@ const OFFICE_LOCATIONS = [
         address: "",
         lat: 25.5941,
         lng: 85.1376,
-        phone: "+91 98765 43214",
-        altPhone: "+91 12345 67894",
-        email: "patna@regionalacademy.com",
+        phone: "06743586108",
+        altPhone: "",
+        email: "regionalacademyedu@gmail.com",
     },
     {
         id: "ranchi",
@@ -75,9 +86,9 @@ const OFFICE_LOCATIONS = [
         address: "",
         lat: 23.3441,
         lng: 85.3096,
-        phone: "+91 98765 43215",
-        altPhone: "+91 12345 67895",
-        email: "ranchi@regionalacademy.com",
+        phone: "06743586108",
+        altPhone: "",
+        email: "regionalacademyedu@gmail.com",
     },
     {
         id: "jaipur",
@@ -86,9 +97,9 @@ const OFFICE_LOCATIONS = [
         address: "",
         lat: 26.9124,
         lng: 75.7873,
-        phone: "+91 98765 43216",
-        altPhone: "+91 12345 67896",
-        email: "jaipur@regionalacademy.com",
+        phone: "06743586108",
+        altPhone: "",
+        email: "regionalacademyedu@gmail.com",
     },
     {
         id: "kolkata",
@@ -97,9 +108,9 @@ const OFFICE_LOCATIONS = [
         address: "",
         lat: 22.5726,
         lng: 88.3639,
-        phone: "+91 98765 43217",
-        altPhone: "+91 12345 67897",
-        email: "kolkata@regionalacademy.com",
+        phone: "06743586108",
+        altPhone: "",
+        email: "regionalacademyedu@gmail.com",
     },
     {
         id: "chennai",
@@ -108,9 +119,9 @@ const OFFICE_LOCATIONS = [
         address: "",
         lat: 13.0827,
         lng: 80.2707,
-        phone: "+91 98765 43218",
-        altPhone: "+91 12345 67898",
-        email: "chennai@regionalacademy.com",
+        phone: "06743586108",
+        altPhone: "",
+        email: "regionalacademyedu@gmail.com",
     }
 ]
 
@@ -140,7 +151,10 @@ function ContactItem({ icon: Icon, title, children }: { icon: any, title: string
 }
 
 export default function GetFreeCounsellingPage() {
-    const [selectedLocId, setSelectedLocId] = useState("bhubaneswar")
+   const searchParams = useSearchParams()
+const loc = searchParams.get("loc") || "bhubaneswar"
+
+const [selectedLocId, setSelectedLocId] = useState(loc)
     const currentLocation = OFFICE_LOCATIONS.find(l => l.id === selectedLocId) || OFFICE_LOCATIONS[0]
 
     return (
@@ -206,7 +220,6 @@ export default function GetFreeCounsellingPage() {
 
                                     <ContactItem icon={Mail} title="Email">
                                         <p className="text-muted-foreground text-sm md:text-base">{currentLocation.email}</p>
-                                        <p className="text-muted-foreground text-sm md:text-base">support@regionalacademy.com</p>
                                     </ContactItem>
 
                                     <ContactItem icon={Clock} title="Working Hours">

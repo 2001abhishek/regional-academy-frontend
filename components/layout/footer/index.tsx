@@ -3,16 +3,15 @@ import Image from "next/image"
 import { MapPin, Shield, FileText, Scale } from "lucide-react"
 
 const regionalCenters = [
-  { location: "Mumbai, Maharashtra", region: "Regional Center - West" },
-  { location: "Visakhapatnam, Andhra Pradesh", region: "Regional Center - South East" },
-  { location: "Delhi", region: "Regional Center - North" },
-  { location: "Patna, Bihar", region: "Regional Center - East" },
-  { location: "Ranchi, Jharkhand", region: "Regional Center - Jharkhand" },
-  { location: "Jaipur, Rajasthan", region: "Regional Center - Rajasthan" },
-  { location: "Kolkata, West Bengal", region: "Regional Center - East" },
-  { location: "Chennai, Tamil Nadu", region: "Regional Center - South" },
+  { location: "Mumbai, Maharashtra", region: "Regional Center - West", slug: "mumbai" },
+  { location: "Visakhapatnam, Andhra Pradesh", region: "Regional Center - South East", slug: "visakhapatnam" },
+  { location: "Delhi", region: "Regional Center - North", slug: "delhi" },
+  { location: "Patna, Bihar", region: "Regional Center - East", slug: "patna" },
+  { location: "Ranchi, Jharkhand", region: "Regional Center - Jharkhand", slug: "ranchi" },
+  { location: "Jaipur, Rajasthan", region: "Regional Center - Rajasthan", slug: "jaipur" },
+  { location: "Kolkata, West Bengal", region: "Regional Center - East", slug: "kolkata" },
+  { location: "Chennai, Tamil Nadu", region: "Regional Center - South", slug: "chennai" },
 ]
-
 const abroadCenters = [
   { location: "Dubai", country: "United Arab Emirates" },
   { location: "Moscow", country: "Russia" },
@@ -68,12 +67,78 @@ export function Footer() {
                 <span className="text-base bg-white/5 p-1 rounded-full break-all">✉️</span>
                 <span>regionalacademyedu@gmail.com</span>
               </p>
-              <div className="mt-8"></div>
+              </div>
+              </div>
+
+                 {/* REGIONAL CENTERS */}
+          <div>
+            <h3 className="font-heading font-semibold text-lg mb-5 border-b border-white/10 pb-2 w-fit">
+              Regional Centers
+            </h3>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-y-4 gap-x-6 text-sm text-white/70">
+  {regionalCenters.map((center, idx) => (
+    <Link
+      key={idx}
+      href={`/locations?city=${center.slug}`}
+      className="space-y-0.5 block hover:text-indigo-400 transition"
+    >
+      <p className="font-medium text-white text-sm">
+        {center.location}
+      </p>
+      <p className="text-white/60 text-xs">
+        {center.region}
+      </p>
+    </Link>
+  ))}
+</div>
+
+          </div>
+          {/* ABROAD CENTERS */}
+          <div>
+            <h3 className="font-heading font-semibold text-lg mb-5 border-b border-white/10 pb-2 w-fit">
+              Abroad Centers
+            </h3>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-y-4 gap-x-6 text-sm text-white/70">
+              {abroadCenters.map((center, idx) => (
+                <div key={idx} className="space-y-0.5">
+                  <p className="font-medium text-white text-sm">
+                    {center.location}
+                  </p>
+                  <p className="text-white/60 text-xs">
+                    {center.country}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+{/* Group Companies */}
+<div>
+  <h3 className="font-heading font-semibold text-lg mb-5 border-b border-white/10 pb-2 w-fit">
+    Our Group Companies
+  </h3>
+
+  <div className="space-y-3 text-sm text-white/70">
+    {[
+      "IIM Bhubaneswar",
+      "IIMS Bhubaneswar",
+      "S97 Real Estate Pvt Ltd",
+      "Phinexx Foundation",
+      "Ajay Charitable Foundation",
+      "Rich Papa Pvt Ltd",
+    ].map((company, idx) => (
+      <p key={idx} className="hover:text-white transition cursor-pointer">
+        {company}
+      </p>
+    ))}
+  </div>
+
   {/* Follow Us */}
   <div>
-    <h4 className="font-bold text-white mb-4 text-lg">
-      Follow Us
-    </h4>
+    <h4 className="font-bold text-white text-lg mt-6 mb-4">
+  Follow Us
+</h4>
 
     <div className="flex items-center gap-4">
       {[
@@ -111,75 +176,10 @@ export function Footer() {
       ))}
     </div>
     </div>
-            </div>
-          </div>
-
-          {/* REGIONAL CENTERS */}
-          <div>
-            <h3 className="font-heading font-semibold text-lg mb-5 border-b border-white/10 pb-2 w-fit">
-              Regional Centers
-            </h3>
-
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-y-4 gap-x-6 text-sm text-white/70">
-              {regionalCenters.map((center, idx) => (
-                <div key={idx} className="space-y-0.5">
-                  <p className="font-medium text-white text-sm">
-                    {center.location}
-                  </p>
-                  <p className="text-white/60 text-xs">
-                    {center.region}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </div>
-
-          {/* ABROAD CENTERS */}
-          <div>
-            <h3 className="font-heading font-semibold text-lg mb-5 border-b border-white/10 pb-2 w-fit">
-              Abroad Centers
-            </h3>
-
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-y-4 gap-x-6 text-sm text-white/70">
-              {abroadCenters.map((center, idx) => (
-                <div key={idx} className="space-y-0.5">
-                  <p className="font-medium text-white text-sm">
-                    {center.location}
-                  </p>
-                  <p className="text-white/60 text-xs">
-                    {center.country}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </div>
-{/* Group Companies */}
-<div>
-  <h3 className="font-heading font-semibold text-lg mb-5 border-b border-white/10 pb-2 w-fit">
-    Our Group Companies
-  </h3>
-
-  <div className="space-y-3 text-sm text-white/70">
-    {[
-      "RIT Pvt Ltd",
-      "Rich Papa Pvt Ltd",
-      "S97 Real Estate Pvt Ltd",
-      "IIM Bhubaneswar",
-      "IIMS Bhubaneswar",
-      "RIJS Pvt Ltd",
-      "Regional Classes",
-      "Phinexx Foundation",
-      "Ajay Charitable Foundation",
-      "Regional Academy",
-    ].map((company, idx) => (
-      <p key={idx} className="hover:text-white transition cursor-pointer">
-        {company}
-      </p>
-    ))}
-  </div>
+      </div>
 </div>
 </div>
-</div>
+
       {/* FULL WIDTH SATELLITE MAP (REDUCED HEIGHT) */}
       <div className="w-full h-[260px] md:h-[320px] relative">
   <iframe
