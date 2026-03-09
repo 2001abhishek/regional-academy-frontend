@@ -2,7 +2,7 @@
 import { useSearchParams } from "next/navigation"
 import { EnquiryFormContent } from "@/components/enquiry-form"
 import { MapPin, Phone, Mail, Clock } from "lucide-react"
-import { useState } from "react"
+import { Suspense, useState } from "react"
 import {
     Select,
     SelectContent,
@@ -151,10 +151,22 @@ function ContactItem({ icon: Icon, title, children }: { icon: any, title: string
 }
 
 export default function GetFreeCounsellingPage() {
-   const searchParams = useSearchParams()
-const loc = searchParams.get("loc") || "bhubaneswar"
+    return (
+        <Suspense fallback={
+            <div className="min-h-screen bg-muted/30 py-12 md:py-20 flex items-center justify-center">
+                <MapPin className="h-10 w-10 text-muted-foreground animate-pulse" />
+            </div>
+        }>
+            <CounsellingContent />
+        </Suspense>
+    )
+}
 
-const [selectedLocId, setSelectedLocId] = useState(loc)
+function CounsellingContent() {
+    const searchParams = useSearchParams()
+    const loc = searchParams.get("loc") || "bhubaneswar"
+
+    const [selectedLocId, setSelectedLocId] = useState(loc)
     const currentLocation = OFFICE_LOCATIONS.find(l => l.id === selectedLocId) || OFFICE_LOCATIONS[0]
 
     return (

@@ -1,6 +1,7 @@
 "use client"
 
 import { useSearchParams } from "next/navigation"
+import { Suspense } from "react"
 import dynamic from "next/dynamic"
 
 const LocationsMap = dynamic(() => import("@/components/locations-map"), {
@@ -75,7 +76,14 @@ const OFFICE_LOCATIONS = [
 ]
 
 export default function LocationsPage() {
+  return (
+    <Suspense fallback={<div className="w-full h-screen" />}>
+      <LocationsContent />
+    </Suspense>
+  )
+}
 
+function LocationsContent() {
   const searchParams = useSearchParams()
   const city = searchParams.get("city") || "mumbai"
 
