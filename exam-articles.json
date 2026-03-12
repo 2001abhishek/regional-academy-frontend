@@ -1,0 +1,755 @@
+{
+  "jee-main": {
+    "title": "JEE Main 2026",
+    "description": "Joint Entrance Examination (Main) - Gateway to India's Top Engineering Colleges including NITs, IIITs, and GFTIs",
+    "heroBadge": "Session 2: Apr 02-09, 2026",
+    "examBadges": [
+      { "label": "National Level", "icon": "Users" },
+      { "label": "B.Tech / B.E / B.Arch / B.Plan", "icon": "GraduationCap" },
+      { "label": "CBT Mode", "icon": "Clock" }
+    ],
+    "applyUrl": "https://jeemain.nta.nic.in",
+    "latestUpdates": [
+      { "title": "Registration Open", "desc": "Apply till Feb 25", "status": "success" },
+      { "title": "Exam: Apr 02-09", "desc": "Session 2 Schedule", "status": "success" },
+      { "title": "Result: Apr 12", "desc": "Tentative Date", "status": "alert" }
+    ],
+    "keyInfo": [
+      { "label": "Conducting Body", "value": "NTA (National Testing Agency)", "icon": "Users" },
+      { "label": "Exam Duration", "value": "3 Hours (180 Minutes)", "icon": "Clock" },
+      { "label": "Exam Mode", "value": "Computer Based Test (CBT)", "icon": "FileText" },
+      { "label": "Total Marks", "value": "300 (Paper 1)", "icon": "Award" }
+    ],
+    "officialLinks": [
+      { "title": "JEE Main Official Website", "url": "https://jeemain.nta.nic.in", "subtext": "jeemain.nta.nic.in", "icon": "ExternalLink" },
+      { "title": "NTA Official Portal", "url": "https://nta.ac.in", "subtext": "nta.ac.in", "icon": "ExternalLink" },
+      { "title": "Download Admit Card", "url": "https://jeemain.nta.nic.in", "subtext": "Login to download", "icon": "Download" },
+      { "title": "Check City Slip", "url": "https://jeemain.nta.nic.in", "subtext": "View exam city", "icon": "MapPin" }
+    ],
+    "examPatterns": [
+      {
+        "title": "JEE Main Exam Pattern 2026 - Paper 1 (B.Tech / B.E)",
+        "type": "table",
+        "stats": [
+          { "label": "Total Questions", "value": "90", "subtext": "(75 to attempt)" },
+          { "label": "Total Marks", "value": "300", "subtext": "(100 per section)" },
+          { "label": "Duration", "value": "3 Hours", "subtext": "(180 minutes)" }
+        ],
+        "table": {
+          "headers": ["Subject", "Section A (MCQs)", "Section B (NATs)", "Questions to Attempt", "Total Marks"],
+          "rows": [
+            ["Physics", "20", "10 (5 to attempt)", "25", "100"],
+            ["Chemistry", "20", "10 (5 to attempt)", "25", "100"],
+            ["Mathematics", "20", "10 (5 to attempt)", "25", "100"]
+          ]
+        },
+        "footerSections": [
+          {
+            "title": "Marking Scheme",
+            "icon": "CheckCircle2",
+            "items": [
+              "+4 marks for each correct answer",
+              "-1 mark for each incorrect answer (MCQs)",
+              "No negative marking for NATs"
+            ]
+          },
+          {
+            "title": "Question Types",
+            "icon": "FileText",
+            "items": [
+              "MCQs: 4 options with single correct answer",
+              "NATs: Numerical Answer Type (0-9999)"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "JEE Main Exam Pattern 2026 - Paper 2 (B.Arch & B.Plan)",
+        "type": "table",
+        "table": {
+          "headers": ["Paper", "Sections", "Total Marks", "Duration"],
+          "rows": [
+            ["Paper 2A (B.Arch)", "Mathematics (MCQs + NATs), Aptitude Test (MCQs + NATs), Drawing Test", "400", "3 Hours"],
+            ["Paper 2B (B.Plan)", "Mathematics (MCQs + NATs), Aptitude Test (MCQs + NATs), Planning Based (MCQs)", "400", "3 Hours"]
+          ]
+        }
+      }
+    ],
+    "eligibility": [
+      {
+        "title": "Academic Qualifications",
+        "icon": "GraduationCap",
+        "items": [
+          "Passed Class 12 or equivalent examination with Physics and Mathematics as compulsory subjects",
+          "Chemistry/Biology/Biotechnology/Technical Vocational Subject as 3rd subject",
+          "Minimum 75% marks in 12th (70% for reserved categories) for NITs/IIITs admission"
+        ]
+      },
+      {
+        "title": "Age & Attempts",
+        "icon": "Calendar",
+        "items": [
+          "No age limit for appearing in JEE Main exam",
+          "Maximum 3 consecutive attempts allowed",
+          "Can appear in the year of passing 12th and next 2 consecutive years"
+        ]
+      }
+    ],
+    "syllabus": {
+      "description": "The JEE Main syllabus is based on NCERT curriculum for Class 11 and 12. Download detailed syllabus below:",
+      "topics": [
+        { "subject": "Physics", "content": "Mechanics, Thermodynamics, Electrodynamics, Optics, Modern Physics" },
+        { "subject": "Chemistry", "content": "Physical, Organic, and Inorganic Chemistry" },
+        { "subject": "Mathematics", "content": "Algebra, Calculus, Coordinate Geometry, Trigonometry, Statistics" }
+      ]
+    },
+    "prepTips": [
+      { "title": "Master NCERT Textbooks", "content": "NCERT books form the foundation of JEE Main. Focus on understanding concepts thoroughly rather than rote learning. Complete all examples and exercises from Class 11 and 12 NCERT books." },
+      { "title": "Practice Mock Tests Regularly", "content": "Take full-length mock tests at least twice a week. This helps with time management and builds exam temperament. Analyze your performance after each test to identify weak areas." },
+      { "title": "Solve Previous Year Questions", "content": "JEE Main often repeats question patterns. Solving PYQs from last 10-15 years helps you understand exam trends, difficulty level, and important topics." },
+      { "title": "Make Effective Notes", "content": "Create concise notes with formulas, shortcuts, and important concepts. These notes are invaluable during last-minute revision before the exam." },
+      { "title": "Stay Consistent and Healthy", "content": "Maintain a regular study schedule with adequate breaks. Ensure 7-8 hours of sleep, regular exercise, and healthy diet to keep your mind sharp during preparation." }
+    ],
+    "importantDates": [
+      {
+        "session": "Session 1 (January)",
+        "status": "Completed",
+        "dates": [
+          { "label": "Exam Dates:", "value": "Completed" },
+          { "label": "Result:", "value": "February 2026" }
+        ],
+        "highlight": false
+      },
+      {
+        "session": "Session 2 (April)",
+        "status": "Active",
+        "dates": [
+          { "label": "Exam Dates:", "value": "Apr 02-09, 2026" },
+          { "label": "Result:", "value": "April 12, 2026" }
+        ],
+        "highlight": true
+      }
+    ],
+    "resourceLinks": [
+      { "label": "Previous Year Papers", "icon": "FileText" },
+      { "label": "Sample Papers", "icon": "FileText" },
+      { "label": "Syllabus PDF", "icon": "BookOpen" },
+      { "label": "Mock Test Series", "icon": "Award" }
+    ]
+  },
+  "neet": {
+    "title": "NEET 2026 – National Eligibility cum Entrance Test",
+    "description": "NEET is the single national-level medical entrance examination conducted by NTA for admission to MBBS, BDS, AYUSH and other undergraduate medical courses across India.",
+    "heroBadge": "Exam Month: May 2026",
+    "examBadges": [
+      { "label": "MBBS / BDS / AYUSH", "icon": "Stethoscope" },
+      { "label": "Undergraduate Medical", "icon": "GraduationCap" },
+      { "label": "3 Hours 20 Minutes", "icon": "Clock" }
+    ],
+    "applyUrl": "https://neet.nta.nic.in",
+    "latestUpdates": [
+      { "title": "Conducting Body", "desc": "National Testing Agency (NTA)", "status": "success" },
+      { "title": "Exam Mode", "desc": "Pen & Paper (Offline)", "status": "success" },
+      { "title": "Attempts Allowed", "desc": "Unlimited", "status": "success" }
+    ],
+    "keyInfo": [
+      { "label": "Conducted By", "value": "NTA", "icon": "Trophy" },
+      { "label": "Attempts", "value": "Unlimited", "icon": "Users" },
+      { "label": "Duration", "value": "3h 20m", "icon": "Clock" },
+      { "label": "Mode", "value": "Offline (OMR)", "icon": "FileText" }
+    ],
+    "officialLinks": [
+      { "title": "NEET Official Website", "url": "https://neet.nta.nic.in", "subtext": "neet.nta.nic.in", "icon": "ExternalLink" },
+      { "title": "Counselling Portal (MCC)", "url": "https://mcc.nic.in", "subtext": "mcc.nic.in", "icon": "ExternalLink" },
+      { "title": "Admit Card Download", "url": "https://neet.nta.nic.in", "subtext": "Candidate login required", "icon": "Download" },
+      { "title": "Answer Key & Result", "url": "https://neet.nta.nic.in", "subtext": "Official NEET Portal", "icon": "ExternalLink" }
+    ],
+    "examPatterns": [
+      {
+        "title": "NEET Exam Pattern",
+        "type": "table",
+        "table": {
+          "headers": ["Feature", "Details"],
+          "rows": [
+            ["Total Questions", "200 (180 to be attempted)"],
+            ["Total Marks", "720"],
+            ["Subjects", "Physics, Chemistry, Biology"],
+            ["Marking Scheme", "+4 / -1"],
+            ["Exam Duration", "3 Hours 20 Minutes"]
+          ]
+        }
+      }
+    ],
+    "eligibility": [
+      {
+        "title": "NEET Eligibility Criteria",
+        "icon": "Target",
+        "items": [
+          "Minimum age: 17 years",
+          "No upper age limit (as per latest norms)",
+          "Physics, Chemistry, Biology in Class 12",
+          "Indian Nationals, NRIs, OCIs eligible"
+        ]
+      }
+    ],
+    "syllabus": {
+      "description": "NCERT based syllabus for Class 11 & 12.",
+      "topics": [
+        { "subject": "Physics", "content": "Class 11 & 12 Physics (NCERT based)" },
+        { "subject": "Chemistry", "content": "Physical, Organic & Inorganic Chemistry" },
+        { "subject": "Biology", "content": "Botany & Zoology (Major Weightage)" }
+      ]
+    },
+    "prepTips": [
+      { "title": "Strong NCERT fundamentals", "content": "Focus on understanding concepts thoroughly from NCERT." },
+      { "title": "Regular mock tests & analysis", "content": "Analyze your performance after each test." },
+      { "title": "Biology focus (50% weightage)", "content": "Give extra attention to Biology." },
+      { "title": "Daily revision & error analysis", "content": "Keep revising and learn from mistakes." },
+      { "title": "Time management practice", "content": "Practice solving questions within time limits." }
+    ],
+    "resourceLinks": [
+      { "label": "Previous Year Papers", "icon": "FileText" },
+      { "label": "Sample Papers", "icon": "FileText" },
+      { "label": "Syllabus PDF", "icon": "BookOpen" },
+      { "label": "Mock Test Series", "icon": "Award" }
+    ]
+  },
+  "gate": {
+    "title": "GATE 2026 – Graduate Aptitude Test in Engineering",
+    "description": "GATE is a national-level examination conducted jointly by IISc and IITs to assess undergraduate engineering and science knowledge. GATE scores are used for M.Tech, ME, PhD admissions and PSU recruitment.",
+    "heroBadge": "Exam Month: February 2026",
+    "examBadges": [
+      { "label": "M.Tech / ME / PhD", "icon": "GraduationCap" },
+      { "label": "PSU Recruitment", "icon": "Trophy" },
+      { "label": "3 Hours CBT", "icon": "Clock" }
+    ],
+    "applyUrl": "https://gate2026.iisc.ac.in",
+    "latestUpdates": [
+      { "title": "Conducting Body", "desc": "IISc & IITs (Rotational)", "status": "success" },
+      { "title": "Exam Mode", "desc": "Computer Based Test (CBT)", "status": "success" },
+      { "title": "Score Validity", "desc": "3 Years", "status": "success" }
+    ],
+    "keyInfo": [
+      { "label": "Conducted By", "value": "IISc / IITs", "icon": "Trophy" },
+      { "label": "Attempts", "value": "Unlimited", "icon": "Users" },
+      { "label": "Duration", "value": "3 Hours", "icon": "Clock" },
+      { "label": "Mode", "value": "Online CBT", "icon": "FileText" }
+    ],
+    "officialLinks": [
+      { "title": "GATE Official Website", "url": "https://gate2026.iisc.ac.in", "subtext": "gate2026.iisc.ac.in", "icon": "ExternalLink" },
+      { "title": "COAP Counselling Portal", "url": "https://coap.iitd.ac.in", "subtext": "coap.iitd.ac.in", "icon": "ExternalLink" },
+      { "title": "Admit Card Download", "url": "https://gate2026.iisc.ac.in", "subtext": "Candidate login required", "icon": "Download" },
+      { "title": "Mock Test Portal", "url": "https://gate2026.iisc.ac.in", "subtext": "Practice online", "icon": "ExternalLink" }
+    ],
+    "examPatterns": [
+      {
+        "title": "GATE Exam Pattern",
+        "type": "table",
+        "table": {
+          "headers": ["Feature", "Details"],
+          "rows": [
+            ["Total Marks", "100"],
+            ["Duration", "3 Hours"],
+            ["Question Types", "MCQs, MSQs, NATs"],
+            ["General Aptitude", "15 Marks"],
+            ["Negative Marking", "MCQs Only"]
+          ]
+        }
+      }
+    ],
+    "eligibility": [
+      {
+        "title": "GATE Eligibility Criteria",
+        "icon": "Target",
+        "items": [
+          "Bachelor’s degree in Engineering / Technology / Science",
+          "Final year students are eligible",
+          "No age limit",
+          "Unlimited attempts allowed"
+        ]
+      }
+    ],
+    "syllabus": {
+      "description": "Engineering Mathematics, General Aptitude & Core Subjects",
+      "topics": [
+        { "subject": "GATE CS", "content": "Engineering Mathematics, General Aptitude & Core Subjects" },
+        { "subject": "GATE ME", "content": "Engineering Mathematics, General Aptitude & Core Subjects" },
+        { "subject": "GATE EE", "content": "Engineering Mathematics, General Aptitude & Core Subjects" }
+      ]
+    },
+    "prepTips": [
+      { "title": "Understand syllabus & exam pattern", "content": "Review the official syllabus and pattern." },
+      { "title": "Build strong conceptual fundamentals", "content": "Focus on clarity of concepts." },
+      { "title": "Solve previous year question papers", "content": "Practice with past papers." },
+      { "title": "Attempt mock tests regularly", "content": "Improve speed and accuracy." },
+      { "title": "Revise consistently", "content": "Keep core subjects fresh." }
+    ],
+    "resourceLinks": [
+      { "label": "Previous Year Papers", "icon": "FileText" },
+      { "label": "Sample Papers", "icon": "FileText" },
+      { "label": "Syllabus PDF", "icon": "BookOpen" },
+      { "label": "Mock Test Series", "icon": "Award" }
+    ]
+  },
+  "cat": {
+    "title": "CAT 2026 – Common Admission Test",
+    "description": "CAT is a national-level management entrance examination conducted by the IIMs for admission to MBA and PGDM programs across IIMs and top B-schools in India.",
+    "heroBadge": "Exam Month: November 2026",
+    "examBadges": [
+      { "label": "MBA / PGDM Admissions", "icon": "GraduationCap" },
+      { "label": "Management Programs", "icon": "Briefcase" },
+      { "label": "2 Hours CBT", "icon": "Clock" }
+    ],
+    "applyUrl": "https://iimcat.ac.in",
+    "latestUpdates": [
+      { "title": "Conducting Body", "desc": "IIMs (Rotational)", "status": "success" },
+      { "title": "Exam Mode", "desc": "Computer Based Test (CBT)", "status": "success" },
+      { "title": "Attempts Allowed", "desc": "Unlimited", "status": "success" }
+    ],
+    "keyInfo": [
+      { "label": "Conducted By", "value": "IIMs", "icon": "Trophy" },
+      { "label": "Attempts", "value": "Unlimited", "icon": "Users" },
+      { "label": "Duration", "value": "2 Hours", "icon": "Clock" },
+      { "label": "Mode", "value": "Online CBT", "icon": "FileText" }
+    ],
+    "officialLinks": [
+      { "title": "CAT Official Website", "url": "https://iimcat.ac.in", "subtext": "iimcat.ac.in", "icon": "ExternalLink" },
+      { "title": "CAT Registration", "url": "https://iimcat.ac.in", "subtext": "Online application portal", "icon": "ExternalLink" },
+      { "title": "Admit Card Download", "url": "https://iimcat.ac.in", "subtext": "Candidate login required", "icon": "Download" },
+      { "title": "CAT Result & Scorecard", "url": "https://iimcat.ac.in", "subtext": "Official CAT portal", "icon": "ExternalLink" }
+    ],
+    "examPatterns": [
+      {
+        "title": "CAT Exam Pattern",
+        "type": "table",
+        "table": {
+          "headers": ["Feature", "Details"],
+          "rows": [
+            ["Total Questions", "66 (Expected)"],
+            ["Total Marks", "198"],
+            ["Sections", "VARC, DILR, QA"],
+            ["Marking Scheme", "+3 / -1"],
+            ["Exam Duration", "2 Hours"]
+          ]
+        }
+      }
+    ],
+    "eligibility": [
+      {
+        "title": "CAT Eligibility Criteria",
+        "icon": "Target",
+        "items": [
+          "Bachelor’s degree with minimum 50% marks (45% for reserved categories)",
+          "Final year students are eligible",
+          "No age limit",
+          "Applicable to Indian & international candidates"
+        ]
+      }
+    ],
+    "syllabus": {
+      "description": "Reading Comprehension, Verbal Ability, Data Interpretation, Logical Reasoning & Quantitative Ability",
+      "topics": [
+        { "subject": "VARC", "content": "Reading Comprehension, Verbal Ability" },
+        { "subject": "DILR", "content": "Data Interpretation & Logical Reasoning" },
+        { "subject": "QA", "content": "Arithmetic, Algebra, Geometry, Number System" }
+      ]
+    },
+    "prepTips": [
+      { "title": "Strong focus on fundamentals", "content": "Master the basics of QA and VARC." },
+      { "title": "Daily RC practice", "content": "Improve reading speed and comprehension." },
+      { "title": "Mock tests & analysis", "content": "Identify and work on weak areas." },
+      { "title": "Time management & accuracy", "content": "Balance speed with correct answers." },
+      { "title": "Section-wise preparation", "content": "Allocate time for each section based on proficiency." }
+    ],
+    "resourceLinks": [
+      { "label": "Previous Year Papers", "icon": "FileText" },
+      { "label": "Sample Papers", "icon": "FileText" },
+      { "label": "Syllabus PDF", "icon": "BookOpen" },
+      { "label": "Mock Test Series", "icon": "Award" }
+    ]
+  },
+  "cuet": {
+    "title": "CUET 2026",
+    "description": "Common University Entrance Test – National level test for UG & PG admissions across Indian universities.",
+    "heroBadge": "May (Tentative)",
+    "examBadges": [
+      { "label": "National Entrance Exam", "icon": "Users" },
+      { "label": "UG / PG Programs", "icon": "GraduationCap" },
+      { "label": "CBT Mode", "icon": "Clock" }
+    ],
+    "applyUrl": "https://cuet.samarth.ac.in",
+    "latestUpdates": [
+      { "title": "Registration Open", "desc": "Apply till April 2026", "status": "success" },
+      { "title": "Exam Date Released", "desc": "May 2026", "status": "success" },
+      { "title": "Result Announcement", "desc": "June 2026 (Tentative)", "status": "alert" }
+    ],
+    "keyInfo": [
+      { "label": "Conducting Body", "value": "NTA / Universities", "icon": "Users" },
+      { "label": "Exam Duration", "value": "2–3 Hours", "icon": "Clock" },
+      { "label": "Exam Mode", "value": "Computer Based Test", "icon": "FileText" },
+      { "label": "Courses Covered", "value": "UG & PG Admissions", "icon": "Award" }
+    ],
+    "officialLinks": [
+      { "title": "CUET Official Website", "url": "https://cuet.samarth.ac.in", "subtext": "cuet.samarth.ac.in", "icon": "ExternalLink" },
+      { "title": "Admit Card", "url": "https://cuet.samarth.ac.in", "subtext": "Download from portal", "icon": "Download" },
+      { "title": "City Intimation Slip", "url": "https://cuet.samarth.ac.in", "subtext": "Get exam city details", "icon": "MapPin" },
+      { "title": "Official Notification", "url": "https://cuet.samarth.ac.in", "subtext": "PDF & guidelines", "icon": "FileText" }
+    ],
+    "examPatterns": [
+      {
+        "title": "CUET 2026 Exam Pattern",
+        "type": "table",
+        "table": {
+          "headers": ["Section", "Topics", "Marks", "Duration"],
+          "rows": [
+            ["Language", "English / Hindi", "20–40", "30 min"],
+            ["Domain", "Subject-specific", "40–100", "60–90 min"],
+            ["General Test", "Reasoning / GK / Aptitude", "20–50", "30–45 min"]
+          ]
+        }
+      }
+    ],
+    "eligibility": [
+      {
+        "title": "CUET Eligibility Criteria 2026",
+        "icon": "GraduationCap",
+        "items": [
+          "Passed Class 12 or equivalent.",
+          "Minimum qualifying marks as per university requirements.",
+          "Some courses may require specific subject eligibility."
+        ]
+      }
+    ],
+    "syllabus": {
+      "description": "CUET syllabus varies by stream; topics typically cover Language, Aptitude & Domain-specific subjects.",
+      "topics": [
+        { "subject": "Language", "content": "Reading Comprehension, Grammar" },
+        { "subject": "General Test", "content": "Aptitude, Reasoning, GK" },
+        { "subject": "Domain", "content": "Subject-specific questions" }
+      ]
+    },
+    "prepTips": [
+      { "title": "Understand the Test Pattern", "content": "Study each section’s structure and marking scheme carefully before starting preparation." },
+      { "title": "Practice Mock Tests", "content": "Regular mock tests help improve speed, accuracy, and time management." },
+      { "title": "Solve Previous Year Papers", "content": "Analyze previous CUET papers to understand important topics and question trends." },
+      { "title": "Revise NCERT / Subject Books", "content": "Focus on fundamentals and key concepts from NCERT and domain subjects." }
+    ],
+    "importantDates": [
+      {
+        "session": "Application Window",
+        "status": "Upcoming",
+        "dates": [
+          { "label": "Start", "value": "Feb 2026" },
+          { "label": "End", "value": "Mar 2026" }
+        ],
+        "highlight": false
+      },
+      {
+        "session": "Exam Dates",
+        "status": "Tentative",
+        "dates": [
+          { "label": "CUET 2026", "value": "May 2026 (Tentative)" }
+        ],
+        "highlight": true
+      }
+    ],
+    "resourceLinks": [
+      { "label": "Previous Question Papers", "icon": "FileText" },
+      { "label": "Sample Questions", "icon": "FileText" },
+      { "label": "Syllabus PDF", "icon": "BookOpen" },
+      { "label": "Mock Test Series", "icon": "Award" }
+    ]
+  },
+  "clat": {
+    "title": "CLAT 2026",
+    "description": "Common Law Admission Test – For admission to National Law Universities across India.",
+    "heroBadge": "December (Tentative)",
+    "examBadges": [
+      { "label": "National Level", "icon": "Users" },
+      { "label": "UG & PG Law", "icon": "GraduationCap" },
+      { "label": "CBT Mode", "icon": "Clock" }
+    ],
+    "applyUrl": "https://consortiumofnlus.ac.in",
+    "latestUpdates": [
+      { "title": "Registration Open", "desc": "Apply till September", "status": "success" },
+      { "title": "Exam Date Announced", "desc": "Dec 2026 (Tentative)", "status": "success" },
+      { "title": "Result Declaration", "desc": "Jan 2027", "status": "alert" }
+    ],
+    "keyInfo": [
+      { "label": "Conducting Body", "value": "Consortium of NLUs", "icon": "Users" },
+      { "label": "Exam Duration", "value": "2 Hours", "icon": "Clock" },
+      { "label": "Exam Mode", "value": "CBT", "icon": "FileText" },
+      { "label": "Total Marks", "value": "150", "icon": "Award" }
+    ],
+    "officialLinks": [
+      { "title": "CLAT Official Website", "url": "https://consortiumofnlus.ac.in", "subtext": "consortiumofnlus.ac.in", "icon": "ExternalLink" },
+      { "title": "Admit Card", "url": "https://consortiumofnlus.ac.in", "subtext": "Download admit card", "icon": "Download" },
+      { "title": "City Intimation Slip", "url": "https://consortiumofnlus.ac.in", "subtext": "View exam city", "icon": "MapPin" },
+      { "title": "Official Notification", "url": "https://consortiumofnlus.ac.in", "subtext": "Exam brochure PDF", "icon": "FileText" }
+    ],
+    "examPatterns": [
+      {
+        "title": "CLAT 2026 Exam Pattern",
+        "type": "table",
+        "table": {
+          "headers": ["Section", "Questions", "Marks"],
+          "rows": [
+            ["English Language", "30", "30"],
+            ["Current Affairs", "30", "30"],
+            ["Legal Reasoning", "30", "30"],
+            ["Logical Reasoning", "30", "30"],
+            ["Quantitative Techniques", "30", "30"]
+          ]
+        }
+      }
+    ],
+    "eligibility": [
+      {
+        "title": "CLAT Eligibility Criteria 2026",
+        "icon": "GraduationCap",
+        "items": [
+          "Passed 10+2 or equivalent from a recognized board.",
+          "Minimum qualifying percentage as per NLU requirements."
+        ]
+      }
+    ],
+    "syllabus": {
+      "description": "CLAT syllabus generally includes English, GK, Logical & Legal Reasoning.",
+      "topics": [
+        { "subject": "English", "content": "Reading, Vocabulary, Grammar" },
+        { "subject": "GK", "content": "Current Affairs, Static GK" },
+        { "subject": "Legal Reasoning", "content": "Facts, Principles, Application" },
+        { "subject": "Logical Reasoning", "content": "Patterns, Sequences, Puzzles" }
+      ]
+    },
+    "prepTips": [
+      { "title": "Practice Mock Tests", "content": "Attempt as many mocks as possible weekly." },
+      { "title": "Read Newspapers Daily", "content": "Improve comprehension & current affairs knowledge." },
+      { "title": "Revise Legal Principles", "content": "Understand and apply law concepts repeatedly." }
+    ],
+    "importantDates": [
+      {
+        "session": "Registration Phase",
+        "status": "Upcoming",
+        "dates": [
+          { "label": "Start Date:", "value": "July 2026" },
+          { "label": "Last Date:", "value": "September 2026" }
+        ],
+        "highlight": false
+      },
+      {
+        "session": "Exam & Result",
+        "status": "Tentative",
+        "dates": [
+          { "label": "Exam Date:", "value": "December 2026" },
+          { "label": "Result:", "value": "January 2027" }
+        ],
+        "highlight": true
+      }
+    ],
+    "resourceLinks": [
+      { "label": "Previous Year Papers", "icon": "FileText" },
+      { "label": "Sample Questions", "icon": "FileText" },
+      { "label": "Syllabus PDF", "icon": "BookOpen" },
+      { "label": "Mock Tests", "icon": "Award" }
+    ]
+  },
+  "ojee": {
+    "title": "OJEE 2026",
+    "description": "Odisha Joint Entrance Examination – Competitive exam for Engineering, Pharmacy, MCA, MBA & more.",
+    "heroBadge": "May (Tentative)",
+    "examBadges": [
+      { "label": "State Level", "icon": "Users" },
+      { "label": "UG/PG Courses", "icon": "GraduationCap" },
+      { "label": "CBT Mode", "icon": "Clock" }
+    ],
+    "applyUrl": "https://ojee.nic.in",
+    "latestUpdates": [
+      { "title": "Registration Open", "desc": "Apply till March", "status": "success" },
+      { "title": "Exam Date Announced", "desc": "May 2026 (Tentative)", "status": "success" },
+      { "title": "Result Date", "desc": "June 2026 (Tentative)", "status": "alert" }
+    ],
+    "keyInfo": [
+      { "label": "Conducting Body", "value": "OJEE, Odisha Govt", "icon": "Users" },
+      { "label": "Exam Duration", "value": "2 Hours", "icon": "Clock" },
+      { "label": "Exam Mode", "value": "Computer Based Test", "icon": "FileText" },
+      { "label": "Courses Covered", "value": "Engg / Pharmacy / MBA / MCA", "icon": "Award" }
+    ],
+    "officialLinks": [
+      { "title": "OJEE Official Website", "url": "https://ojee.nic.in", "subtext": "ojee.nic.in", "icon": "ExternalLink" },
+      { "title": "Download Admit Card", "url": "https://ojee.nic.in", "subtext": "Login to download", "icon": "Download" },
+      { "title": "Exam City Slip", "url": "https://ojee.nic.in", "subtext": "View city details", "icon": "MapPin" },
+      { "title": "Official Notification", "url": "https://ojee.nic.in", "subtext": "PDF & guidelines", "icon": "FileText" }
+    ],
+    "examPatterns": [
+      {
+        "title": "OJEE 2026 Exam Pattern",
+        "type": "table",
+        "table": {
+          "headers": ["Course", "Subjects", "Total Marks", "Duration"],
+          "rows": [
+            ["B.Tech (Lateral)", "Physics, Math, Chemistry", "120", "2 Hours"],
+            ["MBA", "Quant, Reasoning, English, GK", "120", "2 Hours"],
+            ["MCA", "Maths, Logical Ability", "120", "2 Hours"]
+          ]
+        }
+      }
+    ],
+    "eligibility": [
+      {
+        "title": "OJEE Eligibility Criteria 2026",
+        "icon": "GraduationCap",
+        "items": [
+          "Passed 10+2 or equivalent from a recognized board.",
+          "Minimum qualifying marks as per course requirements.",
+          "Domicile conditions applicable for state quota seats."
+        ]
+      }
+    ],
+    "syllabus": {
+      "description": "OJEE syllabus depends on the selected course.",
+      "topics": [
+        { "subject": "Physics", "content": "Mechanics, Thermodynamics, Electrodynamics, Optics, Modern Physics" },
+        { "subject": "Mathematics", "content": "Algebra, Calculus, Coordinate Geometry, Trigonometry, Statistics" },
+        { "subject": "English / GK", "content": "Comprehension, Vocabulary, Current Affairs" }
+      ]
+    },
+    "prepTips": [
+      { "title": "Understand the Exam Pattern", "content": "Study the structure and marking scheme for your chosen OJEE course." },
+      { "title": "Solve Previous Year Papers", "content": "Practice past year papers to understand trends and question styles." },
+      { "title": "Take Mock Tests", "content": "Boost speed and accuracy with regular mock tests." }
+    ],
+    "importantDates": [
+      {
+        "session": "Application Dates",
+        "status": "Upcoming",
+        "dates": [
+          { "label": "Start", "value": "Feb 2026" },
+          { "label": "End", "value": "March 2026" }
+        ],
+        "highlight": false
+      },
+      {
+        "session": "Exam Dates",
+        "status": "Tentative",
+        "dates": [
+          { "label": "OJEE 2026", "value": "May 2026 (Tentative)" }
+        ],
+        "highlight": true
+      }
+    ],
+    "resourceLinks": [
+      { "label": "Previous Papers", "icon": "FileText" },
+      { "label": "Sample Papers", "icon": "FileText" },
+      { "label": "Syllabus PDF", "icon": "BookOpen" },
+      { "label": "Mock Tests", "icon": "Award" }
+    ]
+  },
+  "jee-advanced": {
+    "title": "JEE Advanced 2026",
+    "description": "Gateway to India's Premier IITs - The most prestigious engineering entrance examination conducted by IIT Roorkee",
+    "heroBadge": "Exam Date: May 17, 2026",
+    "examBadges": [
+      { "label": "IIT Admissions", "icon": "Trophy" },
+      { "label": "B.Tech / BS / B.Arch", "icon": "GraduationCap" },
+      { "label": "2 Papers (6 Hours)", "icon": "Clock" }
+    ],
+    "applyUrl": "https://jeeadv.ac.in",
+    "latestUpdates": [
+      { "title": "Conducting Body", "desc": "IIT Roorkee (2026)", "status": "success" },
+      { "title": "Eligibility", "desc": "Top 2.5 lakh in JEE Main", "status": "success" },
+      { "title": "Registration Deadline", "desc": "Check official website", "status": "alert" }
+    ],
+    "keyInfo": [
+      { "label": "Conducted By", "value": "IIT Roorkee", "icon": "Trophy" },
+      { "label": "Attempts Allowed", "value": "Max 2 Consecutive", "icon": "Users" },
+      { "label": "Duration", "value": "6 Hours (2 Papers)", "icon": "Clock" },
+      { "label": "Exam Mode", "value": "Computer Based Test", "icon": "FileText" }
+    ],
+    "officialLinks": [
+      { "title": "JEE Advanced Official Website", "url": "https://jeeadv.ac.in", "subtext": "jeeadv.ac.in", "icon": "ExternalLink" },
+      { "title": "JoSAA Counselling Portal", "url": "https://josaa.nic.in", "subtext": "josaa.nic.in", "icon": "ExternalLink" },
+      { "title": "Download Admit Card", "url": "https://jeeadv.ac.in", "subtext": "Login to download", "icon": "Download" },
+      { "title": "Mock Test Portal", "url": "https://jeeadv.ac.in", "subtext": "Practice online", "icon": "ClipboardCheck" }
+    ],
+    "examPatterns": [
+      {
+        "title": "JEE Advanced Exam Pattern 2026",
+        "type": "table",
+        "table": {
+          "headers": ["Paper", "Timing", "Subjects", "Duration"],
+          "rows": [
+            ["Paper 1", "9:00 AM - 12:00 PM", "Physics, Chemistry, Mathematics", "3 Hours"],
+            ["Paper 2", "2:30 PM - 5:30 PM", "Physics, Chemistry, Mathematics", "3 Hours"]
+          ]
+        }
+      }
+    ],
+    "eligibility": [
+      {
+        "title": "JEE Main Qualification",
+        "icon": "Target",
+        "items": [
+          "Be among the top 2,50,000 candidates (including all categories) in JEE Main 2026",
+          "Top 20% scorers from each board will also be eligible",
+          "75% aggregate marks in Class 12 (or be in top 20% of their board)"
+        ]
+      },
+      {
+        "title": "Age & Attempts",
+        "icon": "Calendar",
+        "items": [
+          "No age limit for appearing in JEE Advanced",
+          "Maximum 2 consecutive attempts allowed",
+          "Can appear in the year of passing 12th and next year only"
+        ]
+      }
+    ],
+    "syllabus": {
+      "description": "JEE Advanced syllabus covers topics from Class 11 & 12. The difficulty level is significantly higher than JEE Main.",
+      "topics": [
+        { "subject": "Physics", "content": "Mechanics, Electricity & Magnetism, Modern Physics, Thermodynamics, Optics, Waves & Oscillations" },
+        { "subject": "Chemistry", "content": "Physical Chemistry, Organic Chemistry, Inorganic Chemistry, Chemical Equilibrium, Electrochemistry" },
+        { "subject": "Mathematics", "content": "Calculus, Algebra, Trigonometry, Coordinate Geometry, Vector Algebra, Probability & Statistics" }
+      ]
+    },
+    "prepTips": [
+      { "title": "Master JEE Main First", "content": "Build a strong foundation by thoroughly preparing for JEE Main." },
+      { "title": "Focus on Problem-Solving Skills", "content": "Practice multi-concept problems and develop analytical thinking." },
+      { "title": "Practice Mock Tests Regularly", "content": "Take full-length mock tests in exam conditions." },
+      { "title": "Analyze Previous Year Papers", "content": "Study at least 10-15 years of JEE Advanced papers." },
+      { "title": "Work on Speed and Accuracy", "content": "Accuracy is crucial due to negative marking." }
+    ],
+    "importantDates": [
+      {
+        "session": "Key Events",
+        "status": "Upcoming",
+        "dates": [
+          { "label": "Registration Opens", "value": "April 23, 2026" },
+          { "label": "Last Date to Register", "value": "To be announced" },
+          { "label": "Admit Card Release", "value": "May 11-17, 2026" }
+        ],
+        "highlight": false
+      },
+      {
+        "session": "Exam Day",
+        "status": "Fixed",
+        "dates": [
+          { "label": "Exam Date", "value": "May 17, 2026" }
+        ],
+        "highlight": true
+      }
+    ],
+    "resourceLinks": [
+      { "label": "Previous Year Papers", "icon": "FileText" },
+      { "label": "Mock Test Series", "icon": "ClipboardCheck" },
+      { "label": "Detailed Syllabus", "icon": "BookMarked" },
+      { "label": "Sample Papers", "icon": "FileText" }
+    ]
+  }
+}
+
+
+
+
+
