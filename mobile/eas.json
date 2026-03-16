@@ -1,0 +1,27 @@
+{
+  "cli": {
+    "version": ">= 5.0.0",
+    "promptToConfigurePushNotifications": false
+  },
+  "build": {
+    "production": {
+      "env": {
+        "NODE_ENV": "production"
+      },
+      "node": "18.17.0"
+    },
+    "preview": {
+      "node": "18.17.0"
+    },
+    "development": {
+      "node": "18.17.0"
+    }
+  },
+  "submit": {
+    "production": {
+      "ios": {
+        "ascAppId": "your-app-id"
+      }
+    }
+  }
+}

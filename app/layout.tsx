@@ -48,6 +48,26 @@ export const metadata: Metadata = {
   authors: [{ name: "Regional Academy Team" }],
   creator: "Regional Academy",
   publisher: "Regional Academy",
+  manifest: '/manifest.json',
+  viewport: {
+    width: 'device-width',
+    initialScale: 1,
+    maximumScale: 5,
+    userScalable: true,
+    viewportFit: 'cover',
+  },
+  appleWebApp: {
+    capable: true,
+    statusBarStyle: 'default',
+    title: 'Regional Academy',
+  },
+  formatDetection: {
+    telephone: true,
+    email: true,
+    address: true,
+    url: true,
+    date: true,
+  },
   icons: {
     icon: '/favicon.png',
     apple: '/apple-icon.png',
@@ -84,6 +104,14 @@ export const metadata: Metadata = {
       'max-image-preview': 'large',
       'max-snippet': -1,
     },
+  },
+  other: {
+    'mobile-web-app-capable': 'yes',
+    'apple-mobile-web-app-capable': 'yes',
+    'apple-mobile-web-app-status-bar-style': 'default',
+    'apple-mobile-web-app-title': 'Regional Academy',
+    'theme-color': '#1f2937',
+    'msapplication-config': '/browserconfig.xml',
   },
 }
 

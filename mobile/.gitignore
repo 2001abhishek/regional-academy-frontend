@@ -1,0 +1,50 @@
+# Expo
+.expo/
+dist/
+npm-debug.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+web-build/
+
+# dependencies
+node_modules/
+
+# misc
+.env
+.env.local
+.env.*.local
+.DS_Store
+*.pem
+.idea/
+*.swp
+*.swo
+*~
+
+# testing
+coverage/
+
+# production
+.next/
+out/
+
+# TypeScript
+*.tsbuildinfo
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# My SQL
+*.sql
+*.sqlite

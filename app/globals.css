@@ -322,3 +322,293 @@
 .animate-marquee {
   animation: marquee 22s linear infinite;
 }
+
+/* ============================================
+   MOBILE & PWA OPTIMIZATIONS
+   ============================================ */
+
+/* Safe Area Support for Notched Devices */
+@supports (padding: max(0px)) {
+  body {
+    padding-left: max(0, env(safe-area-inset-left));
+    padding-right: max(0, env(safe-area-inset-right));
+  }
+
+  .safe-area-padding {
+    padding-left: max(16px, env(safe-area-inset-left));
+    padding-right: max(16px, env(safe-area-inset-right));
+    padding-bottom: max(16px, env(safe-area-inset-bottom));
+    padding-top: max(16px, env(safe-area-inset-top));
+  }
+}
+
+/* Mobile-Friendly Typography */
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+/* Prevent zoom on input focus */
+input,
+select,
+textarea,
+button {
+  font-size: 16px !important;
+}
+
+/* Touch-Friendly Targets (minimum 44x44px) */
+button,
+a,
+[role="button"],
+input[type="checkbox"],
+input[type="radio"],
+input[type="button"],
+input[type="reset"],
+input[type="submit"] {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+/* Remove tap highlight color */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Better link touch targets */
+a {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+/* Smooth scrolling for mobile */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* Prevent double-tap zoom on buttons */
+button,
+input[type="button"],
+input[type="submit"],
+[role="button"] {
+  touch-action: manipulation;
+}
+
+/* Mobile Flex Layout Optimization */
+@media (max-width: 768px) {
+  body {
+    font-size: 16px;
+  }
+
+  /* Stack layout on mobile */
+  .flex-responsive {
+    @apply flex-col;
+  }
+
+  /* Full width on mobile */
+  .w-responsive {
+    @apply w-full;
+  }
+
+  /* Optimized padding for small screens */
+  .px-responsive {
+    @apply px-4;
+  }
+
+  .py-responsive {
+    @apply py-4;
+  }
+
+  /* Hide desktop-only content */
+  .hidden-mobile {
+    @apply hidden;
+  }
+}
+
+/* Desktop & Tablet */
+@media (min-width: 769px) {
+  /* Show desktop-only content */
+  .hidden-desktop {
+    @apply hidden;
+  }
+}
+
+/* Offline Mode Indicator */
+body.offline {
+  opacity: 0.95;
+}
+
+body.offline::after {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: repeating-linear-gradient(
+    90deg,
+    #ef4444,
+    #ef4444 10px,
+    #fca5a5 10px,
+    #fca5a5 20px
+  );
+  z-index: 1000;
+}
+
+/* Application Loading State */
+.app-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, var(--background) 0%, var(--muted) 100%);
+}
+
+.spinner {
+  width: 48px;
+  height: 48px;
+  border: 4px solid var(--muted);
+  border-top-color: var(--primary);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* PWA Installation Banner */
+.pwa-install-banner {
+  @apply fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 z-40;
+}
+
+@media (max-width: 640px) {
+  .pwa-install-banner {
+    max-height: 30vh;
+  }
+}
+
+/* Viewport Size Optimization */
+@media (max-width: 480px) {
+  /* Extra small devices */
+  .text-responsive {
+    @apply text-sm;
+  }
+
+  .gap-responsive {
+    @apply gap-2;
+  }
+
+  .p-responsive {
+    @apply p-3;
+  }
+}
+
+/* Small devices (phones) */
+@media (min-width: 480px) and (max-width: 640px) {
+  .text-responsive {
+    @apply text-base;
+  }
+
+  .gap-responsive {
+    @apply gap-3;
+  }
+
+  .p-responsive {
+    @apply p-4;
+  }
+}
+
+/* Medium devices (tablets) */
+@media (min-width: 640px) and (max-width: 1024px) {
+  .text-responsive {
+    @apply text-lg;
+  }
+
+  .gap-responsive {
+    @apply gap-4;
+  }
+
+  .p-responsive {
+    @apply p-5;
+  }
+}
+
+/* Landscape Mode Optimization */
+@media (orientation: landscape) and (max-height: 600px) {
+  .hero-section {
+    min-height: auto;
+  }
+
+  .py-responsive {
+    @apply py-2;
+  }
+}
+
+/* High DPI Screen Optimization */
+@media (min-device-pixel-ratio: 2),
+       (min-resolution: 192dpi) {
+  /* SVGs and images look crisp */
+  svg {
+    image-rendering: -webkit-optimize-contrast;
+  }
+}
+
+/* Dark Mode - Optimize for reduced eye strain on small screens */
+@media (prefers-color-scheme: dark) {
+  /* Slightly increase contrast for readability */
+  body.dark {
+    color: #f5f5f5;
+  }
+
+  .dark code {
+    background-color: rgba(0, 0, 0, 0.3);
+  }
+}
+
+/* Print Styles for Mobile */
+@media print {
+  body {
+    background: white;
+    color: black;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  a[href]:after {
+    content: "";
+  }
+}
+
+/* Performance: GPU acceleration for smooth animations */
+.will-animate {
+  will-change: transform;
+  backface-visibility: hidden;
+  perspective: 1000px;
+}
+
+/* Modal/Dialog Optimization for Mobile */
+@media (max-width: 768px) {
+  dialog,
+  [role="dialog"] {
+    width: 100% !important;
+    height: 100% !important;
+    border-radius: 16px 16px 0 0;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+  }
+
+  dialog::backdrop {
+    backdrop-filter: blur(4px);
+  }
+}
