@@ -1,6 +1,6 @@
 "use client"
 
-import { useState } from "react"
+import { useState, useEffect } from "react"
 import {
     Dialog,
     DialogContent,
@@ -18,29 +18,21 @@ import {
 } from "@/components/ui/select"
 import { Button } from "@/components/ui/button"
 
+import { getCategories, Category } from "@/lib/api/categories"
+import { getCategoryCourses, CategoryCourse } from "@/lib/api/category-courses"
+import { submitEnquiry, TimeSlot } from "@/lib/api/enquiry"
+import { toast } from "sonner"
+
 // ============ DATA ============
 const qualifications = ["10th", "12th", "Diploma", "Bachelor's Degree", "Master's Degree", "PhD"]
-
-const categoriesWithCourses = [
-    { name: "Engineering", courses: ["B.Tech (Bachelor of Technology)", "M.Tech (Master of Technology)", "BE (Bachelor of Engineering)", "ME (Master of Engineering)", "Diploma in Engineering"] },
-    { name: "Law", courses: ["LLB (Bachelor of Laws)", "LLM (Master of Laws)", "BA LLB (Integrated)", "BBA LLB (Integrated)"] },
-    { name: "Agriculture", courses: ["B.Sc Agriculture", "M.Sc Agriculture", "B.Tech Agricultural Engineering"] },
-    { name: "Medical", courses: ["MBBS (Bachelor of Medicine)", "BDS (Bachelor of Dental Surgery)", "BAMS (Ayurvedic Medicine)", "BHMS (Homeopathic Medicine)", "B.Sc Nursing", "Pharm.D (Doctor of Pharmacy)"] },
-    { name: "Design", courses: ["B.Des (Bachelor of Design)", "M.Des (Master of Design)", "BFA (Bachelor of Fine Arts)", "MFA (Master of Fine Arts)"] },
-    { name: "Mass Communication & Media", courses: ["BJMC (Bachelor of Journalism)", "MJMC (Master of Journalism)", "BMM (Bachelor of Mass Media)", "BA in Media Studies"] },
-    { name: "Management", courses: ["MBA (Master of Business Admin)", "BBA (Bachelor of Business Admin)", "PGDM (Post Graduate Diploma)", "Executive MBA"] },
-    { name: "Architecture", courses: ["B.Arch (Bachelor of Architecture)", "M.Arch (Master of Architecture)", "M.Plan (Master of Planning)"] },
-    { name: "Vocational & Skill-Based", courses: ["ITI Courses", "Polytechnic Diploma", "B.Voc (Bachelor of Vocation)", "Skill Development Programs"] },
-]
 
 const countriesData = {
     India: { isd: "+91", states: ["Andhra Pradesh", "Arunachal Pradesh", "Assam", "Bihar", "Chhattisgarh", "Delhi", "Goa", "Gujarat", "Haryana", "Himachal Pradesh", "Jharkhand", "Karnataka", "Kerala", "Madhya Pradesh", "Maharashtra", "Manipur", "Meghalaya", "Mizoram", "Nagaland", "Odisha", "Punjab", "Rajasthan", "Sikkim", "Tamil Nadu", "Telangana", "Tripura", "Uttar Pradesh", "Uttarakhand", "West Bengal"] },
     Nepal: { isd: "+977", states: ["Koshi Province", "Madhesh Province", "Bagmati Province", "Gandaki Province", "Lumbini Province", "Karnali Province", "Sudurpashchim Province"] },
     "Sri Lanka": { isd: "+94", states: ["Central Province", "Eastern Province", "Northern Province", "North Central Province", "North Western Province", "Sabaragamuwa Province", "Southern Province", "Uva Province", "Western Province"] },
 }
-
 const countries = Object.keys(countriesData) as (keyof typeof countriesData)[]
-const timeSlots = ["10AM - 11AM", "11AM - 12PM", "12PM - 01PM", "01PM - 02PM", "02PM - 03PM", "03PM - 04PM", "04PM - 05PM", "05PM - 06PM", "06PM - 07PM", "07PM - 08PM"]
+const timeSlots = [TimeSlot.MORNING, TimeSlot.AFTERNOON, TimeSlot.EVENING]
 
 // ============ COMMON STYLES ============
 const labelClass = "block text-sm font-medium text-[#252641] mb-1.5"
@@ -53,15 +45,14 @@ const FormLabel = ({ children }: { children: React.ReactNode }) => (
 )
 
 const FormSelect = ({
-    label, placeholder, options, value, onChange, disabled, useValueAsKey
+    label, placeholder, options, value, onChange, disabled
 }: {
     label: string
     placeholder: string
-    options: string[]
+    options: { label: string; value: string }[] | string[]
     value?: string
     onChange?: (val: string) => void
     disabled?: boolean
-    useValueAsKey?: boolean
 }) => (
     <div>
         <FormLabel>{label}</FormLabel>
@@ -70,38 +61,84 @@ const FormSelect = ({
                 <SelectValue placeholder={placeholder} />
             </SelectTrigger>
             <SelectContent>
-                {options.map((opt) => (
-                    <SelectItem key={opt} value={useValueAsKey ? opt : opt.toLowerCase()}>
-                        {opt}
-                    </SelectItem>
-                ))}
+                {options.map((opt) => {
+                    const isString = typeof opt === 'string'
+                    const optValue = isString ? opt : opt.value
+                    const optLabel = isString ? opt : opt.label
+                    return (
+                        <SelectItem key={optValue} value={optValue}>
+                            {optLabel}
+                        </SelectItem>
+                    )
+                })}
             </SelectContent>
         </Select>
     </div>
 )
 
-const FormInput = ({ label, placeholder, type = "text" }: { label: string; placeholder: string; type?: string }) => (
+const FormInput = ({ 
+    label, placeholder, type = "text", value, onChange, required 
+}: { 
+    label: string; 
+    placeholder: string; 
+    type?: string;
+    value?: string;
+    onChange?: (e: React.ChangeEvent<HTMLInputElement>) => void;
+    required?: boolean;
+}) => (
     <div>
         <FormLabel>{label}</FormLabel>
-        <Input type={type} placeholder={placeholder} className={inputClass} />
+        <Input 
+            type={type} 
+            placeholder={placeholder} 
+            className={inputClass} 
+            value={value}
+            onChange={onChange}
+            required={required}
+        />
     </div>
 )
 
 // ============ MAIN COMPONENT ============
 // ============ INTERNAL FORM CONTENT ============
 export function EnquiryFormContent({ onSuccess }: { onSuccess?: () => void }) {
-    const [selectedTime, setSelectedTime] = useState("11AM - 12PM")
+    // API Data
+    const [categories, setCategories] = useState<Category[]>([])
+    const [allCourses, setAllCourses] = useState<CategoryCourse[]>([])
+    
+    // Form State
+    const [name, setName] = useState("")
+    const [email, setEmail] = useState("")
+    const [contactNumber, setContactNumber] = useState("")
+    const [highestQualification, setHighestQualification] = useState("")
+    const [selectedTime, setSelectedTime] = useState<TimeSlot>(TimeSlot.MORNING)
     const [selectedCategory, setSelectedCategory] = useState("")
     const [selectedCourse, setSelectedCourse] = useState("")
     const [selectedCountry, setSelectedCountry] = useState<keyof typeof countriesData>("India")
     const [selectedState, setSelectedState] = useState("")
+    
+    const [isSubmitting, setIsSubmitting] = useState(false)
 
-    const availableCourses = selectedCategory
-        ? categoriesWithCourses.find(cat => cat.name === selectedCategory)?.courses || []
-        : []
-
+    // Derived Data
+    const availableCourses = allCourses.filter(course => course.categoryId === selectedCategory)
     const availableStates = countriesData[selectedCountry]?.states || []
     const isdCode = countriesData[selectedCountry]?.isd || "+91"
+
+    useEffect(() => {
+        const fetchData = async () => {
+            try {
+                const [cats, courses] = await Promise.all([
+                    getCategories(),
+                    getCategoryCourses()
+                ]);
+                setCategories(cats);
+                setAllCourses(courses);
+            } catch (error) {
+                console.error("Failed to fetch initial data:", error);
+            }
+        };
+        fetchData();
+    }, []);
 
     const handleCategoryChange = (value: string) => {
         setSelectedCategory(value)
@@ -113,10 +150,35 @@ export function EnquiryFormContent({ onSuccess }: { onSuccess?: () => void }) {
         setSelectedState("")
     }
 
-    const handleSubmit = (e: React.FormEvent) => {
+    const handleSubmit = async (e: React.FormEvent) => {
         e.preventDefault()
-        console.log("Form submitted")
-        if (onSuccess) onSuccess()
+        
+        if (!name || !email || !contactNumber || !selectedCountry || !selectedState || 
+            !highestQualification || !selectedCategory || !selectedCourse || !selectedTime) {
+            toast.error("Please fill all the required fields");
+            return;
+        }
+
+        setIsSubmitting(true);
+        try {
+            await submitEnquiry({
+                name,
+                email,
+                country: selectedCountry,
+                state: selectedState,
+                contactNumber: `${contactNumber}`, // optionally prepend ISD code if backend doesn't, but schema just says 'Contact number'
+                highestQualification,
+                preferredCategoryId: selectedCategory,
+                preferredCourseId: selectedCourse,
+                preferredTime: selectedTime,
+            });
+            toast.success("Enquiry submitted successfully!");
+            if (onSuccess) onSuccess();
+        } catch (error: any) {
+            toast.error(error.message || "Failed to submit enquiry. Please try again.");
+        } finally {
+            setIsSubmitting(false);
+        }
     }
 
     return (
@@ -143,8 +205,21 @@ export function EnquiryFormContent({ onSuccess }: { onSuccess?: () => void }) {
                     <form onSubmit={handleSubmit} className="space-y-5">
                         {/* Row 1: Name & Email */}
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-                            <FormInput label="Name" placeholder="Jaims Smith" />
-                            <FormInput label="Email" placeholder="jaims@gmail.com" type="email" />
+                            <FormInput 
+                                label="Name" 
+                                placeholder="Jaims Smith" 
+                                value={name} 
+                                onChange={e => setName(e.target.value)} 
+                                required
+                            />
+                            <FormInput 
+                                label="Email" 
+                                placeholder="jaims@gmail.com" 
+                                type="email" 
+                                value={email} 
+                                onChange={e => setEmail(e.target.value)}
+                                required
+                            />
                         </div>
 
                         {/* Row 2: Country & Contact */}
@@ -155,7 +230,6 @@ export function EnquiryFormContent({ onSuccess }: { onSuccess?: () => void }) {
                                 options={countries}
                                 value={selectedCountry}
                                 onChange={handleCountryChange}
-                                useValueAsKey
                             />
                             <div>
                                 <FormLabel>Contact Number</FormLabel>
@@ -163,21 +237,32 @@ export function EnquiryFormContent({ onSuccess }: { onSuccess?: () => void }) {
                                     <div className="flex items-center justify-center px-3 h-11 bg-gray-100 border border-r-0 border-[rgba(0,0,0,0.25)] rounded-l-lg text-sm font-medium text-[#252641] min-w-[60px]">
                                         {isdCode}
                                     </div>
-                                    <Input placeholder="9876543210" className="h-11 rounded-l-none rounded-r-lg border-[rgba(0,0,0,0.25)] bg-white flex-1" />
+                                    <Input 
+                                        placeholder="9876543210" 
+                                        className="h-11 rounded-l-none rounded-r-lg border-[rgba(0,0,0,0.25)] bg-white flex-1" 
+                                        value={contactNumber}
+                                        onChange={e => setContactNumber(e.target.value)}
+                                        required
+                                    />
                                 </div>
                             </div>
                         </div>
 
                         {/* Row 3: Qualification & State */}
                         <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-                            <FormSelect label="Highest Qualification" placeholder="Select Qualification" options={qualifications} />
+                            <FormSelect 
+                                label="Highest Qualification" 
+                                placeholder="Select Qualification" 
+                                options={qualifications} 
+                                value={highestQualification}
+                                onChange={setHighestQualification}
+                            />
                             <FormSelect
                                 label="Select State/Province"
                                 placeholder="Select State"
                                 options={availableStates}
                                 value={selectedState}
                                 onChange={setSelectedState}
-                                useValueAsKey
                             />
                         </div>
 
@@ -186,19 +271,17 @@ export function EnquiryFormContent({ onSuccess }: { onSuccess?: () => void }) {
                             <FormSelect
                                 label="Select a Category of Interest"
                                 placeholder="Select Category"
-                                options={categoriesWithCourses.map(c => c.name)}
+                                options={categories.map(c => ({ label: c.name, value: c.id }))}
                                 value={selectedCategory}
                                 onChange={handleCategoryChange}
-                                useValueAsKey
                             />
                             <FormSelect
                                 label="Select a Course of Interest"
                                 placeholder={selectedCategory ? "Select Course" : "First select a category"}
-                                options={availableCourses}
+                                options={availableCourses.map(c => ({ label: c.courseName, value: c.id }))}
                                 value={selectedCourse}
                                 onChange={setSelectedCourse}
                                 disabled={!selectedCategory}
-                                useValueAsKey
                             />
                         </div>
 
@@ -226,9 +309,10 @@ export function EnquiryFormContent({ onSuccess }: { onSuccess?: () => void }) {
                         <div className="flex justify-center pt-2">
                             <Button
                                 type="submit"
-                                className="bg-[#5b72ee] hover:bg-[#4a61dd] text-white px-12 py-5 rounded-lg cursor-pointer text-base font-medium shadow-md hover:shadow-lg transition-all"
+                                disabled={isSubmitting}
+                                className={`bg-[#5b72ee] hover:bg-[#4a61dd] text-white px-12 py-5 rounded-lg cursor-pointer text-base font-medium shadow-md hover:shadow-lg transition-all ${isSubmitting ? 'opacity-70 cursor-not-allowed' : ''}`}
                             >
-                                Submit Enquiry
+                                {isSubmitting ? "Submitting..." : "Submit Enquiry"}
                             </Button>
                         </div>
                     </form>
@@ -258,3 +342,4 @@ export function EnquiryForm({ trigger }: EnquiryFormProps) {
         </Dialog>
     )
 }
+
