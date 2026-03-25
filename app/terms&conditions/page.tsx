@@ -71,7 +71,7 @@ export default function TermsAndConditionsPage() {
                                         <a href="#no-advice" className="hover:text-primary transition-colors">4. No Professional or Statutory Advice</a>
                                         <a href="#ip-rights" className="hover:text-primary transition-colors">5. Intellectual Property Rights</a>
                                         <a href="#privacy" className="hover:text-primary transition-colors">6. Privacy &amp; Data Protection</a>
-                                        <a href="#third-party" className="hover:text-primary transition-colors">7. Third-Party Links</a>
+                                        <a href="#third-party" className="hover:text-primary transition-colors">7. Third-Party Links &amp; Content </a>
                                         <a href="#disclaimer" className="hover:text-primary transition-colors">8. Disclaimer of Warranties</a>
                                         <a href="#liability" className="hover:text-primary transition-colors">9. Limitation of Liability</a>
                                         <a href="#indemnity" className="hover:text-primary transition-colors">10. Indemnity</a>
@@ -84,15 +84,15 @@ export default function TermsAndConditionsPage() {
                             </div>
 
                             {/* Main Text */}
-                            <div className="flex-1 prose prose-slate dark:prose-invert max-w-none font-poppins">
+                           <div className="flex-1 prose max-w-none font-poppins text-black dark:text-white">
                                 <div className="space-y-12">
 
                                     <section id="introduction" className="scroll-mt-24">
                                         <h2 className="text-2xl font-bold font-heading mb-4">1. Introduction</h2>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed">
                                             These Terms and Conditions (&quot;Terms&quot;) govern the access to and use of the website https://regionalacademy.co.in (hereinafter referred to as &quot;the Website&quot;) operated by Regional Academy (hereinafter referred to as &quot;We&quot;, &quot;Us&quot;, or &quot;Our&quot;). These Terms constitute a legally binding agreement between the Website and any person accessing, browsing, or using the Website (hereinafter referred to as &quot;User&quot;, &quot;You&quot;, or &quot;Your&quot;).
                                         </p>
-                                        <p className="text-muted-foreground leading-relaxed mt-4">
+                                        <p className="text-black leading-relaxed mt-4">
                                             By accessing or using the Website in any manner whatsoever, the User expressly acknowledges that they have read, understood, and agreed to be bound by these Terms, the Privacy Policy, and all applicable laws in force in India. If the User does not agree to these Terms, they must immediately discontinue use of the Website.
                                         </p>
                                     </section>
@@ -106,10 +106,10 @@ export default function TermsAndConditionsPage() {
                                             </div>
                                             <h2 className="text-2xl font-bold font-heading m-0">2. Nature and Scope of Services</h2>
                                         </div>
-                                        <p className="text-muted-foreground leading-relaxed mb-4">
+                                        <p className="text-black leading-relaxed  mb-4">
                                             The Website functions solely as an informational and guidance platform providing general information relating to educational institutions, courses, admission processes, and career-related content. The Website does not operate as a university, college, statutory authority, admission-granting body, or examination-conducting authority.
                                         </p>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed ">
                                             The User expressly acknowledges that the Website does not guarantee admission, enrollment, placement, scholarship, academic success, or any specific outcome. All information provided on the Website is indicative, advisory, and subject to change without notice.
                                         </p>
                                     </section>
@@ -123,10 +123,10 @@ export default function TermsAndConditionsPage() {
                                             </div>
                                             <h2 className="text-2xl font-bold font-heading m-0">3. User Eligibility and Obligations</h2>
                                         </div>
-                                        <p className="text-muted-foreground leading-relaxed mb-4">
+                                        <p className="text-black leading-relaxed mb-4">
                                             The User represents and warrants that they are legally competent to enter into a binding contract under Indian law. In the case of a minor, access to the Website shall be deemed to be under the supervision and consent of a parent or legal guardian.
                                         </p>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed">
                                             The User agrees to provide accurate, complete, and truthful information while using the Website and shall be solely responsible for any consequences arising out of submission of false, misleading, or incomplete information. The User shall not misuse the Website, interfere with its operation, or attempt to gain unauthorized access to any part of the Website or its systems.
                                         </p>
                                     </section>
@@ -140,10 +140,10 @@ export default function TermsAndConditionsPage() {
                                             </div>
                                             <h2 className="text-2xl font-bold font-heading m-0">4. No Professional or Statutory Advice</h2>
                                         </div>
-                                        <p className="text-muted-foreground leading-relaxed mb-4">
+                                        <p className="text-black leading-relaxed mb-4">
                                             The information provided on the Website shall not be construed as professional, legal, academic, or statutory advice. The User is advised to independently verify information from official sources such as universities, regulatory bodies, or government authorities before making any decision.
                                         </p>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed">
                                             The Website disclaims all responsibility for decisions taken by the User based on the information available on the Website.
                                         </p>
                                     </section>
@@ -157,10 +157,10 @@ export default function TermsAndConditionsPage() {
                                             </div>
                                             <h2 className="text-2xl font-bold font-heading m-0">5. Intellectual Property Rights</h2>
                                         </div>
-                                        <p className="text-muted-foreground leading-relaxed mb-4">
+                                        <p className="text-black leading-relaxed mb-4">
                                             All content available on the Website, including but not limited to text, graphics, logos, design elements, layout, software, and data, is the exclusive property of the Website or its licensors and is protected under applicable intellectual property laws.
                                         </p>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed">
                                             The User shall not copy, reproduce, distribute, modify, publish, transmit, or exploit any content from the Website without prior written permission. Unauthorized use shall constitute a violation of intellectual property laws and these Terms.
                                         </p>
                                     </section>
@@ -174,7 +174,7 @@ export default function TermsAndConditionsPage() {
                                             </div>
                                             <h2 className="text-2xl font-bold font-heading m-0">6. Privacy and Data Protection</h2>
                                         </div>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed">
                                             The collection, use, storage, and processing of personal data provided by the User shall be governed strictly by the Privacy Policy of the Website, which forms an integral part of these Terms. By using the Website, the User expressly consents to such processing in accordance with the Privacy Policy and applicable laws.
                                         </p>
                                     </section>
@@ -188,7 +188,7 @@ export default function TermsAndConditionsPage() {
                                             </div>
                                             <h2 className="text-2xl font-bold font-heading m-0">7. Third-Party Links and Content</h2>
                                         </div>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed">
                                             The Website may contain links to third-party websites or resources for informational purposes. The Website does not control, endorse, or assume responsibility for the content, privacy practices, or accuracy of such third-party websites. Accessing third-party links shall be at the sole risk of the User.
                                         </p>
                                     </section>
@@ -202,10 +202,10 @@ export default function TermsAndConditionsPage() {
                                             </div>
                                             <h2 className="text-2xl font-bold font-heading m-0">8. Disclaimer of Warranties</h2>
                                         </div>
-                                        <p className="text-muted-foreground leading-relaxed mb-4">
+                                        <p className="text-black leading-relaxed mb-4">
                                             The Website is provided on an &quot;as is&quot; and &quot;as available&quot; basis. The Website makes no representations or warranties of any kind, express or implied, including but not limited to warranties of accuracy, completeness, reliability, fitness for a particular purpose, or uninterrupted availability.
                                         </p>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed">
                                             The Website does not warrant that the information provided will be error-free, up-to-date, or suitable for the User&apos;s specific requirements.
                                         </p>
                                     </section>
@@ -219,10 +219,10 @@ export default function TermsAndConditionsPage() {
                                             </div>
                                             <h2 className="text-2xl font-bold font-heading m-0">9. Limitation of Liability</h2>
                                         </div>
-                                        <p className="text-muted-foreground leading-relaxed mb-4">
+                                        <p className="text-black leading-relaxed mb-4">
                                             To the maximum extent permitted by law, the Website, its owners, affiliates, officers, employees, and agents shall not be liable for any direct, indirect, incidental, consequential, special, or punitive damages arising out of or in connection with the use of or inability to use the Website, reliance on information provided, unauthorized access to data, or any third-party actions.
                                         </p>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed">
                                             The User expressly agrees that any use of the Website is entirely at their own risk.
                                         </p>
                                     </section>
@@ -236,7 +236,7 @@ export default function TermsAndConditionsPage() {
                                             </div>
                                             <h2 className="text-2xl font-bold font-heading m-0">10. Indemnity</h2>
                                         </div>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed">
                                             The User agrees to indemnify, defend, and hold harmless the Website, its owners, affiliates, employees, and agents from and against any claims, losses, damages, liabilities, costs, or expenses arising out of the User&apos;s breach of these Terms, violation of applicable laws, or misuse of the Website.
                                         </p>
                                     </section>
@@ -250,7 +250,7 @@ export default function TermsAndConditionsPage() {
                                             </div>
                                             <h2 className="text-2xl font-bold font-heading m-0">11. Suspension and Termination</h2>
                                         </div>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed">
                                             The Website reserves the right to suspend or terminate access to the Website, without prior notice, if the User is found to be in violation of these Terms, applicable laws, or engaged in activities that may harm the Website or other users.
                                         </p>
                                     </section>
@@ -264,7 +264,7 @@ export default function TermsAndConditionsPage() {
                                             </div>
                                             <h2 className="text-2xl font-bold font-heading m-0 text-primary">12. Grievance Redressal</h2>
                                         </div>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed">
                                             Any grievance, complaint, or concern relating to the Website, services, content, or data handling shall be addressed to the designated Grievance Officer as mentioned in the Privacy Policy. Complaints shall be resolved in accordance with applicable law.
                                         </p>
                                     </section>
@@ -278,7 +278,7 @@ export default function TermsAndConditionsPage() {
                                             </div>
                                             <h2 className="text-2xl font-bold font-heading m-0">13. Severability</h2>
                                         </div>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed">
                                             If any provision of these Terms is held to be invalid or unenforceable by a competent court, such provision shall be severed, and the remaining provisions shall continue to remain in full force and effect.
                                         </p>
                                     </section>
@@ -287,13 +287,13 @@ export default function TermsAndConditionsPage() {
 
                                     <section id="amendments" className="scroll-mt-24">
                                         <h2 className="text-2xl font-bold font-heading mb-4">14. Amendments</h2>
-                                        <p className="text-muted-foreground leading-relaxed">
+                                        <p className="text-black leading-relaxed">
                                             The Website reserves the right to amend or modify these Terms at any time without prior notice. Continued use of the Website after such modification shall constitute deemed acceptance of the revised Terms.
                                         </p>
                                     </section>
 
                                     <div className="bg-primary/5 p-6 rounded-xl border border-primary/10 mt-8">
-                                        <p className="text-sm text-center text-muted-foreground">
+                                        <p className="text-sm text-center text-black leading-relaxed">
                                             By proceeding with our services, you acknowledge that you have read, understood, and agreed to these Terms and Conditions.
                                         </p>
                                     </div>

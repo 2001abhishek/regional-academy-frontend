@@ -1,161 +1,138 @@
-import { Metadata } from "next"
 import Image from "next/image"
-import {
-  ArrowRight,
-  Globe,
-  MapPin,
-  GraduationCap,
-  Leaf,
-  Tractor,
-  Droplets,
-  Wheat,
-  Sprout,
-  Bug
-} from "lucide-react"
-
+import Link from "next/link"
+import { ArrowRight } from "lucide-react"
+import { Metadata } from "next"
+import { TrendingUp, Globe, Zap } from "lucide-react"
 import { Button } from "@/components/ui/button"
-import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card"
-import { Badge } from "@/components/ui/badge"
-import { icon } from "leaflet"
+import { Card, CardContent } from "@/components/ui/card"
 
 export const metadata: Metadata = {
   title: "Agriculture | Regional Academy",
   description:
-    "Explore Agriculture courses, career opportunities, specializations, and top colleges in India and abroad.",
+    "Explore Agriculture courses, top specializations, entrance exams, and career opportunities in India and abroad.",
 }
-const specializations = [
+
+const programs = [
   {
-    title: "Agronomy",
-    description: "Crop production, soil management, and sustainable farming practices.",
-    icon: "/courses/agriculture/agronomy.svg",
-    type: "image",
-  },
-  {
-    title: "Horticulture",
-    description: "Fruit, vegetable, plantation, and ornamental crop cultivation.",
-    icon: "/courses/agriculture/horticulture.svg",
-    type: "image",
+    title: "B.Sc Agriculture",
+    image: "/courses/agriculture/bsc-agriculture.png",
+    salary: "₹4–10 LPA",
+    exam: "ICAR / State CET",
   },
   {
     title: "Agricultural Engineering",
-    description: "Farm machinery, irrigation systems, and agricultural infrastructure.",
-    icon: "/courses/agriculture/agricultural-engineering.svg",
-    type: "image",
+    image: "/courses/agriculture/agri-engineering.png",
+    salary: "₹5–12 LPA",
+    exam: "JEE / ICAR",
   },
   {
-    title: "Soil Science",
-    description: "Soil fertility, conservation, and nutrient management.",
-    icon: "/courses/agriculture/soil-science.svg",
-    type: "image",
+    title: "Horticulture",
+    image: "/courses/agriculture/horticulture.png",
+    salary: "₹3–8 LPA",
+    exam: "ICAR / State CET",
   },
   {
-    title: "Plant Pathology",
-    description: "Crop disease management and plant health protection.",
-    icon: Bug,
-    type: "icon",
-    isLucide: true,
-  },
-  {
-    title: "Agricultural Economics",
-    description: "Farm management, agri-business, and rural development.",
-    icon: "/courses/agriculture/agricultural-economics.svg",
-    type: "image",
-  },
-  {
-    title: "Irrigation & Water Management",
-    description: "Water resource management and modern irrigation techniques.",
-    icon: "/courses/agriculture/irrigation-water-management.svg",
-    type: "image",
-  },
-  {
-    title: "Agri-Business Management",
-    description: "Food supply chains, agri-entrepreneurship, and marketing.",
-    icon: "/courses/agriculture/agri-business-management.svg",
-    type: "image",
+    title: "Agribusiness Management",
+    image: "/courses/agriculture/agribusiness.png",
+    salary: "₹6–15 LPA",
+    exam: "ICAR AIEEA / CAT",
   },
 ]
+
 export default function AgriculturePage() {
   return (
     <main className="min-h-screen bg-background">
 
-      {/* Hero Section */}
-      <section className="relative py-20 md:py-32 overflow-hidden bg-primary/5">
-        <div className="absolute inset-0 bg-grid-black/[0.02] -z-10" />
-        <div className="container px-4 md:px-6 mx-auto">
-          <div className="flex flex-col items-center text-center max-w-3xl mx-auto space-y-6">
-            <Badge
-              variant="outline"
-              className="px-4 py-1.5 text-sm border-primary/20 bg-primary/10 text-primary rounded-full"
-            >
-              Food • Farming • Sustainability
-            </Badge>
+      {/* 1️⃣ HERO SECTION */}
+      <section className="relative min-h-screen flex items-center justify-center text-white overflow-hidden">
 
-            <h1 className="text-4xl md:text-6xl font-heading font-bold tracking-tight text-foreground">
-              Shaping the <span className="text-primary">Future of Agriculture</span>
-            </h1>
+        <Image
+          src="/courses/agriculture/agriculture-hero.png"
+          alt="Agriculture Students in Field Research"
+          fill
+          priority
+          className="object-cover object-center"
+        />
 
-            <p className="text-lg md:text-xl text-muted-foreground leading-relaxed">
-              Agriculture combines science, technology, and sustainability to
-              ensure food security and rural development.
-            </p>
+        <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/70" />
 
-            <div className="flex flex-col sm:flex-row gap-4 pt-4">
-              <Button size="lg" className="rounded-full px-8">
-                Explore Courses <ArrowRight className="ml-2 h-4 w-4" />
-              </Button>
-              <Button size="lg" variant="outline" className="rounded-full px-8">
-                Get Counseling
-              </Button>
-            </div>
+        <div className="relative z-10 text-center max-w-4xl px-6">
+
+          <span className="inline-block mb-6 px-4 py-1.5 rounded-full bg-white/20 backdrop-blur-md text-sm">
+            Agriculture 2026 Admissions
+          </span>
+
+          <h1 className="text-5xl md:text-7xl font-extrabold tracking-tight leading-[1.1] mb-6">
+            Grow Your Future with{" "}
+            <span className="text-blue-400">Agriculture</span>
+          </h1>
+
+          <p className="text-lg md:text-xl text-white/80 mb-10">
+            Discover top colleges, entrance exams, and rewarding careers in agriculture and agribusiness.
+          </p>
+
+          <div className="flex flex-col sm:flex-row justify-center gap-6">
+            <Button className="rounded-full px-8 bg-gradient-to-r from-blue-600 to-indigo-600 text-white">
+              Explore Specializations
+            </Button>
+
+            <Button asChild className="rounded-full px-8 bg-white text-primary hover:bg-gray-200">
+              <Link href="/get-free-counselling">
+                Get Free Counseling
+              </Link>
+            </Button>
           </div>
+
         </div>
       </section>
 
-      {/* About Agriculture */}
-      <section className="py-16 md:py-24">
-        <div className="container px-4 md:px-6 mx-auto">
-          <div className="grid md:grid-cols-2 gap-12 items-center">
-            <div className="space-y-6">
-              <h2 className="text-3xl md:text-4xl font-heading font-bold">
-                What is Agriculture?
-              </h2>
 
-              <div className="space-y-4 text-muted-foreground text-lg leading-relaxed">
-                <p>
-                  Agriculture is the science and practice of cultivating crops,
-                  raising livestock, and managing natural resources for food
-                  production.
+      {/* 2️⃣ WHY CHOOSE AGRICULTURE */}
+      <section className="relative py-24 overflow-hidden bg-gradient-to-b from-gray-50 via-white to-gray-100">
+
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(99,102,241,0.08),transparent_60%)] pointer-events-none" />
+
+        <div className="relative container mx-auto px-4 text-center">
+
+          <h2 className="text-4xl font-bold mb-16 tracking-tight">
+            Why Choose Agriculture?
+          </h2>
+
+          <div className="grid md:grid-cols-3 gap-10">
+
+            {/* Card 1 */}
+            <div className="group relative p-10 rounded-2xl bg-white shadow-md hover:shadow-2xl transition-all duration-500 hover:-translate-y-3">
+              <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-primary/5 to-indigo-500/10 opacity-0 group-hover:opacity-100 transition duration-500" />
+              <div className="relative z-10">
+                <TrendingUp className="mx-auto w-12 h-12 text-primary mb-6 group-hover:scale-110 transition-transform duration-300" />
+                <h3 className="text-xl font-bold mb-4">High Growth Sector</h3>
+                <p className="text-muted-foreground leading-relaxed">
+                  Agriculture is essential for global food security and economic stability.
                 </p>
-                <p>
-                  Modern agriculture integrates biotechnology, engineering,
-                  sustainability, and agribusiness to feed a growing population.
+              </div>
+            </div>
+
+            {/* Card 2 */}
+            <div className="group relative p-10 rounded-2xl bg-white shadow-md hover:shadow-2xl transition-all duration-500 hover:-translate-y-3">
+              <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-blue-500/5 to-purple-500/10 opacity-0 group-hover:opacity-100 transition duration-500" />
+              <div className="relative z-10">
+                <Globe className="mx-auto w-12 h-12 text-primary mb-6 group-hover:scale-110 transition-transform duration-300" />
+                <h3 className="text-xl font-bold mb-4">Global Demand</h3>
+                <p className="text-muted-foreground leading-relaxed">
+                  Opportunities in research, agribusiness, sustainability, and exports.
                 </p>
               </div>
-
-              <div className="flex gap-4 pt-2">
-                <div className="flex items-center gap-2 text-sm font-medium">
-                  <div className="h-2 w-2 rounded-full bg-primary" />
-                  Sustainability
-                </div>
-                <div className="flex items-center gap-2 text-sm font-medium">
-                  <div className="h-2 w-2 rounded-full bg-primary" />
-                  Innovation
-                </div>
-                <div className="flex items-center gap-2 text-sm font-medium">
-                  <div className="h-2 w-2 rounded-full bg-primary" />
-                  Food Security
-                </div>
-              </div>
             </div>
 
-            <div className="relative h-[400px] w-full rounded-2xl overflow-hidden bg-muted shadow-2xl skew-y-1">
-              <div className="absolute inset-0 bg-gradient-to-br from-green-600 to-emerald-900 flex items-center justify-center p-8">
-                <Leaf className="text-white/20 w-64 h-64" />
-                <div className="absolute inset-0 bg-black/10 backdrop-blur-[1px]" />
-                <div className="relative z-10 text-white text-center">
-                  <p className="text-5xl font-bold">1B+</p>
-                  <p className="text-xl opacity-80">People Depend on Agriculture</p>
-                </div>
+            {/* Card 3 */}
+            <div className="group relative p-10 rounded-2xl bg-white shadow-md hover:shadow-2xl transition-all duration-500 hover:-translate-y-3">
+              <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-yellow-400/5 to-orange-400/10 opacity-0 group-hover:opacity-100 transition duration-500" />
+              <div className="relative z-10">
+                <Zap className="mx-auto w-12 h-12 text-primary mb-6 group-hover:scale-110 transition-transform duration-300" />
+                <h3 className="text-xl font-bold mb-4">Modern AgriTech</h3>
+                <p className="text-muted-foreground leading-relaxed">
+                  Smart farming, biotechnology, irrigation tech & sustainable agriculture.
+                </p>
               </div>
             </div>
 
@@ -163,186 +140,143 @@ export default function AgriculturePage() {
         </div>
       </section>
 
-      {/* Scope & Opportunities */}
-      <section className="py-16 bg-muted/30">
-        <div className="container px-4 md:px-6 mx-auto">
-          <div className="text-center max-w-2xl mx-auto mb-16">
-            <h2 className="text-3xl md:text-4xl font-heading font-bold mb-4">
-              Global Scope & Opportunities
-            </h2>
-            <p className="text-muted-foreground">
-              Agriculture professionals play a vital role in food systems and
-              rural economies worldwide.
-            </p>
-          </div>
 
-          <div className="grid md:grid-cols-2 gap-8">
-            <Card className="border-primary/10 shadow-lg hover:shadow-xl transition-all">
-              <CardHeader>
-                <MapPin className="w-10 h-10 text-orange-600 mb-4" />
-                <CardTitle className="text-2xl font-bold">
-                  Opportunities in India
-                </CardTitle>
-                <CardDescription>
-                  Farming, Research & Agri-Business
-                </CardDescription>
-              </CardHeader>
-              <CardContent className="space-y-3 text-muted-foreground">
-                <p>Government departments, research institutes, NGOs.</p>
-                <p>Agri-startups, fertilizer & seed companies.</p>
-              </CardContent>
-            </Card>
+      {/* 3️⃣ AGRICULTURE SALARY INSIGHTS */}
+      <section className="relative py-24 overflow-hidden bg-gradient-to-b from-gray-50 via-white to-gray-100">
 
-            <Card className="border-blue-500/10 shadow-lg hover:shadow-xl transition-all">
-              <CardHeader>
-                <Globe className="w-10 h-10 text-blue-600 mb-4" />
-                <CardTitle className="text-2xl font-bold">
-                  Opportunities Worldwide
-                </CardTitle>
-                <CardDescription>
-                  Global Food & Sustainability Sector
-                </CardDescription>
-              </CardHeader>
-              <CardContent className="space-y-3 text-muted-foreground">
-                <p>International research organizations & agribusiness firms.</p>
-                <p>Food security, climate resilience & sustainability roles.</p>
-              </CardContent>
-            </Card>
-          </div>
-        </div>
-      </section>
-          {/* SPECIALIZATIONS WITH IMAGES */}
-<section className="py-20 md:py-32">
-  <div className="container px-4 md:px-6 mx-auto">
-    <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_bottom,rgba(99,102,241,0.08),transparent_60%)] pointer-events-none" />
 
-      {specializations.map((spec, index) => (
-        <Card
-          key={index}
-          className="group flex flex-col sm:flex-row overflow-hidden hover:shadow-lg transition-all"
-        >
+        <div className="relative container mx-auto px-4 text-center">
 
-          {/* IMAGE / ICON */}
-          <div className="w-full sm:w-2/5 bg-muted/30 flex items-center justify-center p-6">
-            {spec.type === "image" ? (
-              <div className="relative w-40 h-40">
-                <Image
-                  src={spec.icon as string}
-                  alt={spec.title}
-                  fill
-                  className="object-contain"
-                />
-              </div>
-            ) : (
-              <spec.icon className="w-24 h-24 text-primary/80" />
-            )}
-          </div>
+          <h2 className="text-4xl font-bold mb-16 tracking-tight">
+            Agriculture Salary Insights
+          </h2>
 
-          {/* TEXT */}
-          <div className="px-6 py-8 sm:w-3/5">
-            <h3 className="text-2xl font-bold mb-3">{spec.title}</h3>
-            <p className="text-muted-foreground">{spec.description}</p>
-          </div>
+          <div className="grid md:grid-cols-3 gap-10">
 
-        </Card>
-      ))}
-
-    </div>
-  </div>
-</section>
-
-      {/* Top Colleges */}
-      <section className="py-20 bg-primary text-primary-foreground relative overflow-hidden">
-        <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1501004318641-b39e6451bec6?q=80&w=2070&auto=format&fit=crop')] bg-cover bg-center opacity-10 mix-blend-overlay" />
-
-        <div className="container px-4 md:px-6 mx-auto relative z-10">
-          <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-5xl font-heading font-bold mb-6">
-              World-Class Education
-            </h2>
-            <p className="text-primary-foreground/80 max-w-2xl mx-auto text-lg">
-              Study Agriculture at leading institutions focused on innovation and sustainability.
-            </p>
-          </div>
-
-          <div className="grid md:grid-cols-2 gap-12 lg:gap-24">
-
-            {/* India */}
-            <div className="bg-white/10 backdrop-blur-md rounded-2xl p-8 border border-white/20">
-              <div className="flex items-center gap-3 mb-8">
-                <div className="p-3 bg-white/20 rounded-lg">
-                  <span className="text-2xl">🇮🇳</span>
+            {[
+              { value: "₹4–8 LPA", label: "Average Agriculture Graduate" },
+              { value: "₹12+ LPA", label: "AgriTech & Research Roles" },
+              { value: "$70,000+", label: "Global Opportunities" },
+            ].map((item, i) => (
+              <div key={i} className="group relative p-10 rounded-2xl bg-white shadow-md hover:shadow-2xl transition-all duration-500 hover:-translate-y-3">
+                <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-primary/5 to-indigo-500/10 opacity-0 group-hover:opacity-100 transition duration-500" />
+                <div className="relative z-10">
+                  <p className="text-4xl font-bold text-primary mb-3 group-hover:scale-105 transition-transform duration-300">
+                    {item.value}
+                  </p>
+                  <p className="text-muted-foreground leading-relaxed">
+                    {item.label}
+                  </p>
                 </div>
-                <h3 className="text-2xl font-bold">Top Colleges in India</h3>
               </div>
-
-              <ul className="grid gap-3">
-                {[
-                  "Indian Agricultural Research Institute (IARI), Delhi",
-                  "Punjab Agricultural University, Ludhiana",
-                  "Tamil Nadu Agricultural University, Coimbatore",
-                  "Acharya N.G. Ranga Agricultural University",
-                  "GB Pant University of Agriculture & Technology",
-                ].map((college, idx) => (
-                  <li key={idx} className="flex items-center gap-3 text-lg font-medium">
-                    <div className="h-1.5 w-1.5 rounded-full bg-white/80" />
-                    {college}
-                  </li>
-                ))}
-              </ul>
-            </div>
-
-            {/* World */}
-            <div className="bg-white/10 backdrop-blur-md rounded-2xl p-8 border border-white/20">
-              <div className="flex items-center gap-3 mb-8">
-                <div className="p-3 bg-white/20 rounded-lg">
-                  <span className="text-2xl">🌍</span>
-                </div>
-                <h3 className="text-2xl font-bold">Top Colleges Worldwide</h3>
-              </div>
-
-              <ul className="grid gap-3">
-                {[
-                  "Wageningen University & Research, Netherlands",
-                  "University of California, Davis, USA",
-                  "Cornell University, USA",
-                  "University of Reading, UK",
-                  "University of Queensland, Australia",
-                ].map((college, idx) => (
-                  <li key={idx} className="flex items-center gap-3 text-lg font-medium">
-                    <div className="h-1.5 w-1.5 rounded-full bg-white/80" />
-                    {college}
-                  </li>
-                ))}
-              </ul>
-            </div>
+            ))}
 
           </div>
         </div>
       </section>
 
-      {/* CTA */}
+
+      {/* 4️⃣ POPULAR AGRICULTURE PROGRAMS */}
       <section className="py-24">
-        <div className="container px-4 md:px-6 mx-auto">
-          <div className="bg-[var(--dark-blue)] rounded-3xl p-12 md:p-16 text-center text-white relative overflow-hidden">
-            <div className="absolute top-0 right-0 p-16 opacity-10">
-              <GraduationCap className="w-64 h-64" />
-            </div>
+        <div className="container mx-auto px-4">
 
-            <div className="relative z-10 max-w-3xl mx-auto space-y-8">
-              <h2 className="text-3xl md:text-5xl font-bold font-heading">
-                Ready to Grow Your Career in Agriculture?
-              </h2>
-              <p className="text-lg md:text-xl text-white/80">
-                Get expert guidance on Agriculture colleges and career paths.
-              </p>
-              <Button
-                size="lg"
-                className="bg-white text-[var(--dark-blue)] hover:bg-gray-100 font-bold px-8 py-6 text-lg rounded-full"
+          <div className="flex items-center justify-between mb-16">
+  <h2 className="text-4xl font-bold tracking-tight">
+    Popular Agriculture Programs
+  </h2>
+
+  <Link
+    href="/agriculture/programs"
+    className="flex items-center gap-2 text-primary font-semibold hover:underline transition"
+  >
+    View All
+    <ArrowRight className="w-4 h-4" />
+  </Link>
+</div>
+
+          <div className="grid md:grid-cols-2 gap-10">
+            {programs.map((prog, i) => (
+              <Card key={i} className="overflow-hidden group hover:shadow-xl transition">
+                <div className="relative h-64 w-full overflow-hidden rounded-t-xl">
+                  <Image
+                    src={prog.image}
+                    alt={prog.title}
+                    fill
+                    className="object-cover transition-transform duration-500 hover:scale-105"
+                  />
+                </div>
+
+                <CardContent className="p-6 space-y-4">
+                  <h3 className="text-2xl font-bold">{prog.title}</h3>
+                  <div className="flex gap-6 text-sm text-muted-foreground">
+                    <span>📝 {prog.exam}</span>
+                    <span>💰 {prog.salary}</span>
+                    <span>⏳ 4 Years</span>
+                  </div>
+                  <Button variant="outline" className="mt-4">
+                    Explore {prog.title}
+                  </Button>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+
+        </div>
+      </section>
+
+
+      {/* 5️⃣ TOP AGRICULTURE ENTRANCE EXAMS */}
+      <section className="relative py-24 overflow-hidden bg-gradient-to-b from-white via-gray-50 to-gray-100">
+
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(99,102,241,0.08),transparent_60%)] pointer-events-none" />
+
+        <div className="relative container mx-auto px-4 text-center">
+
+          <h2 className="text-4xl font-bold mb-16 tracking-tight">
+            Top Agriculture Entrance Exams
+          </h2>
+
+          <div className="grid md:grid-cols-4 gap-8">
+            {["ICAR AIEEA", "State CET", "BHU UET", "SAUs Entrance"].map((exam, index) => (
+              <div
+                key={index}
+                className="group relative p-10 rounded-2xl bg-white shadow-md hover:shadow-2xl transition-all duration-500 hover:-translate-y-3 cursor-pointer"
               >
-                Book Free Counseling
-              </Button>
-            </div>
+                <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-primary/5 to-indigo-500/10 opacity-0 group-hover:opacity-100 transition duration-500" />
+                <div className="relative z-10">
+                  <h3 className="text-lg font-bold tracking-wide group-hover:scale-105 transition-transform duration-300">
+                    {exam}
+                  </h3>
+                  <div className="mt-4 h-1 w-10 bg-primary mx-auto rounded-full group-hover:w-20 transition-all duration-300" />
+                </div>
+              </div>
+            ))}
+          </div>
+
+        </div>
+      </section>
+
+
+      {/* 6️⃣ FINAL CTA SECTION */}
+      <section className="py-24 bg-gray-50">
+        <div className="container mx-auto px-4">
+          <div className="relative rounded-3xl bg-gradient-to-r from-indigo-200 via-purple-200 to-indigo-300 px-8 py-20 text-center shadow-lg">
+
+            <h2 className="text-4xl font-bold text-gray-900 mb-6 tracking-tight">
+              Confused About Choosing the Right Course?
+            </h2>
+
+            <p className="text-lg text-gray-700 max-w-2xl mx-auto mb-10 leading-relaxed">
+              Talk to our expert counselors and get personalized admission guidance tailored to your career goals.
+            </p>
+
+            <Link href="/get-free-counselling">
+              <button className="px-10 py-4 rounded-full bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-semibold shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300">
+                Get Free Counselling
+              </button>
+            </Link>
+
           </div>
         </div>
       </section>

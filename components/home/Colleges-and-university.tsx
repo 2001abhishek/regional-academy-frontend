@@ -63,15 +63,17 @@ export function CollegesSection() {
         {/* Header */}
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6 md:mb-8">
           <div>
-            <h2 className="font-heading text-xl md:text-2xl lg:text-3xl text-foreground">
-              Colleges & University's
-            </h2>
+            <Link href="/popular-colleges">
+  <h2 className="font-heading text-xl md:text-2xl lg:text-3xl text-foreground cursor-pointer hover:text-primary transition-colors">
+    Colleges & University's
+  </h2>
+</Link>
             <p className="text-sm md:text-base text-muted-foreground mt-1">
               Explore our Popular Colleges
             </p>
           </div>
           <button role="button" type="button" className="heading-button border-foreground hover:border-primary text-foreground hover:text-white transition-colors">
-            <Link href="/popular-colleges">Show All</Link>
+            <Link href="/popular-colleges">View All</Link>
           </button>
         </div>
 

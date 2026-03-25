@@ -3,7 +3,7 @@ import { Search, SlidersHorizontal, GraduationCap } from "lucide-react"
 import { CollegeWideCard, CollegeCardData } from "@/components/popular-colleges/college-wide-card"
 
 export const metadata: Metadata = {
-    title: "Popular Colleges & Universities | Regional Academy",
+    title: "Colleges & Universities | Regional Academy",
     description:
         "Explore top colleges and universities across India. Compare courses, fees, placements, and more. Find the right institution for your career.",
 }
@@ -24,7 +24,12 @@ const allColleges: CollegeCardData[] = [
         affiliation: "NAAC A++",
         description:
             "Kalinga Institute of Industrial Technology (KIIT) is a premier deemed-to-be university ranked 27th overall by NIRF 2025, offering world-class education across engineering, management, law, and medical sciences.",
-        tags: ["Deemed University", "NIRF #27"],
+        tags: [
+  "Deemed University",
+  "NAAC A++",
+  "NIRF 2025 Rank #27",
+  "Multidisciplinary"
+],
     },
     {
         name: "SOA University (Siksha 'O' Anusandhan)",
@@ -40,7 +45,11 @@ const allColleges: CollegeCardData[] = [
         affiliation: "NAAC A++",
         description:
             "Siksha 'O' Anusandhan (SOA) is a deemed-to-be university known for its strong emphasis on research and innovation, offering programs in engineering, medicine, pharmacy, and management.",
-        tags: ["Deemed University", "Research Focused"],
+        tags: [
+  "Deemed University",
+  "NAAC A++",
+  "Research Focused"
+],
     },
     {
         name: "Birla Global University",
@@ -56,7 +65,11 @@ const allColleges: CollegeCardData[] = [
         affiliation: "NAAC B",
         description:
             "Birla Global University (BGU), Bhubaneswar focuses on management, law, communication, and engineering with a fully residential campus and strong corporate connections.",
-        tags: ["Private University"],
+        tags: [
+  "Private University",
+  "NAAC B",
+  "Management Focused"
+],
     },
     {
         name: "C V Raman Global University",
@@ -72,7 +85,11 @@ const allColleges: CollegeCardData[] = [
         affiliation: "UGC",
         description:
             "C.V. Raman Global University offers a wide range of technical and management programs with a focus on building industry-ready professionals.",
-        tags: ["Private University"],
+        tags: [
+  "Private University",
+  "UGC Approved",
+  "Engineering & Management"
+],
     },
     {
         name: "Silicon University",
@@ -88,7 +105,11 @@ const allColleges: CollegeCardData[] = [
         affiliation: "UGC",
         description:
             "Silicon University is a well-regarded technology-focused institution in Odisha known for strong placement records and modern campus facilities.",
-        tags: ["Private University", "Tech Focused"],
+        tags: [
+  "Private University",
+  "UGC Approved",
+  "Engineering Focused"
+],
     },
     {
         name: "DRIEMS University",
@@ -120,7 +141,11 @@ const allColleges: CollegeCardData[] = [
         affiliation: "NAAC A++",
         description:
             "Lovely Professional University (LPU) is one of the largest single-campus universities in India, offering 150+ programs across engineering, management, design, sciences, and more. Known for its vibrant campus life and world-class placement record.",
-        tags: ["Private University", "NIRF Ranked", "Mega Campus"],
+        tags: [
+  "Private University",
+  "NAAC A",
+  "Technical University"
+],
     },
     {
   name: "GIET Khordha",
@@ -136,7 +161,11 @@ const allColleges: CollegeCardData[] = [
   affiliation: "AICTE Approved",
   description:
     "GIET Khordha is a leading engineering institution in Odisha offering undergraduate and postgraduate programs in engineering, management and applied sciences with strong industry exposure.",
-  tags: ["Engineering College", "AICTE Approved", "Odisha"],
+  tags: [
+  "Engineering College",
+  "AICTE Approved",
+  "BPUT Affiliated"
+],
 },
 {
   name: "Government Engineering College (GEC) Autonomous",
@@ -152,7 +181,11 @@ const allColleges: CollegeCardData[] = [
   affiliation: "Autonomous | AICTE Approved",
   description:
     "Government Engineering College (GEC) Autonomous is a reputed public engineering institution in Odisha offering undergraduate and postgraduate programs in core engineering disciplines. The college is known for academic excellence, experienced faculty, and consistent placement performance.",
-  tags: ["Government College", "Autonomous", "Engineering"],
+  tags: [
+  "Government College",
+  "Autonomous",
+  "AICTE Approved"
+],
 },
 {
   name: "Aryan Institute of Engineering & Technology",
@@ -168,7 +201,11 @@ const allColleges: CollegeCardData[] = [
   affiliation: "AICTE Approved | BPUT Affiliated",
   description:
     "Aryan Institute of Engineering & Technology, Bhubaneswar is a recognized private engineering institution offering undergraduate programs in core technical disciplines. The institute focuses on practical learning, industry exposure, and skill-based education to prepare students for competitive careers.",
-  tags: ["Private College", "Engineering", "AICTE Approved"],
+  tags: [
+  "Private College",
+  "AICTE Approved",
+  "BPUT Affiliated"
+],
 },
 {
   name: "Ajay Binay Institute of Technology (ABIT)",
@@ -184,7 +221,11 @@ const allColleges: CollegeCardData[] = [
   affiliation: "AICTE Approved | BPUT Affiliated",
   description:
     "Ajay Binay Institute of Technology (ABIT), Cuttack is a well-known private engineering college offering undergraduate programs in engineering and technology. The institute emphasizes practical learning, innovation, and industry-oriented training to enhance students’ career opportunities.",
-  tags: ["Private College", "Engineering", "AICTE Approved"],
+  tags: [
+  "Private College",
+  "AICTE Approved",
+  "BPUT Affiliated"
+],
 },
 {
   name: "GIET University",
@@ -200,7 +241,11 @@ const allColleges: CollegeCardData[] = [
   affiliation: "UGC Approved | NAAC Accredited",
   description:
     "GIET University, Gunupur is a recognized private university in Odisha offering undergraduate, postgraduate, and doctoral programs in engineering, management, pharmacy, agriculture, and sciences. The university is known for its academic excellence, modern infrastructure, and strong placement support.",
-  tags: ["Private University", "Engineering", "NAAC Accredited"],
+  tags: [
+  "Private University",
+  "NAAC Accredited",
+  "Engineering & Management"
+],
 },
 {
   name: "XIM University",
@@ -216,7 +261,11 @@ const allColleges: CollegeCardData[] = [
   affiliation: "UGC Approved | NAAC A++",
   description:
     "XIM University, Bhubaneswar is a premier private university known for excellence in management, business, law, communications, and allied disciplines. With strong industry connections, experienced faculty, and consistent placement records, the university ranks among top institutions in Eastern India.",
-  tags: ["Private University", "Management", "NAAC A++"],
+    tags: [
+  "Private University",
+  "NAAC A++",
+  "Management Focused"
+],
 },
 {
   name: "IMI Bhubaneswar",
@@ -232,7 +281,11 @@ const allColleges: CollegeCardData[] = [
   affiliation: "AICTE Approved",
   description:
     "International Management Institute (IMI) Bhubaneswar is a leading business school in Eastern India offering AICTE-approved PGDM programs. Known for its rigorous curriculum, corporate interface, and strong placement performance, IMI Bhubaneswar provides quality management education with global exposure.",
-  tags: ["Business School", "PGDM", "AICTE Approved"],
+  tags: [
+  "Business School",
+  "AICTE Approved",
+  "PGDM Programs"
+],
 },
 {
   name: "United School of Business Management (USBM)",
@@ -248,7 +301,11 @@ const allColleges: CollegeCardData[] = [
   affiliation: "AICTE Approved",
   description:
     "United School of Business Management (USBM) is a reputed management institute in Bhubaneswar offering MBA, PGDM, and other professional programs. The institute is known for its industry-oriented curriculum, experienced faculty, and consistent placement support across various sectors.",
-  tags: ["Management Institute", "MBA", "AICTE Approved"],
+  tags: [
+  "Management Institute",
+  "AICTE Approved",
+  "MBA & PGDM"
+],
 },
 {
   name: "ODM Business School",
@@ -264,7 +321,11 @@ const allColleges: CollegeCardData[] = [
   affiliation: "AICTE Approved",
   description:
     "ODM Business School, Bhubaneswar is a growing management institute offering MBA and other professional programs. The institute focuses on skill-based education, corporate exposure, personality development, and strong industry connections to enhance student placements.",
-  tags: ["MBA", "Management Institute", "AICTE Approved"],
+    tags: [
+  "Management Institute",
+  "AICTE Approved",
+  "MBA Programs"
+],
 },
 {
   name: "Raajdhani Engineering College",
@@ -280,7 +341,11 @@ const allColleges: CollegeCardData[] = [
   affiliation: "BPUT & AICTE Approved",
   description:
     "Raajdhani Engineering College (REC), Bhubaneswar is a reputed private engineering institution offering undergraduate programs in various engineering disciplines. The college focuses on industry-oriented curriculum, practical exposure, and placement training to enhance student career growth.",
-  tags: ["Engineering College", "BPUT Affiliated", "AICTE Approved"],
+  tags: [
+  "Engineering College",
+  "AICTE Approved",
+  "BPUT Affiliated"
+],
 },
 {
   name: "GIET Bhubaneswar",
@@ -296,7 +361,11 @@ const allColleges: CollegeCardData[] = [
   affiliation: "BPUT & AICTE Approved",
   description:
     "GIET Bhubaneswar is a professional institute offering programs in engineering, management, and technology. The campus focuses on practical learning, industry exposure, skill development, and placement-oriented training to prepare students for competitive careers.",
-  tags: ["Engineering", "Management", "AICTE Approved"],
+  tags: [
+  "Engineering College",
+  "AICTE Approved",
+  "BPUT Affiliated"
+],
 },
 {
   name: "Biju Patnaik Institute of Information Technology & Management (BIITM)",
@@ -312,7 +381,11 @@ const allColleges: CollegeCardData[] = [
   affiliation: "BPUT & AICTE Approved",
   description:
     "Biju Patnaik Institute of Information Technology & Management (BIITM), Bhubaneswar is a professional institute offering programs in engineering, computer applications, and management. The institute focuses on technical skill development, practical learning, and industry-oriented training.",
-  tags: ["Engineering", "Management", "AICTE Approved"],
+  tags: [
+  "Technical Institute",
+  "AICTE Approved",
+  "BPUT Affiliated"
+],
 },
 {
   name: "NIIS Institute of Business Administration (NIIS)",
@@ -328,7 +401,11 @@ const allColleges: CollegeCardData[] = [
   affiliation: "Utkal University & AICTE Approved",
   description:
     "NIIS Institute of Business Administration, Bhubaneswar is a reputed institute offering programs in management, commerce, computer applications, and allied fields. The institute emphasizes practical exposure, industry collaboration, and holistic student development.",
-  tags: ["Management", "Commerce", "AICTE Approved"],
+  tags: [
+  "Management Institute",
+  "AICTE Approved",
+  "Utkal University Affiliated"
+],
 },
 {
   name: "Amity University",
@@ -344,7 +421,11 @@ const allColleges: CollegeCardData[] = [
   affiliation: "UGC Approved | NAAC A+",
   description:
     "Amity University is a leading private university in India offering a wide range of undergraduate, postgraduate, and doctoral programs across engineering, management, law, design, and sciences. Known for its global exposure, modern infrastructure, and strong placement network.",
-  tags: ["Private University", "NAAC A+", "Global Exposure"],
+  tags: [
+  "Private University",
+  "NAAC A+",
+  "Global Exposure"
+],
 },
 {
   name: "SRM Institute of Science and Technology (SRM University)",
@@ -360,7 +441,11 @@ const allColleges: CollegeCardData[] = [
   affiliation: "UGC Approved | NAAC A++",
   description:
     "SRM Institute of Science and Technology (SRM University) is a leading private university in India offering programs in engineering, management, medicine, science, and humanities. The university is known for its strong placement record, global collaborations, research focus, and modern campus infrastructure.",
-  tags: ["Private University", "NAAC A++", "NIRF Ranked"],
+  tags: [
+  "Private University",
+  "NAAC A++",
+  "NIRF Ranked"
+],
 },
 {
   name: "Birla Institute of Technology",
@@ -376,7 +461,12 @@ const allColleges: CollegeCardData[] = [
   affiliation: "UGC Approved | NAAC A",
   description:
     "Birla Institute of Technology (BIT Mesra) is one of India’s premier engineering and technology institutes offering undergraduate, postgraduate, and doctoral programs in engineering, management, sciences, and architecture. Known for academic excellence, strong alumni network, and excellent placement records.",
-  tags: ["Engineering", "Deemed University", "NIRF Ranked"],
+  tags: [
+  "Deemed University",
+  "NAAC A",
+  "NIRF Ranked",
+  "Engineering Focused"
+],
 },
 {
   name: "Manipal Academy of Higher Education (Manipal University)",
@@ -424,7 +514,11 @@ const allColleges: CollegeCardData[] = [
   affiliation: "Deemed to be University | NAAC A+",
   description:
     "Narsee Monjee Institute of Management Studies (NMIMS) is one of India’s leading private deemed-to-be universities, known for excellence in management, engineering, law, commerce, and other professional programs. NMIMS is highly regarded for its strong corporate connections, academic rigor, and impressive placement records.",
-  tags: ["Deemed University", "Top MBA College", "Corporate Exposure"],
+  tags: [
+  "Deemed University",
+  "NAAC A+",
+  "Top MBA Institution"
+],
 },
 {
   name: "Parul University",
@@ -456,7 +550,7 @@ const allColleges: CollegeCardData[] = [
   affiliation: "Deemed to be University | NAAC A+",
   description:
     "JSS Academy of Higher Education & Research (JSS University) is a reputed deemed-to-be university known for excellence in medical sciences, pharmacy, health sciences, management, and life sciences programs. The institution focuses on research, innovation, and quality education with strong academic standards.",
-  tags: ["Deemed University", "Health Sciences", "NAAC A+"],
+  tags: ["Deemed University", "NAAC A+","Health Sciences"],
 },
 {
   name: "XIMB University",
@@ -472,23 +566,11 @@ const allColleges: CollegeCardData[] = [
   affiliation: "NAAC A++",
   description:
     "Xavier Institute of Management, Bhubaneswar (XIMB) is one of India’s premier management institutions, known for excellence in MBA and executive programs with strong corporate placements.",
-  tags: ["Private University", "Top MBA College", "NAAC A++"],
-},
-{
-  name: "Dreams University",
-  location: "Cuttack, Odisha | UGC",
-  duration: "3-4 Years",
-  students: "2,000+ Students",
-  salary: "Avg. 4-7 LPA",
-  image: "/popular-colleges/dreams.png",
-  slug: "dreams-university",
-  country: "india",
-  type: "university",
-  rating: 3.9,
-  affiliation: "UGC Approved",
-  description:
-    "Dreams University offers engineering, management and applied science programs with a focus on career-oriented education and industry exposure.",
-  tags: ["Private University", "Engineering", "Management"],
+  tags: [
+  "Management Institute",
+  "NAAC A++",
+  "MBA Focused"
+],
 },
 {
   name: "RCM Bhubaneswar",
@@ -504,7 +586,11 @@ const allColleges: CollegeCardData[] = [
   affiliation: "UGC Approved",
   description:
     "Regional College of Management (RCM) Bhubaneswar is known for quality management and IT programs with strong placement assistance.",
-  tags: ["Management College", "MBA", "IT Programs"],
+  tags: [
+  "Management Institute",
+  "UGC Approved",
+  "MBA & IT Programs"
+],
 },
 {
   name: "GITA University",
@@ -520,7 +606,7 @@ const allColleges: CollegeCardData[] = [
   affiliation: "UGC | NAAC Accredited",
   description:
     "GITA University, Bhubaneswar is a leading private university offering undergraduate and postgraduate programs in engineering, management, computer applications, and sciences. The university is known for its modern campus infrastructure, industry-oriented curriculum, and strong placement support.",
-  tags: ["Private University", "Engineering", "NAAC Accredited"],
+  tags: ["Private University", "NAAC Accredited","Engineering"],
 },
 {
   name: "Sparsh Hospital",
@@ -616,7 +702,7 @@ const allColleges: CollegeCardData[] = [
   affiliation: "Autonomous | NAAC A",
   description:
     "Silicon Institute of Technology is a leading autonomous engineering institution in Bhubaneswar known for academic excellence, strong placement records, and industry-oriented programs in engineering and technology.",
-  tags: ["Autonomous College", "Engineering", "NAAC Accredited"],
+  tags: ["Autonomous College", "NAAC Accredited", "Engineering"],
 },
 {
   name: "NIST University, Berhampur",
@@ -632,7 +718,11 @@ const allColleges: CollegeCardData[] = [
   affiliation: "UGC Approved | NAAC Accredited",
   description:
     "NIST University, Berhampur is a well-established private university known for its strong foundation in engineering, management, and science programs. The university emphasizes research, innovation, and industry-focused education with consistent placement performance.",
-  tags: ["Private University", "Engineering", "Research Focused"],
+ tags: [
+  "Private University",
+  "NAAC Accredited",
+  "Engineering & Research"
+],
 },
 {
   name: "ASBM University",
@@ -648,7 +738,11 @@ const allColleges: CollegeCardData[] = [
   affiliation: "UGC Approved | AICTE Approved",
   description:
     "ASBM University, Bhubaneswar is a reputed private university known for its strong focus on management, business analytics, and commerce programs. The university emphasizes industry-oriented education, corporate exposure, and professional skill development.",
-  tags: ["Private University", "Management", "Business Analytics"],
+  tags: [
+  "Private University",
+  "AICTE Approved",
+  "Management Focused"
+],
 },
 {
   name: "Trident Academy of Technology",
@@ -664,7 +758,11 @@ const allColleges: CollegeCardData[] = [
   affiliation: "BPUT | NAAC Accredited",
   description:
     "Trident Academy of Technology, Bhubaneswar is a leading private engineering college offering undergraduate and postgraduate programs in engineering and management. The institute is known for quality technical education, campus infrastructure, and placement support.",
-  tags: ["Engineering College", "Private College", "BPUT Affiliated"],
+  tags: [
+  "Engineering College",
+  "NAAC Accredited",
+  "BPUT Affiliated"
+],
 },
 {
   name: "Indian Institute of Management (IIM)",
@@ -680,24 +778,12 @@ const allColleges: CollegeCardData[] = [
   affiliation: "Autonomous | Government Institution",
   description:
     "Indian Institutes of Management (IIMs) are premier public business schools in India established by the Government of India. Known for world-class faculty, global reputation, and top-tier placements, IIMs are among the most prestigious management institutions in Asia.",
-  tags: ["Government Institute", "Top MBA", "Premium Business School"],
+  tags: [
+  "Government Institute",
+  "Autonomous",
+  "Top MBA Institution"
+],
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ]
 
 export default function PopularCollegesPage() {
@@ -713,14 +799,8 @@ export default function PopularCollegesPage() {
 
                 <div className="container max-w-screen-xl mx-auto px-4 py-16 md:py-24 relative z-10">
                     <div className="max-w-3xl">
-                        <div className="flex items-center gap-2 mb-4">
-                            <GraduationCap className="w-5 h-5 text-secondary" />
-                            <span className="text-secondary text-sm font-medium tracking-wide uppercase">
-                                College Directory
-                            </span>
-                        </div>
                         <h1 className="font-heading text-3xl md:text-4xl lg:text-5xl text-white font-bold mb-4 leading-tight">
-                            Popular Colleges &amp; Universities
+                            Colleges &amp; Universities
                         </h1>
                         <p className="text-white/70 text-base md:text-lg max-w-2xl leading-relaxed">
                             Discover top institutions across India. Compare courses, fees,
@@ -756,9 +836,9 @@ export default function PopularCollegesPage() {
 
                 {/* College cards list */}
                 <div className="flex flex-col gap-6">
-                    {allColleges.map((college, index) => (
-                        <CollegeWideCard key={index} college={college} index={index} />
-                    ))}
+                    {allColleges.map((college) => (
+    <CollegeWideCard key={college.slug} college={college} />
+))}
                 </div>
             </div>
         </section>

@@ -29,6 +29,33 @@ export const latestUpdates = [
         image: "/news/cat-exam.png",
         link: "/news/cat-2024-result",
     },
+    {
+      title: "CUET UG 2026 Registration to Begin in March",
+      category: "Exam Alerts",
+      link: "/news/cuet-ug-2026",
+      date: "Mar 05, 2026",
+      description:
+        "CUET UG 2026 application window expected to open in mid-March.",
+      image: "/news/cuet.png",
+    },
+      {
+      title: "GATE 2026 Application Form Released by IIT Bombay",
+      category: "Exam Alerts",
+      link: "/news/gate-2026-registration",
+      date: "Aug 20, 2026",
+      description:
+        "IIT Bombay opens GATE 2026 application portal. Exam scheduled for February 2026.",
+      image: "/news/gate.png",
+    },
+    {
+      title: "CLAT 2026 Registration Window Opens",
+      category: "Exam Alerts",
+      link: "/news/clat-2026-registration",
+      date: "Aug 01, 2026",
+      description:
+        "Consortium of NLUs opens CLAT 2026 registration for law aspirants.",
+      image: "/news/clat.png",
+    },
 ]
 
 export function LatestUpdatesMegaMenu() {
