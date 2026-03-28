@@ -66,16 +66,16 @@ export function SponsorsSection({ initialSponsors }: SponsorsSectionProps) {
                 className="min-w-[300px] md:min-w-[500px] lg:min-w-[650px] aspect-video relative rounded-2xl overflow-hidden group select-none border border-border bg-gradient-to-br from-[var(--very-light-blue)] to-[var(--light-lavender)] shadow-[var(--shadow-card)] hover:shadow-[var(--shadow-card-hover)] hover:-translate-y-2 transition-all duration-300 flex flex-col items-center justify-center p-8 text-center"
             >
                 {/* Logo with Black & White Overlay Effect */}
-                <div className="relative w-full h-full flex flex-col items-center justify-center gap-6">
-                    <div className="h-1/2 w-full flex items-center justify-center">
+                <div className="relative w-full h-full flex flex-col items-center justify-center">
+                    <div className="h-3/4 w-full flex items-center justify-center p-4">
                          <img 
                             src={sponsor.logoUrl} 
                             alt={sponsor.name} 
-                            className="max-w-[70%] max-h-full object-contain grayscale group-hover:grayscale-0 transition-all duration-500" 
+                            className="max-w-[90%] max-h-full object-contain grayscale group-hover:grayscale-0 transition-all duration-500" 
                         />
                     </div>
                     
-                    <div className="space-y-3">
+                    <div className="mt-2 text-center">
                         <h3 className="text-xl md:text-2xl font-bold text-[var(--navy)] font-heading">
                             {sponsor.name}
                         </h3>
