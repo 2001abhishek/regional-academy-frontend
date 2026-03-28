@@ -1,4 +1,4 @@
-import { API_BASE } from './config';
+import { BACKEND_API_BASE, INTERNAL_API_BASE } from './config';
 
 export enum TimeSlot {
     MORNING = '10AM-12PM',
@@ -37,7 +37,11 @@ export interface EnquiryResponse {
  * Submit an enquiry form (Public)
  */
 export const submitEnquiry = async (payload: CreateEnquiryPayload): Promise<EnquiryResponse> => {
-  const response = await fetch(`${API_BASE}/enquiry-form`, {
+  // If running in browser, hit our Next.js Route Handler middleman instead of NestJS directly
+  const isBrowser = typeof window !== 'undefined';
+  const url = isBrowser ? `${INTERNAL_API_BASE}/enquiry` : `${BACKEND_API_BASE}/enquiry-form`;
+
+  const response = await fetch(url, {
     method: 'POST',
     headers: {
       'Content-Type': 'application/json',

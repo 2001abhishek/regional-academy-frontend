@@ -3,6 +3,9 @@
 import { useEffect, useState } from "react";
 import { ArrowUpRight, Search } from "lucide-react";
 import { EnquiryForm } from "@/components/enquiry-form";
+import { Category } from "@/lib/api/categories";
+import { CategoryCourse } from "@/lib/api/category-courses";
+import { getBanners, Banner } from "@/lib/api/home-page";
 
 const slides = [
   {
@@ -32,21 +35,47 @@ const slides = [
   }
 ];
 
-export function HeroSection() {
-  const [current, setCurrent] = useState(0);
+export function HeroSection({ 
+    initialCategories, 
+    initialCourses,
+    initialBanners
+  }: { 
+    initialCategories?: Category[], 
+    initialCourses?: CategoryCourse[],
+    initialBanners?: Banner[]
+  }) {
+    const [banners, setBanners] = useState<Banner[]>(initialBanners || []);
+    const [current, setCurrent] = useState(0);
 
-  useEffect(() => {
-    const interval = setInterval(() => {
-      setCurrent((prev) => (prev + 1) % slides.length);
-    }, 5000);
-    return () => clearInterval(interval);
-  }, []);
+    // Filter banners to use for slides
+    const activeSlides = banners.length > 0 
+      ? banners.map(b => ({
+          banner: b.bannerUrl,
+          logo: b.trademarkUrl,
+          name: b.institute?.name || "Institution"
+        }))
+      : slides;
+
+    useEffect(() => {
+        // CSR Fallback: Fetch banners if not provided via props
+        if (!initialBanners || initialBanners.length === 0) {
+            getBanners().then(setBanners).catch(err => console.error("Failed to fetch banners", err));
+        }
+    }, [initialBanners]);
+
+    useEffect(() => {
+      if (activeSlides.length === 0) return;
+      const interval = setInterval(() => {
+        setCurrent((prev) => (prev + 1) % activeSlides.length);
+      }, 5000);
+      return () => clearInterval(interval);
+    }, [activeSlides.length]);
 
   return (
     <section className="relative h-[650px] md:h-[700px] lg:h-[750px] overflow-hidden flex items-center">
       {/* Background Images */}
       <div className="absolute inset-0 z-0">
-        {slides.map((slide, index) => (
+        {activeSlides.map((slide, index) => (
           <div
             key={index}
             className="absolute inset-0 transition-transform duration-1000 ease-in-out"
@@ -107,6 +136,8 @@ export function HeroSection() {
           {/* CTA Buttons - Responsive: Circular icons on mobile, Pill buttons on desktop */}
           <div className="flex flex-row gap-6 md:gap-4 w-full max-w-[650px] justify-center">
             <EnquiryForm
+              initialCategories={initialCategories}
+              initialCourses={initialCourses}
               trigger={
                 <button className="flex items-center justify-center md:justify-between gap-1.5 md:gap-2 flex-1 md:flex-none md:w-[240px] px-4 py-2.5 md:px-7 md:py-4 cursor-pointer group rounded-full bg-gradient-to-r from-primary to-[var(--purple)] border-[1.5px] md:border-[3px] border-white/30 shadow-lg hover:shadow-xl transition-all active:scale-95">
                   <span className="text-white font-semibold md:font-medium text-xs md:text-base whitespace-nowrap">Enquire Now</span>
@@ -132,7 +163,7 @@ export function HeroSection() {
 
       {/* Carousel Dots - Slightly larger for mobile tap targets */}
       <div className="absolute bottom-6 md:bottom-8 left-1/2 -translate-x-1/2 flex items-center gap-3 z-20">
-        {slides.map((_, index) => (
+        {activeSlides.map((_, index) => (
           <button
             key={index}
             onClick={() => setCurrent(index)}

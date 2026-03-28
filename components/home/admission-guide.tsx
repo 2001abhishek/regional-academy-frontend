@@ -8,6 +8,8 @@ import { useRef } from "react"
 import { cn } from "@/lib/utils"
 
 import { EnquiryForm } from "@/components/enquiry-form"
+import { Category } from "@/lib/api/categories"
+import { CategoryCourse } from "@/lib/api/category-courses"
 
 /* ---------------- DATA ---------------- */
 
@@ -53,7 +55,13 @@ const steps = [
 
 /* ---------------- COMPONENT ---------------- */
 
-export function AdmissionGuide() {
+export function AdmissionGuide({ 
+  initialCategories, 
+  initialCourses 
+}: { 
+  initialCategories?: Category[], 
+  initialCourses?: CategoryCourse[] 
+}) {
   const containerRef = useRef<HTMLDivElement>(null)
 
   const { scrollYProgress } = useScroll({
@@ -116,6 +124,8 @@ export function AdmissionGuide() {
                 <StepCard
                   step={step}
                   className="rounded-[28px] min-h-[380px] shadow-lg"
+                  initialCategories={initialCategories}
+                  initialCourses={initialCourses}
                 />
               </motion.div>
             )
@@ -126,7 +136,17 @@ export function AdmissionGuide() {
   )
 }
 
-function StepCard({ step, className }: { step: typeof steps[0], className?: string }) {
+function StepCard({ 
+  step, 
+  className,
+  initialCategories,
+  initialCourses
+}: { 
+  step: typeof steps[0], 
+  className?: string,
+  initialCategories?: Category[],
+  initialCourses?: CategoryCourse[]
+}) {
   const isApplication = step.number === "03"
 
   const ActionButton = (
@@ -174,7 +194,11 @@ function StepCard({ step, className }: { step: typeof steps[0], className?: stri
 
       <CardFooter className="p-0 mt-6">
         {isApplication ? (
-          <EnquiryForm trigger={ActionButton} />
+          <EnquiryForm 
+            trigger={ActionButton} 
+            initialCategories={initialCategories}
+            initialCourses={initialCourses}
+          />
         ) : (
           <Link href={step.href} className="w-full">
             {ActionButton}

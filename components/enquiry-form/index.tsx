@@ -101,10 +101,16 @@ const FormInput = ({
 
 // ============ MAIN COMPONENT ============
 // ============ INTERNAL FORM CONTENT ============
-export function EnquiryFormContent({ onSuccess }: { onSuccess?: () => void }) {
+export interface EnquiryFormContentProps {
+    onSuccess?: () => void;
+    initialCategories?: Category[];
+    initialCourses?: CategoryCourse[];
+}
+
+export function EnquiryFormContent({ onSuccess, initialCategories, initialCourses }: EnquiryFormContentProps) {
     // API Data
-    const [categories, setCategories] = useState<Category[]>([])
-    const [allCourses, setAllCourses] = useState<CategoryCourse[]>([])
+    const [categories, setCategories] = useState<Category[]>(initialCategories || [])
+    const [allCourses, setAllCourses] = useState<CategoryCourse[]>(initialCourses || [])
     
     // Form State
     const [name, setName] = useState("")
@@ -125,20 +131,23 @@ export function EnquiryFormContent({ onSuccess }: { onSuccess?: () => void }) {
     const isdCode = countriesData[selectedCountry]?.isd || "+91"
 
     useEffect(() => {
-        const fetchData = async () => {
-            try {
-                const [cats, courses] = await Promise.all([
-                    getCategories(),
-                    getCategoryCourses()
-                ]);
-                setCategories(cats);
-                setAllCourses(courses);
-            } catch (error) {
-                console.error("Failed to fetch initial data:", error);
-            }
-        };
-        fetchData();
-    }, []);
+        // If data is NOT provided by parent (Server Component), then fetch it here (Standard CSR Fallback)
+        if (categories.length === 0 || allCourses.length === 0) {
+            const fetchData = async () => {
+                try {
+                    const [cats, courses] = await Promise.all([
+                        getCategories(),
+                        getCategoryCourses()
+                    ]);
+                    setCategories(cats);
+                    setAllCourses(courses);
+                } catch (error) {
+                    console.error("Failed to fetch initial data:", error);
+                }
+            };
+            fetchData();
+        }
+    }, [initialCategories, initialCourses, categories.length, allCourses.length]);
 
     const handleCategoryChange = (value: string) => {
         setSelectedCategory(value)
@@ -161,12 +170,13 @@ export function EnquiryFormContent({ onSuccess }: { onSuccess?: () => void }) {
 
         setIsSubmitting(true);
         try {
+            // We'll update the API layer to use the Route Handler as "middleman"
             await submitEnquiry({
                 name,
                 email,
                 country: selectedCountry,
                 state: selectedState,
-                contactNumber: `${contactNumber}`, // optionally prepend ISD code if backend doesn't, but schema just says 'Contact number'
+                contactNumber: `${contactNumber}`, 
                 highestQualification,
                 preferredCategoryId: selectedCategory,
                 preferredCourseId: selectedCourse,
@@ -324,10 +334,12 @@ export function EnquiryFormContent({ onSuccess }: { onSuccess?: () => void }) {
 
 // ============ MAIN COMPONENT (DIALOG WRAPPER) ============
 interface EnquiryFormProps {
-    trigger: React.ReactNode
+    trigger: React.ReactNode;
+    initialCategories?: Category[];
+    initialCourses?: CategoryCourse[];
 }
 
-export function EnquiryForm({ trigger }: EnquiryFormProps) {
+export function EnquiryForm({ trigger, initialCategories, initialCourses }: EnquiryFormProps) {
     const [open, setOpen] = useState(false)
 
     return (
@@ -337,7 +349,11 @@ export function EnquiryForm({ trigger }: EnquiryFormProps) {
                 <DialogTitle className="sr-only">Enquiry Form - Choose the Right College</DialogTitle>
                 <DialogDescription className="sr-only">Fill out this form to get help choosing the right college for you.</DialogDescription>
 
-                <EnquiryFormContent onSuccess={() => setOpen(false)} />
+                <EnquiryFormContent 
+                    onSuccess={() => setOpen(false)} 
+                    initialCategories={initialCategories}
+                    initialCourses={initialCourses}
+                />
             </DialogContent>
         </Dialog>
     )

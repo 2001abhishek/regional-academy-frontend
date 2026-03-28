@@ -64,14 +64,30 @@ const jsonLd = {
     ],
 }
 
-export default function HomePage() {
+import { getCategories } from "@/lib/api/categories"
+import { getCategoryCourses } from "@/lib/api/category-courses"
+import { getBanners, getSponsors } from "@/lib/api/home-page"
+
+export default async function HomePage() {
+    // HYBRID FETCHING: Get data on Server 
+    const [initialCategories, initialCourses, initialBanners, initialSponsors] = await Promise.all([
+        getCategories(),
+        getCategoryCourses(),
+        getBanners(),
+        getSponsors()
+    ]);
+
     return (
         <>
             <script
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
             />
-            <HeroSection />
+            <HeroSection 
+                initialCategories={initialCategories} 
+                initialCourses={initialCourses} 
+                initialBanners={initialBanners}
+            />
             <StatsSection />
             <CategoriesSection />
             <CollegesSection />
@@ -79,9 +95,14 @@ export default function HomePage() {
             <CompareColleges />
             <CareerPlacements />
             <Subscribe />
-            <AdmissionGuide />
+            <AdmissionGuide 
+                initialCategories={initialCategories} 
+                initialCourses={initialCourses} 
+            />
             <StudentsReview />
-            <SponsorsSection />
+            <SponsorsSection 
+                initialSponsors={initialSponsors} 
+            />
             <NewsBlogs />
         </>
     )

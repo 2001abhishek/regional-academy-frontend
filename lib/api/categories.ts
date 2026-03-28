@@ -1,4 +1,4 @@
-import { API_BASE } from './config';
+import { BACKEND_API_BASE, INTERNAL_API_BASE } from './config';
 
 export interface Category {
   id: string;
@@ -12,7 +12,10 @@ export interface Category {
  * Fetch all categories (Public)
  */
 export const getCategories = async (): Promise<Category[]> => {
-  const response = await fetch(`${API_BASE}/categories`);
+  const isBrowser = typeof window !== 'undefined';
+  const url = isBrowser ? `${INTERNAL_API_BASE}/categories` : `${BACKEND_API_BASE}/categories`;
+
+  const response = await fetch(url);
   if (!response.ok) {
     const errorData = await response.json().catch(() => ({}));
     throw new Error(errorData.message || 'Failed to fetch categories');
@@ -24,7 +27,10 @@ export const getCategories = async (): Promise<Category[]> => {
  * Fetch a single category by ID (Public)
  */
 export const getCategoryById = async (id: string): Promise<Category> => {
-  const response = await fetch(`${API_BASE}/categories/${id}`);
+  const isBrowser = typeof window !== 'undefined';
+  const url = isBrowser ? `${INTERNAL_API_BASE}/categories/${id}` : `${BACKEND_API_BASE}/categories/${id}`;
+
+  const response = await fetch(url);
   if (!response.ok) {
     const errorData = await response.json().catch(() => ({}));
     throw new Error(errorData.message || 'Failed to fetch category');
