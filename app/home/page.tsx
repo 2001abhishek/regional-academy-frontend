@@ -66,23 +66,17 @@ const jsonLd = {
 
 export default function HomePage() {
     return (
-        <>
-            <script
-                type="application/ld+json"
-                dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        <div style={{ minHeight: "80vh", display: "flex", justifyContent: "center", alignItems: "center" }}>
+            <img
+                src="/out-of-service/d14b75220b82b1484e35273c7dd7128fcae530f32eb2e0038f74b9e14209976d.jpeg"
+                alt="Out of Service JPEG"
+                style={{ maxWidth: "45vw", height: "auto", marginRight: "2vw", objectFit: "contain" }}
             />
-            <HeroSection />
-            <StatsSection />
-            <CategoriesSection />
-            <CollegesSection />
-            <StudyPlace />
-            <CompareColleges />
-            <CareerPlacements />
-            <Subscribe />
-            <AdmissionGuide />
-            <StudentsReview />
-            <SponsorsSection />
-            <NewsBlogs />
-        </>
+            <img
+                src="/out-of-service/1166a2efb41d6fd5ce58fde976fb30a46a9c1a5ae053fb88b90d9f7ea5754dbc.gif"
+                alt="Out of Service GIF"
+                style={{ maxWidth: "45vw", height: "auto", objectFit: "contain" }}
+            />
+        </div>
     )
 }

@@ -96,13 +96,13 @@ export default function RootLayout({
     <ThemeProvider>
       <html lang="en">
         <body className={`${exo.variable} ${poppins.variable} ${dancingScript.variable} ${montserrat.variable} font-sans antialiased`}>
-          <AnnouncementBar />
-          <Header />
+          {/* <AnnouncementBar />
+          <Header /> */}
           <main className="min-h-screen">
             {children}
           </main>
-          <Footer />
-          <FloatingButton />
+          {/* <Footer /> */}
+          {/* <FloatingButton /> */}
           <Analytics />
           <Toaster />
         </body>
